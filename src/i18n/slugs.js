@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'corona-dental-mismo-dia-madrid': { es_cat: 'odontologia-estetica', en: 'same-day-dental-crown-in-house-lab', en_cat: 'cosmetic-dentistry' },
+  'cuanto-cuesta-limpieza-dental-profesional-madrid': { es_cat: 'servicios', en: 'professional-dental-cleaning-cost-madrid', en_cat: 'services' },
   'edad-llevar-hijo-ortodoncista-madrid': { es_cat: 'salud-dental', en: 'what-age-should-child-see-orthodontist', en_cat: 'dental-health' },
   'primera-cita-ortodoncia-arguelles-madrid': { es_cat: 'salud-dental', en: 'first-orthodontic-appointment-arguelles-madrid', en_cat: 'dental-health' },
   'rehabilitacion-dental-completa-implantes-madrid': { es_cat: 'servicios', en: 'full-mouth-dental-implants-madrid-clinical-cases', en_cat: 'services' },

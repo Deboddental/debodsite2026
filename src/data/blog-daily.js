@@ -3097,6 +3097,222 @@ Cuando es necesario, usamos escáner intraoral y planificación digital para reg
 
 La filosofía es sencilla: tratar solo cuando aporta un beneficio real. Si tu hijo tiene 7 años o más, o reconoces alguna de las señales descritas, puedes [pedir cita](/contacto/) para una valoración en Argüelles. Estamos cerca de Ventura Rodríguez, Plaza de España y Argüelles, de lunes a viernes de 9:00 a 20:00.`
 },
+  {
+  slug: 'cuanto-cuesta-limpieza-dental-profesional-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: '¿Cuánto cuesta una limpieza dental en Madrid?',
+  publishDate: '2026-11-30',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Precio de limpieza dental en Madrid — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre cuánto cuesta una limpieza dental profesional en Madrid y qué debe incluir antes de coger cita.',
+  excerpt: 'Te explicamos el precio orientativo de una limpieza dental en Madrid, qué incluye y cuándo hace falta valorar las encías.',
+  heroImageUrl: '/Images/blog/webp/limpieza-dental.webp',
+  faqs: [
+    {
+      question: '¿Cuánto cuesta una limpieza dental profesional en Madrid?',
+      answer: 'Como orientación, una limpieza dental básica en Madrid suele situarse entre 30 y 70 €. El importe real depende de lo que incluya y de si se detecta un problema periodontal que requiera otro tratamiento.'
+    },
+    {
+      question: '¿Duele una limpieza dental?',
+      answer: 'Habitualmente es bien tolerada. Si hay inflamación, sensibilidad o mucho sarro, puede resultar molesta; el equipo puede adaptar el procedimiento para que estés lo más cómodo posible.'
+    },
+    {
+      question: '¿Una limpieza dental elimina la periodontitis?',
+      answer: 'No siempre. Si el sarro está bajo la encía o existen bolsas periodontales, puede ser necesario un raspado y alisado radicular tras una valoración periodontal.'
+    },
+    {
+      question: '¿Cada cuánto tiempo necesito una limpieza dental?',
+      answer: 'No existe una frecuencia igual para todo el mundo. Se decide según el sangrado, la higiene, el tabaco, la diabetes, los implantes y los antecedentes de enfermedad de las encías.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué incluye una limpieza dental profesional en Debod Dental Clinic?
+
+Una limpieza dental profesional en Debod Dental Clinic, en Argüelles, está pensada para retirar biofilm dental —la capa pegajosa de bacterias que se forma sobre los dientes— y sarro visible por encima de la encía. No es solo “pasar una máquina”: empieza por observar qué está ocurriendo en vuestra boca y termina con pautas concretas para mantener el resultado en casa.
+
+Lo habitual es emplear ultrasonidos e instrumentos manuales para desprender depósitos, pulir las superficies cuando procede y revisar las zonas donde más placa se acumula. **Una limpieza básica no sustituye el tratamiento de una enfermedad de las encías** si el problema está por debajo de la encía.
+
+Puede parecer un matiz pequeño, pero cambia por completo el presupuesto y el tratamiento. Un anuncio de limpieza muy barato puede referirse únicamente a una profilaxis convencional. La pregunta útil antes de reservar es: ¿incluye exploración y se valora si necesito tratamiento periodontal?
+
+En Debod Dental Clinic la primera visita diagnóstica está incluida. Así evitamos llamar “limpieza” a cualquier cosa y os explicamos qué necesita vuestra boca antes de empezar. Si el sangrado, el mal aliento persistente o la sensibilidad apuntan a otro problema, se revisa con calma. Sin sorpresas.
+
+## ¿Cuánto cuesta una limpieza dental profesional en Madrid? — Precios honestos
+
+Como referencia actual, una limpieza dental profesional básica en Madrid suele moverse entre **30 y 70 €**, con una mediana orientativa cercana a 50 € en precios publicados por profesionales madrileños. Es una guía para comparar, no una tarifa oficial ni un presupuesto válido para todas las bocas. Podéis consultar una muestra de precios en [MedicoEspaña](https://www.medico-espana.com/precio/limpieza-dental/madrid) y tarifas visibles de centros madrileños en [SaludOnNet](https://www.saludonnet.com/centros-medicos/odontologia/ciudad/madrid-madrid/4132-limpieza-dental).
+
+¿Por qué varía tanto? Porque no todas las citas incluyen lo mismo. Algunas contemplan exploración, pulido o instrucciones de higiene; otras publicitan solamente la limpieza. Las radiografías, el flúor, el aeropulido o una revisión periodontal pueden tener una indicación y un coste distintos. Lo honesto es confirmarlo por escrito antes de sentarse en el sillón.
+
+Si al explorar se detecta sarro bajo la encía, bolsas periodontales o pérdida de soporte alrededor del diente, la solución puede ser un [raspado y alisado radicular](/tratamientos/raspado-y-alisado-radicular-arguelles-madrid-espana/). Es un tratamiento diferente, también llamado a veces curetaje, y suele presupuestarse según las zonas afectadas. No conviene aceptar ese tratamiento sin saber qué dientes o cuadrantes lo requieren y por qué.
+
+El precio real se confirma tras la primera visita diagnóstica incluida y la exploración necesaria. En situaciones concretas pueden hacer falta radiografías; un TAC 3D no es una prueba rutinaria para una limpieza, sino una herramienta que se indica cuando aporta información diagnóstica. Debod Dental Clinic ofrece financiación de hasta 60 meses, con **0 % de interés durante los primeros 12 meses**, sin entrada, cuando el plan de tratamiento lo justifica.
+
+## ¿Cómo saber si soy candidato ideal?
+
+Sois buenos candidatos para una limpieza profesional si tenéis acumulación de placa o sarro, sangrado leve al cepillaros, manchas externas o simplemente lleváis tiempo sin una revisión. También puede tener sentido antes de plantear tratamientos estéticos. Una encía sana no es un detalle decorativo: suele verse rosa coral, sin hinchazón ni sangrado fácil.
+
+¿Es normal que sangren las encías al cepillarse? No debería darse por normal, aunque sea frecuente. El biofilm es la causa principal de la gingivitis y la mejora depende de retirarlo en clínica cuando procede y, sobre todo, de aprender a controlarlo cada día en casa. Un ensayo clínico observó una mejoría más clara cuando la profilaxis se acompañaba de enseñanza de higiene que con una limpieza aislada. Podéis revisar ese trabajo en [PubMed](https://pubmed.ncbi.nlm.nih.gov/278698/).
+
+No es buena idea conformarse con una limpieza básica si hay encías muy inflamadas, sangrado espontáneo, retracción, movilidad dental, mal aliento persistente o sensibilidad nueva. En esos casos hay que valorar si existe gingivitis o periodontitis. La periodontitis afecta a los tejidos que sujetan el diente y puede requerir tratamiento bajo la encía; una limpieza superficial sería como barrer la entrada cuando la humedad está dentro de la pared.
+
+El riesgo puede aumentar con tabaco, diabetes mal controlada, higiene interdental insuficiente, restauraciones que retienen placa o antecedentes de periodontitis. La [Encuesta de Salud Oral en España de 2020](https://rcoe.es/articulos/115-encuesta-de-salud-oral-en-espaa-2020.pdf) recoge la presencia de bolsas periodontales en una parte relevante de la población adulta. Eso no permite diagnosticaros a distancia, pero sí da una buena razón para no ignorar las señales.
+
+¿Qué pasa si lleváis implantes, coronas o carillas? También necesitan mantenimiento, con instrumentos y técnicas adecuados a cada caso. Antes de colocar [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) o [carillas de porcelana](/tratamientos/carillas-de-porcelana-arguelles-madrid-espana/), hay que resolver caries activas, encías inflamadas y problemas de mordida. La estética saludable no busca dientes cuadrados ni de anuncio; busca una boca sana y una apariencia natural.
+
+## El proceso paso a paso en Debod
+
+La cita comienza con una conversación breve sobre vuestra salud general, medicación, sensibilidad, sangrado y rutinas de higiene. Después se revisan dientes y encías. Cuando está indicado, se mide el espacio entre encía y diente con una sonda periodontal; es una exploración que ayuda a saber si el problema es superficial o profundo.
+
+El segundo paso es retirar placa mineralizada y biofilm. Los ultrasonidos vibran para despegar el sarro y se pueden completar con instrumentos manuales en áreas concretas. Si hay manchas o depósitos finos, el pulido o el aeropulido pueden estar indicados. Un ensayo cruzado comparó aeropulido con eritritol y pulido convencional, observando menos tiempo de trabajo con el primero, sin diferencias significativas en dolor o preferencia; podéis consultar sus resultados en [PubMed](https://pubmed.ncbi.nlm.nih.gov/42830345/).
+
+Después se revisa cómo cepillaros y qué higiene interdental encaja mejor con el espacio entre dientes: seda, cepillo interdental u otra alternativa. No hay una herramienta perfecta para todos. Tiene que poder usarse bien y de forma constante. La evidencia disponible señala que la limpieza mecánica profesional complementa la enseñanza de higiene, pero no arregla una rutina diaria que no funciona; aquí podéis leer una [revisión sistemática reciente](https://pubmed.ncbi.nlm.nih.gov/41531192/).
+
+Si todo corresponde a una profilaxis convencional, se termina en esa misma cita. Si aparecen bolsas o sarro subgingival, os explicaremos qué vemos, qué zonas están afectadas y qué opciones hay antes de realizar otro procedimiento. **Nunca se debería convertir una limpieza en un tratamiento periodontal sin información y consentimiento claros.**
+
+La planificación digital y el escáner intraoral tienen mayor protagonismo en rehabilitaciones, prótesis o tratamientos estéticos. En esos casos, el trabajo coordinado con Debod Dental Lab, nuestro laboratorio propio digital, facilita una planificación más precisa. Para una limpieza, la prioridad sigue siendo una exploración periodontal bien hecha y unas indicaciones que podáis seguir en casa.
+
+## Preguntas que siempre nos hacen antes de pedir cita
+
+### ¿Duele el tratamiento?
+
+Una limpieza suele ser tolerable y no requiere anestesia en la mayoría de casos. Puede haber molestias si existe inflamación, mucha sensibilidad o depósitos abundantes. Decidlo antes de empezar: se puede ajustar la intensidad, hacer pausas y valorar medidas para que la experiencia sea más cómoda.
+
+### ¿Cuánto tarda una limpieza dental?
+
+Una profilaxis sencilla suele realizarse en una sola cita, pero el tiempo depende de la cantidad de sarro, la inflamación y de si hace falta una valoración periodontal más detallada. ¿Cuánto tarda si hay enfermedad de las encías? Eso ya depende del número de zonas que necesiten tratamiento y se explica tras exploraros.
+
+### ¿Qué pasa si detectan sarro bajo la encía?
+
+No significa automáticamente que el caso sea grave, pero sí que conviene estudiar el estado periodontal. Puede ser necesario tratar las zonas afectadas con raspado y alisado radicular. La limpieza convencional no alcanza de forma adecuada los depósitos profundos, y prometer lo contrario no sería responsable.
+
+### ¿Merece la pena hacerse una limpieza si me cepillo bien?
+
+Sí puede merecer la pena, porque hay zonas difíciles de limpiar y el sarro no se elimina con el cepillo doméstico. Aun así, no conviene pensar en ella como una puesta a cero anual. El resultado se mantiene con cepillado dos veces al día con pasta fluorada e higiene interdental diaria adaptada a vuestra boca.
+
+### ¿Cuánto dura el resultado?
+
+La sensación de dientes limpios puede durar, pero el biofilm empieza a formarse de nuevo pronto. La duración práctica depende de la higiene en casa, el tabaco, la saliva, la posición de los dientes y los antecedentes periodontales. La frecuencia de revisiones se individualiza; no existe una regla universal válida para todos.
+
+### ¿Tiene garantía una limpieza dental?
+
+Una limpieza es un procedimiento de mantenimiento, no un producto con un resultado idéntico garantizable durante un plazo fijo. Se garantiza la atención profesional y la explicación del plan indicado, pero el estado posterior también depende de la respuesta de los tejidos y de los cuidados diarios. Si se detecta un problema que requiere otro tratamiento, se os informará antes de continuarlo.
+
+## ¿Por qué elegir Debod Dental Clinic en Argüelles?
+
+Elegir clínica para una limpieza no debería reducirse a comparar una cifra. En Debod Dental Clinic apostamos por explicar la diferencia entre una profilaxis y un tratamiento periodontal antes de intervenir. **La primera visita diagnóstica está incluida**, para que podáis decidir con información real y un presupuesto claro cuando sea necesario.
+
+Estamos en C. de Ferraz, 24, Argüelles, 28008 Madrid, a pocos metros del Templo de Debod y cerca de Ventura Rodríguez, Plaza de España y Argüelles. Atendemos de lunes a viernes, de 9:00 a 20:00. Podéis coger cita desde nuestra página de [contacto](/contacto/) o llamar al +34 914 47 62 25.
+
+Contáis con especialistas colegiados, planificación digital cuando el caso la necesita y el apoyo de Debod Dental Lab para tratamientos protésicos y estéticos. Para una limpieza, lo que marca la diferencia es no pasar por alto lo que las encías están diciendo. Si buscáis una valoración honesta en Madrid, estaremos encantados de revisar vuestro caso y explicaros cada opción con claridad.`
+},
+  {
+  slug: 'corona-dental-mismo-dia-madrid',
+  category: 'odontologia-estetica',
+  categoryLabel: 'Odontología Estética',
+  title: 'Corona dental en el mismo día: cómo funciona',
+  publishDate: '2026-11-30',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Corona dental en el mismo día — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre cuándo es posible colocar una corona dental en el mismo día y cómo ayuda un laboratorio propio en Madrid.',
+  excerpt: 'Te explicamos qué pasos sigue una corona dental en el día, cuándo puede estar indicada y qué papel tiene un laboratorio propio.',
+  heroImageUrl: '/Images/blog/webp/corona-zirconio.webp',
+  faqs: [
+    {
+      question: '¿Se puede poner una corona dental en el mismo día?',
+      answer: 'Sí, en algunos casos. Depende del diagnóstico, la encía, la mordida, el estado del diente y el material indicado. No todos los dientes deben tratarse con una corona inmediata.'
+    },
+    {
+      question: '¿Duele poner una corona dental?',
+      answer: 'La preparación del diente se realiza con anestesia local cuando es necesaria. Después puede haber sensibilidad transitoria, especialmente si el diente estaba muy dañado.'
+    },
+    {
+      question: '¿Cuánto tarda una corona dental en el mismo día?',
+      answer: 'Puede completarse en una sola sesión si el caso lo permite, aunque el tiempo exacto cambia según el diente, el diseño, el material y los ajustes de mordida.'
+    },
+    {
+      question: '¿Qué pasa si tengo bruxismo?',
+      answer: 'El bruxismo puede aumentar el riesgo de desgaste, fractura o descementado. Hay que analizar la mordida y, si procede, valorar una férula de descarga para proteger la restauración.'
+    },
+    {
+      question: '¿Una corona en el día dura menos que una convencional?',
+      answer: 'La duración no depende solo de hacerse en una sesión. Influyen el diagnóstico, la preparación, el material, el cementado, la higiene, la mordida y las revisiones.'
+    }
+  ],
+  bodyMarkdown: `## La perspectiva del equipo de Debod sobre una corona dental en el mismo día
+
+En Debod Dental Clinic, en Argüelles, recibimos a menudo una pregunta muy razonable: “¿puedo salir hoy con mi corona dental puesta?”. La respuesta honesta es que **a veces sí, pero no debe decidirse antes de estudiar el diente**. Una corona en el mismo día puede evitar una provisional y una segunda cita, aunque la rapidez no es el objetivo clínico. El objetivo es conservar el diente y devolverle una función segura.
+
+Una corona es una restauración que recubre un diente cuando ha perdido mucha estructura. Puede plantearse tras una fractura, una caries extensa, un empaste grande que ya no sella bien o un tratamiento de conductos. Aun así, tener sensibilidad o notar dolor al morder no significa automáticamente que necesitéis una corona. A veces basta una reconstrucción; otras, una restauración parcial llamada incrustación u onlay, que cubre solo la zona dañada y permite preservar más esmalte.
+
+¿Es normal que un diente con un empaste antiguo se rompa de repente? Puede ocurrir. El diente se parece a una taza con una grieta fina: por fuera parece estable, pero cada mordida puede hacer que esa grieta avance. El detalle que cambia el tratamiento está en saber hasta dónde llega, si afecta al nervio y si queda suficiente diente sano para restaurarlo.
+
+Antes de proponer una [corona dental](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/), revisamos caries, fisuras, salud de la encía, hueso que rodea al diente, vitalidad pulpar y contacto con los dientes opuestos. También analizamos el bruxismo, porque apretar o rechinar puede someter una restauración a una carga muy superior a la de una masticación normal.
+
+La primera visita diagnóstica está incluida. Es el momento de ver si una solución en una sola sesión es adecuada o si el diente necesita primero otro tratamiento, una fase de cicatrización o una restauración diferente.
+
+## Lo que la mayoría de clínicas no te cuenta sobre una corona dental en el mismo día
+
+“Laboratorio propio” puede referirse a realidades distintas. Puede ser un flujo digital con escáner, software de diseño y fabricación dentro de la propia clínica. También puede ser un laboratorio de prótesis integrado, que trabaja coordinado con el odontólogo y permite revisar mejor los detalles de diseño, color y acabado. Que exista laboratorio propio no significa que todas las coronas deban fabricarse y cementarse de inmediato.
+
+En Debod Dental Lab, nuestro laboratorio propio digital, el escáner intraoral permite obtener un modelo digital de la boca sin las pastas de impresión convencionales. A partir de ahí se planifica la restauración. El protésico dental fabrica la prótesis conforme a la prescripción, mientras que el odontólogo diagnostica, prepara el diente, comprueba el ajuste y la cementa. Esta separación de funciones forma parte del marco regulatorio español para prótesis dentales a medida, que exige trazabilidad del producto y documentación de conformidad. [Real Decreto 1594/1994](https://www.boe.es/buscar/act.php?id=BOE-A-1994-20039&lang=es&p=&tn=1) y [AEMPS](https://www.aemps.gob.es/productos-sanitarios/productos-sanitarios/protesisdentales-mayo10/) explican estos requisitos.
+
+Una corona inmediata suele seguir esta secuencia: exploración, radiografías cuando están indicadas, preparación conservadora, escaneado, diseño digital, fabricación, prueba de ajuste, revisión de la mordida y cementado. Si el diente necesita endodoncia, tratamiento de encía o una reparación previa, el plan cambia. Y eso no es retrasar el tratamiento: es evitar poner una cubierta bonita sobre una base que no está sana.
+
+¿Qué pasa si la corona queda ligeramente alta? Una mordida alta puede generar molestias al cerrar, sobrecarga del diente y tensión en la articulación. Por eso el ajuste final merece tiempo. No se trata solo de que la corona “encaje”; debe permitir hablar y masticar sin que ese diente reciba el primer golpe cada vez que cerráis.
+
+Los materiales también se eligen según el caso. El disilicato de litio puede ofrecer una buena combinación de estética y adhesión en indicaciones seleccionadas. La zirconia monolítica suele priorizar resistencia en sectores posteriores. Ningún material gana siempre. La posición del diente, el espacio disponible, el color, la mordida y los hábitos son los que guían la elección.
+
+La investigación clínica disponible apoya que las coronas CAD/CAM monolíticas bien indicadas pueden ofrecer resultados predecibles, pero no demuestra que una corona hecha en el día sea superior para cualquier paciente. Un estudio de seguimiento de cuatro años sobre coronas posteriores de disilicato de litio fabricadas en clínica comunicó una supervivencia acumulada del 95 %. [Puedes consultar el estudio aquí](https://pubmed.ncbi.nlm.nih.gov/31565848/). La indicación correcta sigue pesando más que la velocidad.
+
+## Nuestra experiencia clínica
+
+No compartimos casos reales ni convertimos la consulta de nadie en contenido. Lo que sigue son ejemplos didácticos, hipotéticos, para mostrar cómo cambia una decisión clínica.
+
+Un paciente hipotético de 40 años acude porque ha perdido una parte grande de un molar al morder pan tostado. Tras revisar la radiografía, la encía y la fisura, puede ocurrir que quede suficiente estructura sana y que la pulpa responda correctamente. Si hay buen aislamiento y la mordida lo permite, podría valorarse una restauración parcial o una corona digital en una sesión. El aprendizaje no es “siempre se puede”; es que una fractura no obliga por sí sola a elegir la opción más invasiva.
+
+En otro ejemplo hipotético, una paciente nota que un molar tratado con endodoncia ha cambiado de color y se rompe con facilidad. Si se detecta filtración bajo una reconstrucción antigua o inflamación de la encía, primero habría que resolver esa causa. ¿Cuánto tarda entonces? Puede requerir más de una cita. Colocar una corona definitiva antes de sanear el diente sería como pintar una pared con humedad sin reparar la tubería.
+
+Un tercer caso hipotético sería el de una persona con bruxismo que quiere una solución rápida para una corona desgastada. Aquí no basta con escoger el material más resistente. Se estudian los contactos de mordida y, si procede, se plantea una férula. La corona protege el diente, pero la férula ayuda a que el hábito de apretar no concentre tanta fuerza sobre ella durante la noche.
+
+Estos escenarios explican por qué recomendamos una valoración individual. Si la alternativa más conservadora es viable, debe estar sobre la mesa. Si la corona es la opción adecuada, se explica el material, si será completa o parcial, si hará falta provisional y cómo cuidar el resultado.
+
+## Preguntas frecuentes sobre una corona dental en el mismo día
+
+### ¿Cómo sé si necesito una corona dental?
+
+No se puede saber con certeza solo mirando el diente en el espejo. Una fractura visible, un empaste muy grande, dolor al morder o la pérdida de una pared dental justifican una revisión. Se valora cuánto tejido sano queda, si hay caries bajo restauraciones antiguas y si el nervio está afectado. En algunos casos se necesita primero una endodoncia o una limpieza de encía; en otros, una restauración parcial conserva más diente que una corona completa.
+
+### ¿Duele el tratamiento de una corona dental?
+
+La preparación se realiza con anestesia local cuando procede, de modo que no deberíais sentir dolor durante el tratamiento. Después puede aparecer sensibilidad durante unos días, sobre todo si el diente estaba muy deteriorado. Dolor espontáneo persistente, inflamación, movilidad o sensación de mordida alta son motivos para contactar con la clínica y revisarlo.
+
+### ¿Merece la pena una corona en el mismo día?
+
+Merece la pena cuando reúne las condiciones clínicas adecuadas y os aporta una ventaja real, como evitar una provisional o una visita adicional. No merece la pena forzarla si la encía sangra, hay caries activa, falta espacio, la mordida requiere más análisis o el resultado estético necesita pruebas de color. La mejor corona no es la más rápida: es la que respeta el diente y funciona bien a largo plazo.
+
+### ¿Qué pasa si tengo una endodoncia?
+
+Un diente endodonciado puede necesitar una corona si ha perdido mucha estructura y existe riesgo de fractura, especialmente en molares. No todos los dientes endodonciados se coronan de la misma forma. Se estudia la cantidad de tejido remanente, la posición y las fuerzas de mordida antes de decidir.
+
+### ¿Cuánto tarda adaptarse a una corona nueva?
+
+Lo habitual es que la boca se acostumbre pronto, pero una sensación de contacto excesivo al cerrar no debe ignorarse. Si notáis que ese diente toca antes que los demás, pedid revisión. Una pequeña corrección puede evitar que una molestia se mantenga en el tiempo.
+
+### ¿Cómo se cuida una corona dental?
+
+Se cuida como un diente propio: cepillado meticuloso y limpieza interdental diaria. La zona donde se une la corona al diente necesita especial atención, porque ahí pueden aparecer caries o inflamación de encía si se acumula placa. Si apretáis los dientes, la férula indicada por el profesional puede ser parte del mantenimiento.
+
+## ¿Qué tecnología usamos en Debod para una corona dental en el mismo día?
+
+La tecnología sirve para ver mejor y ajustar mejor; no sustituye al diagnóstico. En Debod Dental Clinic empleamos escáner intraoral para registrar digitalmente la boca y planificar restauraciones con precisión. Cuando el caso lo requiere, el TAC 3D aporta una imagen tridimensional de dientes y hueso que ayuda a tomar decisiones, especialmente si hay dudas sobre raíces, fisuras o tratamientos previos.
+
+Debod Dental Lab permite integrar el diseño y la fabricación digital de la prótesis dentro del flujo de trabajo de la clínica. Esto facilita la comunicación entre equipo clínico y laboratorio, así como la revisión de forma, textura, color y contactos. Buscamos dientes con una apariencia natural, no piezas cuadradas ni de “anuncio”. La restauración debe acompañar a vuestra sonrisa y respetar su anatomía.
+
+La fabricación digital no elimina la fase de prueba. Revisamos que la corona ajuste correctamente, que el hilo dental pase donde debe, que la encía esté respetada y que la mordida sea estable. En tratamientos complejos, una corona provisional o una fase adicional pueden ser la decisión más prudente.
+
+Si os preocupa un diente fracturado, un empaste que falla o una corona antigua, podéis [pedir cita](/contacto/) en C. de Ferraz, 24, Argüelles, 28008 Madrid. Atendemos de lunes a viernes, de 9:00 a 20:00. Tras la valoración os explicaremos las alternativas, el plan indicado y si una corona dental en el mismo día es realmente una buena opción para vuestro caso.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -6131,6 +6347,212 @@ At Debod Dental Clinic, C. de Ferraz, 24, Argüelles, 28008 Madrid, children’s
 The clinic combines digital assessment with the support of its in-house Debod Dental Lab where relevant. This helps the team explain treatment planning clearly and consider options carefully. If your child is seven or older, or you have noticed one of the warning signs described here, you can [book an appointment](/en/contact/) for an included first diagnostic visit.
 
 Debod Dental Clinic is close to Ventura Rodríguez station on Line 3, with Plaza de España and Argüelles also nearby. The clinic is open Monday to Friday, 9:00–20:00. Call +34 914 47 62 25 or email info@deboddentalclinic.com to arrange your child’s assessment.`
+},
+  'cuanto-cuesta-limpieza-dental-profesional-madrid': {
+  title: 'Professional Dental Cleaning Cost in Madrid',
+  categoryLabel: 'Services',
+  metaTitle: 'Professional Dental Cleaning Cost — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn what a professional dental cleaning costs in Madrid, what it includes, and when deeper gum treatment may be needed.',
+  excerpt: 'A clear guide to professional dental cleaning costs in Madrid: what a standard clean includes, what can change the price, and when to seek an assessment.',
+  faqs: [
+    {
+      question: 'How much does a professional dental cleaning cost in Madrid?',
+      answer: 'A standard professional dental cleaning in Madrid is commonly advertised at around €30–€70, with the exact fee depending on what is included and the condition of your gums. Your personalised plan is confirmed after an assessment.'
+    },
+    {
+      question: 'Does a dental cleaning hurt?',
+      answer: 'Most people find a routine cleaning very manageable. If your gums are inflamed, sensitive or there is heavy tartar build-up, you may notice temporary sensitivity. Tell the dental team so the appointment can be adapted for you.'
+    },
+    {
+      question: 'How long does a professional dental cleaning take?',
+      answer: 'A routine appointment often takes around 30 to 45 minutes, although it can take longer if there is more tartar or if a gum assessment is needed.'
+    },
+    {
+      question: 'What happens if tartar is below the gum line?',
+      answer: 'Tartar below the gum line may require scaling and root planing, a gum treatment that is different from a standard cleaning. It should only be recommended after a proper periodontal assessment and explained clearly, including the areas involved.'
+    },
+    {
+      question: 'How often should I have a dental cleaning?',
+      answer: 'There is no single interval for everyone. It depends on bleeding, gum health, smoking, diabetes, implants and any history of gum disease. Your clinician can recommend a suitable review schedule after examining you.'
+    }
+  ],
+  bodyMarkdown: `## What does a professional dental cleaning at Debod Dental Clinic include?
+
+At Debod Dental Clinic in Argüelles, Madrid, a professional dental cleaning begins with looking at what your mouth actually needs. A routine clean usually removes plaque, the soft bacterial film that forms every day, and tartar, the hardened deposit that brushing cannot remove. It is then followed by polishing and practical advice on how to clean more effectively at home.
+
+The first diagnostic appointment is included. This matters because a cleaning is not simply a cosmetic “freshen-up”. We check whether the gums are healthy, whether there is bleeding, and whether what appears to be a straightforward cleaning could really need gum treatment. The difference is often small on the surface, but meaningful for your oral health.
+
+## How much does a professional dental cleaning cost in Madrid? — Honest prices
+
+For a standard professional dental cleaning, published prices in Madrid commonly sit at around **€30–€70**, with a reference median of about €50 across a sample of local providers. This is an orientation rather than an official tariff, and it should not be treated as a fixed quote for every clinic or every mouth.
+
+Before booking, it is sensible to ask exactly what the advertised fee covers. Does it include an examination? Is polishing included? What about fluoride or air polishing? Are X-rays needed, and if so, why? A clear answer avoids the uncomfortable surprise of discovering that the headline price was only one part of the appointment.
+
+At Debod Dental Clinic, the final cost is confirmed after the included diagnostic visit and only after the team has assessed your gums and teeth. Where imaging contributes useful diagnostic information, digital scans or X-rays may be recommended; they are not something that should be added automatically. Flexible payment is available for up to 60 months, with **0% interest for the first 12 months and no deposit**, subject to the agreed plan.
+
+Here is the detail that can change the conversation: a standard cleaning does not treat tartar that has collected below the gum line. If this is present, the relevant treatment may be [scaling and root planing](/en/treatments/scaling-and-root-planing-arguelles-madrid/), also known as deep cleaning. It is normally planned separately after a gum assessment, often by the areas of the mouth that need it. A low-price “cleaning” and periodontal treatment are not interchangeable.
+
+## How do I know whether I am an ideal candidate?
+
+A routine professional cleaning may suit you if you have visible surface staining, tartar around the teeth, mild gum bleeding when brushing, or simply want a proper check after a gap in dental care. It can also be a good moment to improve your daily technique. Brushing twice a day with fluoride toothpaste and cleaning between the teeth every day do most of the day-to-day work; a cleaning supports that routine, rather than replacing it.
+
+Is it normal for gums to bleed when brushing? It is common, but it is not something to ignore. Bleeding, redness, swelling or persistent bad breath can be signs of gum inflammation. A professional clean and tailored hygiene advice may help when the problem is gingivitis, the early and reversible form of gum inflammation. Research suggests that hygiene instruction is the first-line measure, with professional mechanical cleaning providing added benefit rather than a substitute for home care. [A recent systematic review](https://pubmed.ncbi.nlm.nih.gov/41531192/) reached that conclusion.
+
+A standard clean may not be the right next step on its own if you have gum recession, loose teeth, ongoing bad breath, marked sensitivity, pus, or bleeding that happens without brushing. These signs can point to periodontal disease, which affects the structures supporting the teeth. In that situation, assessment comes first. The national Spanish oral health survey reported periodontal pockets in a substantial proportion of adults, which is one reason we do not assume that every patient needs the same appointment. [Read the 2020 Spanish Oral Health Survey](https://rcoe.es/articulos/115-encuesta-de-salud-oral-en-espaa-2020.pdf).
+
+What happens if you delay an assessment? Sometimes the answer is reassuring: you may only need a routine clean and a few changes at home. Sometimes it reveals deposits under the gums or another cause that needs a more focused plan. That is exactly why an honest diagnosis is more useful than booking a treatment by its name alone.
+
+## The step-by-step process at Debod
+
+First, the team listens. We ask about bleeding, sensitivity, bad breath, smoking, medical conditions such as diabetes, medication and your previous gum history. These details help us understand risk rather than making assumptions from appearance alone.
+
+Next comes the clinical examination. The gums are checked for plaque, tartar and bleeding. If there are signs that gum disease may be present, measurements around the teeth may be needed. This is called periodontal probing: a fine instrument gently measures the space between the gum and tooth. Radiographs are considered only when they add diagnostic value.
+
+If it is a routine cleaning, plaque and surface tartar are removed with ultrasonic equipment and hand instruments where appropriate. Think of tartar as limescale on a tap: daily care slows its build-up, but once it has hardened, it needs professional removal. The teeth can then be polished, and the appointment ends with advice tailored to the spaces between your own teeth.
+
+Some patients ask whether air polishing is better. It can be a useful way to remove surface deposits and staining in selected cases, and it may be quicker than conventional polishing. It does not replace gum treatment when deposits are below the gum line. A small crossover clinical study found less treatment time with erythritol air polishing, without a significant difference in pain or patient preference. [See the clinical study](https://pubmed.ncbi.nlm.nih.gov/42830345/).
+
+If restorative work is also being planned, digital records can help the wider treatment plan. Debod Dental Lab, our in-house digital laboratory, supports this work when restorations are needed. A cleaning itself does not require a laboratory, but healthy gums give every later treatment a better starting point. This is especially relevant before considering [porcelain veneers](/en/treatments/porcelain-veneers-arguelles-madrid/) or dental crowns. Veneers should never be placed over inflamed gums, active decay or an untreated bite problem.
+
+## Questions we are always asked before booking an appointment
+
+### Does a professional dental cleaning hurt?
+
+For most people, a routine cleaning is comfortable. You may feel vibration from ultrasonic equipment, water and pressure around tartar deposits. If your gums are inflamed or your teeth are sensitive, certain areas can feel sharper. Let the team know before and during the appointment. The approach can be adjusted, and any need for a more involved treatment can be discussed properly rather than rushed.
+
+### How long does a dental cleaning take?
+
+A standard clean often takes around 30 to 45 minutes. The timing varies with the amount of tartar, staining, sensitivity and whether a gum assessment is needed. If the team finds signs of periodontal disease, it is better to pause and explain the next steps than try to squeeze deeper treatment into a routine cleaning slot.
+
+### How long do the results last?
+
+The smooth, fresh feeling is immediate, but plaque starts forming again naturally. The longer-term result depends on daily brushing, interdental cleaning, diet, smoking and your individual gum risk. Professional cleaning is most helpful when paired with a technique you can maintain at home. A randomised clinical trial found the clearest short-term gum improvement when hygiene instruction was combined with professional prophylaxis. [Read the trial](https://pubmed.ncbi.nlm.nih.gov/278698/).
+
+### Is there a guarantee?
+
+Healthcare is not a product with a fixed, identical outcome for every person, so it would not be honest to promise that a single cleaning prevents future gum disease or that bleeding will disappear on a set date. What you should expect is a careful assessment, clear explanations and a treatment recommendation based on your findings. If you need deeper cleaning, the plan should identify why and which areas are involved.
+
+### Is a routine cleaning enough if my gums bleed?
+
+Sometimes, yes. Sometimes, no. Mild inflammation caused by plaque may improve with routine cleaning and better home hygiene. Persistent bleeding, deep gum spaces or bone loss can require periodontal care beyond a standard clean. How do I know if I need it? The answer comes from an examination, and where appropriate, gum measurements and imaging.
+
+### Is it worth having a cleaning if I brush well?
+
+Yes, for many people, because tartar can form in places a toothbrush does not fully reach. Yet it should not be seen as permission to neglect daily cleaning. A professional appointment is like having a skilled check of your routine: it removes what has hardened, shows where plaque tends to collect, and helps you make small changes that are easier to keep.
+
+## Why choose Debod Dental Clinic in Argüelles?
+
+Debod Dental Clinic offers a calm, patient-focused approach a short walk from the Temple of Debod, at C. de Ferraz, 24, Argüelles, 28008 Madrid. We believe in honest dentistry: clear findings, no surprise treatment decisions and a plan that begins with what your mouth needs today.
+
+The included diagnostic first visit gives you space to ask questions before committing to treatment. If your needs go beyond cleaning, the clinic can coordinate digital planning and care with qualified dental specialists. Debod Dental Lab, our in-house digital laboratory, is available when restorative treatment forms part of that later plan.
+
+Whether you live in Madrid or are visiting the city, you can [book an appointment](/en/contact/) and ask what the consultation will involve. We are close to Ventura Rodríguez metro station on Line 3, with Plaza de España and Argüelles also nearby. A professional cleaning may be simple. The right diagnosis behind it is what makes it worthwhile.`
+},
+  'corona-dental-mismo-dia-madrid': {
+  title: 'Same-Day Dental Crown: How an In-House Lab Works',
+  categoryLabel: 'Cosmetic Dentistry',
+  metaTitle: 'Same-Day Dental Crown — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn how a same-day dental crown and an in-house dental lab work in Argüelles, Madrid, and when this option may suit you.',
+  excerpt: 'Could you leave with a new dental crown on the same day? It can be possible, but only after a careful assessment of your tooth, gums and bite.',
+  faqs: [
+    {
+      question: 'Can I get a dental crown in one day?',
+      answer: 'Sometimes. A same-day crown may be possible when the tooth, gums, bite and available clinical time are suitable. A proper examination is needed before confirming it.'
+    },
+    {
+      question: 'Does fitting a same-day dental crown hurt?',
+      answer: 'The tooth preparation is normally carried out with local anaesthetic, so you should not feel pain during treatment. Some temporary sensitivity afterwards can occur and should be reviewed if it persists.'
+    },
+    {
+      question: 'Is a same-day crown better than a conventional crown?',
+      answer: 'Not automatically. Same-day treatment can avoid a temporary crown and a second appointment, but the most suitable material and workflow depend on the tooth, bite, appearance and clinical findings.'
+    },
+    {
+      question: 'How long does a same-day dental crown appointment take?',
+      answer: 'It usually takes several hours because the tooth must be assessed, prepared, scanned, designed, made, checked and fitted. The exact time depends on the individual case.'
+    },
+    {
+      question: 'What happens if I am not suitable for a same-day crown?',
+      answer: 'A conventional crown, a temporary crown, an onlay, an endocrown, periodontal treatment or root canal treatment may be more appropriate. The recommendation should follow diagnosis, not speed.'
+    }
+  ],
+  bodyMarkdown: `## The Debod team’s perspective on same-day dental crowns
+
+At Debod Dental Clinic in Argüelles, Madrid, we understand why the idea of a same-day dental crown is appealing. A broken tooth, a lost filling or a crown that has come loose can interrupt work, meals and confidence. Modern digital dentistry can sometimes allow a crown to be planned, made and fitted in one appointment. **Sometimes is the key word.**
+
+A crown is a custom-made cover that restores a tooth when too much of its structure has been lost or weakened. It may be considered after a large cavity, a fracture, a leaking old restoration or root canal treatment. Yet a sore tooth does not automatically need a crown. In some cases, a filling, a partial ceramic restoration or treatment for the nerve of the tooth may preserve more healthy tissue.
+
+Is it normal to want the quickest solution when a tooth breaks? Of course. Still, a crown should never be selected like an off-the-shelf replacement part. The tooth, gum health and the way you bite together all need to be assessed first. That careful decision is what protects the result over time.
+
+A same-day crown workflow may avoid a temporary crown and a return appointment when the case is appropriate. It does not mean rushing diagnosis. Our first diagnostic visit is included, allowing the team to examine the situation before any definitive recommendation is made.
+
+## What most clinics do not tell you about same-day dental crowns
+
+The phrase “in-house laboratory” can describe different things. One clinic may have a digital scanning and milling system on site, allowing a single ceramic crown to be manufactured during the appointment. Another may work closely with an integrated dental laboratory, where a dental technician designs and finishes restorations but requires more time for detailed layering, shade work or clinical try-ins.
+
+Both approaches can be valuable. They are not interchangeable, and neither makes every crown a same-day crown.
+
+A typical digital appointment begins with examination and imaging where indicated. The dentist checks for active decay, cracks, gum inflammation, the health of the dental nerve, bone support, available space and bite forces. If you clench or grind your teeth, that matters too. A crown is rather like a well-made shoe: it may look excellent, but it will fail early if it has not been fitted to the way you walk.
+
+The tooth is then prepared as conservatively as the clinical situation allows, usually under local anaesthetic. An intraoral scanner captures a detailed digital impression without conventional impression material. The crown is designed digitally, manufactured from a ceramic block, refined, tried in, checked against the bite and cemented when the fit is satisfactory.
+
+What happens if a crown is made quickly but the bite is not checked carefully? Even a tiny high point can make the tooth feel as though it hits first, causing discomfort when chewing and placing unnecessary force on the restoration. This is why the fitting stage is not a formality.
+
+Research supports the use of well-indicated monolithic CAD/CAM ceramic crowns, although their outcome depends on the material, preparation, cementation, bite and maintenance. A four-year clinical study of posterior lithium disilicate crowns made in the clinic reported a 95% cumulative survival rate, while recognising that complications can occur. [Read the clinical study](https://pubmed.ncbi.nlm.nih.gov/31565848/). Another clinical cohort found that marginal integrity, fracture and loss of retention were among the reasons some crowns required attention. [Read the cohort study](https://pubmed.ncbi.nlm.nih.gov/34109361/).
+
+**Speed is a logistical benefit, not a promise of superior longevity.** The right crown is the one that suits the individual tooth.
+
+## Our clinical experience
+
+Every treatment plan at Debod Dental Clinic begins with the same question: can we preserve the tooth with a less extensive restoration? A crown covers the whole visible part of a tooth, so it is not automatically the most conservative option.
+
+Consider this hypothetical example, not a real patient: a 40-year-old with a cracked old filling in a back tooth may appear to need a crown at first glance. After examination, the tooth may instead be suitable for an onlay, a partial ceramic restoration that replaces weakened areas while preserving sound enamel. In another hypothetical situation, deep decay may be close to the nerve. Root canal treatment or a staged approach could be safer before any final crown is fitted.
+
+There are also situations where a same-day crown can be a sensible option. For example, a hypothetical patient with a stable root-treated molar, healthy gums, enough remaining tooth structure and a manageable bite may be assessed as suitable for digital treatment in one visit. The decision would depend on the examination, scans and clinical findings, not on a marketing promise.
+
+How do I know if I need a dental crown? Pain when biting, a visible crack, sensitivity, a large failing filling or a broken tooth are reasons to arrange an assessment. They are not diagnoses by themselves. Our [dental crown treatment page](/en/treatments/dental-crowns-arguelles-madrid/) explains how crowns can fit into a wider restorative plan.
+
+A crown also needs a healthy foundation. Active gum disease, untreated decay and uncontrolled clenching should be addressed first. The same principle applies to cosmetic treatment: a restoration should respect natural shape, texture and colour rather than create teeth that look flat, overly square or artificial.
+
+## Questions frequently asked about same-day dental crowns
+
+### Can I get a dental crown in one day?
+
+It may be possible if the diagnosis is clear and the tooth, gums and bite are suitable. Some teeth need further treatment, a temporary restoration or a conventional laboratory workflow. The dentist should confirm this after assessment.
+
+### Does a same-day dental crown hurt?
+
+The preparation stage is normally done with local anaesthetic. You should not feel pain during treatment, although pressure and vibration can be noticeable. Mild sensitivity after treatment can happen. Persistent spontaneous pain, swelling or pain that worsens should be reviewed promptly.
+
+### How long does a same-day dental crown take?
+
+The appointment commonly takes several hours because scanning, design, manufacturing, finishing, fitting and bite adjustment all take time. How long does it take in your case? That depends on the tooth, the chosen material and whether unexpected findings appear during treatment.
+
+### Is it worth getting a same-day crown?
+
+It may be worth it if avoiding a temporary crown and a second visit suits your circumstances and the clinical case is appropriate. It is not necessarily the best choice where complex colour matching, detailed aesthetic characterisation or a more cautious staged process is needed.
+
+### What happens if my tooth cannot be restored with a crown?
+
+The team will discuss realistic alternatives. Depending on the cause, these may include an onlay, root canal treatment, extraction or replacement options such as [dental implants](/en/treatments/dental-implants-arguelles-madrid/). An implant is not a shortcut for a tooth that can be predictably preserved.
+
+### What should I do after the crown is fitted?
+
+Brush twice daily, clean between the teeth each day and attend reviews. Contact the clinic if you notice a high bite, persistent pain, swelling, mobility, a crack or a loose crown. Patients who grind their teeth may be advised to use a protective night guard.
+
+## What technology do we use at Debod for same-day dental crowns?
+
+Digital planning helps us make decisions more clearly, but it never replaces clinical judgement. At Debod Dental Clinic, our digital workflow can include an intraoral scanner to create a detailed three-dimensional record of the tooth and surrounding teeth. This supports crown design, fit checks and communication about the proposed treatment.
+
+When the clinical situation requires it, three-dimensional imaging such as a CBCT scan may help assess roots, bone or hidden anatomical details. A CBCT is not needed for every crown. We only recommend imaging when it can answer a genuine diagnostic question.
+
+Debod Dental Lab is our in-house digital laboratory resource. Working closely between the clinical and technical sides of the process helps with design, material selection and individual characterisation. The dentist diagnoses, prepares the tooth and fits the restoration; the dental technician manufactures the custom device to the prescription. This separation of roles supports traceability and careful workmanship.
+
+A crown may be made from materials such as lithium disilicate or monolithic zirconia. Lithium disilicate can offer attractive translucency in selected cases. Zirconia is often considered where strength is a priority, particularly in posterior teeth. No material is universally best. A recent randomised clinical trial comparing monolithic CAD/CAM materials reinforces the need to select the material for the individual case rather than for speed alone. [Read the trial](https://pubmed.ncbi.nlm.nih.gov/41090893/).
+
+If you are considering a same-day dental crown in Madrid, ask what is being proposed: a full crown or a partial restoration, which material is planned, whether a temporary may be needed and how your bite will be checked. You can also ask for the treatment plan and prosthesis documentation in writing.
+
+For patients travelling within Madrid, Debod Dental Clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, España, near Ventura Rodríguez station. To discuss a damaged tooth or a possible crown, [book an appointment](/en/contact/) and let us assess whether same-day treatment is genuinely suitable for you.`
 },
   // ← Agent appends new EN overlays here
 }
