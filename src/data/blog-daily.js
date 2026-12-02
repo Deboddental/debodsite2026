@@ -3313,6 +3313,235 @@ La fabricación digital no elimina la fase de prueba. Revisamos que la corona aj
 
 Si os preocupa un diente fracturado, un empaste que falla o una corona antigua, podéis [pedir cita](/contacto/) en C. de Ferraz, 24, Argüelles, 28008 Madrid. Atendemos de lunes a viernes, de 9:00 a 20:00. Tras la valoración os explicaremos las alternativas, el plan indicado y si una corona dental en el mismo día es realmente una buena opción para vuestro caso.`
 },
+  {
+  slug: 'sensibilidad-dental-causas-solucion-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Sensibilidad dental: causas y solución',
+  publishDate: '2026-12-02',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Sensibilidad dental: causas y solución — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre las causas y soluciones para la sensibilidad dental en Madrid: cuándo preocuparse y cómo tratarla.',
+  excerpt: '¿Te molestan el frío, el dulce o el cepillado? Te explicamos por qué aparece la sensibilidad dental y qué opciones ayudan de verdad.',
+  heroImageUrl: '/Images/blog/webp/encias-retraidas.webp',
+  faqs: [
+    {
+      question: '¿Duele el tratamiento para la sensibilidad dental?',
+      answer: 'Los tratamientos conservadores, como una pasta desensibilizante o un barniz aplicado en clínica, no suelen doler. Si el origen es una caries, una fisura o una enfermedad de encías, el tratamiento dependerá de ese diagnóstico.'
+    },
+    {
+      question: '¿Cuánto cuesta tratar la sensibilidad dental?',
+      answer: 'Depende de la causa y del tratamiento necesario. No es igual ajustar hábitos y recomendar un dentífrico que sellar una zona localizada, restaurar un diente o tratar encías. Tras la valoración se explica el plan y el presupuesto por escrito.'
+    },
+    {
+      question: '¿Cuánto tarda en mejorar la sensibilidad dental?',
+      answer: 'Con un dentífrico desensibilizante, algunas personas notan alivio a partir de dos semanas; la respuesta puede requerir varias semanas de uso continuado. Si persiste, conviene revisar la causa en consulta.'
+    },
+    {
+      question: '¿Es urgente la sensibilidad dental?',
+      answer: 'No siempre. El dolor breve ante frío o aire puede corresponder a hipersensibilidad dentinaria, pero dolor espontáneo, nocturno, pulsátil, prolongado o acompañado de hinchazón requiere una valoración pronta.'
+    },
+    {
+      question: '¿Es normal que un solo diente tenga mucha sensibilidad?',
+      answer: 'No conviene darlo por hecho. Una molestia localizada en una sola pieza puede relacionarse con caries, una fisura, una restauración filtrada o inflamación del nervio dental, entre otras causas.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es la sensibilidad dental? — La respuesta directa
+
+La sensibilidad dental es un dolor breve, agudo y localizado que aparece al tomar algo frío, comer dulce o ácido, respirar aire frío o cepillarse. Suele ocurrir cuando queda expuesta la dentina, la capa situada bajo el esmalte y la encía. En Debod Dental Clinic en Argüelles, Madrid, primero comprobamos que se trate realmente de sensibilidad y no de otro problema que necesite un tratamiento distinto.
+
+La dentina tiene unos canales microscópicos, llamados túbulos dentinarios. Cuando están abiertos, los cambios de temperatura o el contacto desplazan líquido en su interior y activan el nervio. Como cuando una corriente de aire entra por una ventana mal cerrada: no hace falta que sea muy fuerte para notarla.
+
+No es exactamente lo mismo que “dolor de muelas”. La hipersensibilidad suele ser rápida y se va al retirar el estímulo. Hay una diferencia que cambia por completo el enfoque: si el dolor se queda, despierta por la noche o late, no debemos tratarlo como una simple sensibilidad.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Una sensibilidad que te hace evitar el agua fría, masticar de un lado o cepillarte con menos cuidado termina afectando a tu día a día. También puede favorecer que se acumule placa bacteriana en zonas que evitáis cepillar por miedo a la molestia.
+
+La causa puede estar en una recesión de encía, es decir, una encía que ha bajado y deja parte de la raíz a la vista. También en el desgaste del esmalte por bebidas ácidas, reflujo, bruxismo —apretar o rechinar los dientes—, un cepillado demasiado fuerte o una pasta abrasiva. A veces hay caries, una restauración defectuosa o una pequeña fisura que imita la sensibilidad.
+
+¿Es normal que moleste después de un blanqueamiento o de una [limpieza dental](/tratamientos/examenes-dentales-y-limpiezas-dentales-arguelles-madrid/)? Puede pasar de forma transitoria en algunas personas, pero no se debe asumir que todo dolor posterior es normal. Si la molestia es intensa, localizada o no mejora, hay que revisarla.
+
+La evidencia disponible indica que ciertos dentífricos desensibilizantes pueden reducir la sensibilidad, sobre todo los que contienen fluoruro estanoso; el nitrato potásico al 5 % también ha mostrado mejoría frente a placebo en ensayos clínicos. La respuesta no es idéntica en todas las personas y el producto no sustituye al diagnóstico de la causa. Puedes consultar una revisión reciente de ensayos sobre dentífricos desensibilizantes en [Periodontology 2000](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/prd.70088) y un ensayo sobre nitrato potásico en [PubMed](https://pubmed.ncbi.nlm.nih.gov/42336824/).
+
+## ¿Qué causa la sensibilidad dental?
+
+La sensibilidad aparece cuando se pierde la barrera natural que protege la dentina. El esmalte protege la corona del diente y la encía cubre la raíz. Si cualquiera de las dos defensas se reduce, los estímulos llegan con más facilidad a esos canales microscópicos.
+
+La erosión ácida es una causa frecuente. Refrescos, bebidas energéticas, cítricos o picoteos ácidos repetidos no tienen por qué desaparecer de vuestra vida, pero sí conviene reducir su frecuencia y no mantenerlos en la boca. El reflujo y los vómitos recurrentes también pueden desgastar el esmalte y requieren valoración médica y dental.
+
+El cepillado agresivo suma desgaste, especialmente si se hace justo después de tomar algo ácido. En ese momento el esmalte está más vulnerable. Esperar unos 30 minutos antes de cepillarse suele ser una medida prudente. Una técnica suave con cepillo extrasuave protege mejor que frotar con fuerza: los dientes no se limpian mejor por “rascar” más.
+
+La enfermedad periodontal puede provocar recesión de encía. Cuando hay inflamación, sangrado o bolsas alrededor de los dientes, la prioridad es tratar la salud de las encías; en esos casos puede ser necesaria una [limpieza dental profunda](/tratamientos/limpieza-dental-profunda-arguelles-madrid-espana/) o un tratamiento periodontal específico. Y queda una cuestión que no se debe pasar por alto: una sola pieza extremadamente sensible no siempre se arregla cambiando de pasta.
+
+## Preguntas frecuentes
+
+### ¿Duele el tratamiento para la sensibilidad dental?
+
+Habitualmente, las medidas iniciales no duelen. El dentífrico desensibilizante se usa en casa y los barnices o selladores se aplican sobre la zona expuesta en consulta. Si el diagnóstico revela caries profunda, fisura o inflamación del nervio, el tratamiento puede ser diferente y se explicará antes de empezar.
+
+### ¿Cuánto cuesta tratar la sensibilidad dental?
+
+El coste depende de por qué ha aparecido. Puede bastar con pautas de higiene y seguimiento, o hacer falta tratar una caries, una restauración desgastada, el bruxismo o las encías. No es responsable dar una cifra sin explorar; la primera visita diagnóstica en Debod Dental Clinic está incluida y permite plantear alternativas con un presupuesto claro.
+
+### ¿Cuánto tarda en hacer efecto una pasta para sensibilidad dental?
+
+¿Merece la pena esperar? Si el patrón encaja con hipersensibilidad y no hay señales de alarma, sí puede ser razonable usarla de forma constante durante dos a ocho semanas. Se recomienda cepillarse dos veces al día, escupir el exceso y no enjuagarse abundantemente justo después para que los ingredientes permanezcan más tiempo sobre el diente.
+
+Si no hay mejoría, no aumentéis la presión del cepillo ni cambiéis de producto cada pocos días. Toca revisar el diagnóstico. La sensibilidad persistente puede necesitar un barniz, un sellador, una restauración o tratar su origen.
+
+### ¿Qué pasa si sigo tomando bebidas frías con sensibilidad dental?
+
+No ocurre una urgencia por tomar algo frío, pero el estímulo puede ser molesto y llevaros a evitar bebidas o alimentos. Lo útil es identificar qué expone la dentina. Beber agua después de una bebida ácida y reducir la frecuencia de esos contactos ayuda más que prohibir sin criterio alimentos saludables.
+
+### ¿Es normal que la sensibilidad aparezca de repente?
+
+Puede aparecer al avanzar una recesión, tras un cambio de hábitos, por desgaste o después de determinados tratamientos. Aun así, la aparición brusca en un diente concreto merece exploración. Caries, fisuras, empastes filtrados o problemas de pulpa pueden dar síntomas parecidos.
+
+### ¿Necesito una endodoncia por sensibilidad dental?
+
+No de rutina. La endodoncia se reserva para situaciones en las que el nervio dental presenta un daño irreversible u otra patología que la justifique. Para la hipersensibilidad dentinaria confirmada, el objetivo es proteger o sellar la dentina y corregir la causa, no tratar el nervio sin necesidad.
+
+Un ensayo clínico encontró reducción del dolor con un sellador ionomérico en áreas localizadas, con seguimiento de varios meses frente a comparadores. Es una opción que puede valorarse cuando el autocuidado no basta, no una promesa de resultado idéntico para cada caso. Puedes revisar el estudio en [PubMed](https://pubmed.ncbi.nlm.nih.gov/34676918/).
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Anota qué desencadena la molestia: frío, calor, dulce, cepillado, aire o mordida.
+- Fíjate en si afecta a un diente o a varias zonas, y cuánto dura después del estímulo.
+- Lleva información sobre blanqueamientos, férulas, reflujo, bruxismo o tratamientos recientes.
+- No dejes de cepillarte por miedo al dolor; cambia a un cepillo extrasuave y baja la presión hasta la revisión.
+
+En consulta se exploran dientes, encías, mordida y restauraciones. Según lo que veamos, pueden ser útiles radiografías o un escáner intraoral. No todos los casos requieren las mismas pruebas. Si hay desgaste o recesión, se estudia qué factor lo mantiene antes de poner una solución superficial; tapar una gotera sin revisar el tejado suele durar poco.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Pide valoración pronta si el dolor aparece solo, es pulsátil, dura mucho tras frío o calor, empeora de noche o te impide dormir. También si hay hinchazón en cara o encía, fiebre, mal sabor persistente, un traumatismo dental o dolor intenso al morder.
+
+Estas señales no son el patrón típico de hipersensibilidad dentinaria y pueden indicar infección, fisura, caries profunda o inflamación del nervio. No conviene esperar a que “se pase”. Si el problema está relacionado con una muela rota o una restauración, tratarlo a tiempo permite elegir opciones más conservadoras, como una [corona dental](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) cuando está indicada.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic trabajamos desde una odontología honesta: primero identificar qué provoca la sensibilidad y después explicar qué alternativas tienen sentido en vuestro caso. La primera visita diagnóstica está incluida y no se plantea un tratamiento definitivo sin valorar dientes, encías y mordida.
+
+La planificación digital con escáner intraoral ayuda a registrar el estado de la boca con precisión cuando es necesario. Si el caso requiere restaurar zonas de desgaste o proteger un diente, contamos con Debod Dental Lab, nuestro laboratorio propio digital, para coordinar el trabajo clínico y de laboratorio.
+
+Estamos en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, cerca de Ventura Rodríguez (L3). Atendemos de lunes a viernes, de 9:00 a 20:00. Puedes [pedir cita](/contacto/) o llamar al +34 914 47 62 25 para una valoración.`
+},
+  {
+  slug: 'financiar-carillas-dentales-madrid',
+  category: 'odontologia-estetica',
+  categoryLabel: 'Odontología Estética',
+  title: 'Financiar carillas dentales en Madrid',
+  publishDate: '2026-12-02',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Financiar carillas dentales en Madrid — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre cómo financiar carillas dentales en Madrid, qué revisar en las cuotas y cuándo conviene valorar el tratamiento.',
+  excerpt: '¿Estás pensando en carillas? Te contamos qué financiación hay, qué debe incluir el presupuesto y cómo decidir con tranquilidad.',
+  heroImageUrl: '/Images/blog/webp/carillas-vs-coronas.webp',
+  faqs: [
+    {
+      question: '¿Se pueden financiar las carillas dentales en Madrid?',
+      answer: 'Sí. En Debod Dental Clinic ofrecemos financiación sin entrada de hasta 60 meses y 0% de interés durante los primeros 12 meses, siempre sujeta a aprobación.'
+    },
+    {
+      question: '¿Qué debe incluir un presupuesto de carillas?',
+      answer: 'Debe detallar diagnóstico, tratamientos previos necesarios, número de carillas, provisionales si proceden, férula, revisiones y condiciones de financiación.'
+    },
+    {
+      question: '¿Duele ponerse carillas dentales?',
+      answer: 'El procedimiento suele ser bien tolerado. Si hace falta preparar ligeramente el diente, se utiliza anestesia local para que la experiencia sea cómoda.'
+    },
+    {
+      question: '¿Cuánto duran las carillas de porcelana?',
+      answer: 'Su duración depende del material, la mordida, el mantenimiento y el diseño. La evidencia clínica disponible refleja una supervivencia alta a diez años, aunque pueden necesitar reparación o recambio.'
+    },
+    {
+      question: '¿Puedo financiar carillas si tengo caries o encías inflamadas?',
+      answer: 'La financiación puede estudiarse, pero primero hay que tratar la causa. Las caries activas, la inflamación de encías y los problemas de mordida deben estabilizarse antes de plantear carillas.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué incluye financiar carillas dentales en Debod Dental Clinic?
+
+Sí, es posible financiar carillas dentales en Madrid en Debod Dental Clinic, siempre tras estudiar el caso y la aprobación de la financiación. La primera visita diagnóstica está incluida: revisamos salud dental, encías, mordida y objetivo estético antes de hablar de un plan realista.
+
+Las carillas son láminas finas que se adhieren a la parte visible del diente para mejorar color, forma, pequeños espacios, desgaste o fracturas. Pueden fabricarse en cerámica o composite, pero no son una solución automática para cualquier sonrisa. Primero hay que saber qué está ocurriendo debajo.
+
+Financiar un tratamiento estético puede ayudar a distribuir el pago, pero no debería hacer que se elija deprisa. La pregunta útil no es solo “¿cuánto pago al mes?”, sino “¿qué tratamiento necesito de verdad y qué incluye?”. Esa diferencia evita sorpresas cuando ya has empezado.
+
+En Argüelles atendemos este proceso con una idea sencilla: la estética debe respetar la función y la salud. Un diente bonito que duele al morder, o una encía que sangra alrededor de una carilla, no es un buen resultado. Más adelante veremos qué revisamos antes de confirmar si eres candidato.
+
+## ¿Cuánto cuesta financiar carillas dentales en Madrid? — Precios honestos
+
+No sería honesto dar una cifra cerrada sin verte. El importe depende del número de dientes a tratar, el material elegido, si hay que resolver caries o inflamación antes, si se necesita una férula nocturna y del trabajo de planificación. El precio real se confirma tras la primera visita diagnóstica incluida y el estudio con escáner intraoral; cuando procede, también con TAC 3D.
+
+En Debod Dental Clinic disponemos de **financiación sin entrada de hasta 60 meses**, con 0% de interés durante los primeros 12 meses, sujeta a aprobación. Antes de firmar, conviene pedir que el presupuesto se presente desglosado. No solo el coste de las carillas: también diagnóstico, tratamientos previos, provisionales si hacen falta, férula, revisiones y cualquier fase posterior prevista.
+
+¿Merece la pena financiar unas carillas? Puede merecerla si el plan está bien indicado y conoces el coste total, no únicamente la cuota. Una cuota baja repartida en más tiempo puede cambiar el coste final si hay intereses, comisiones o productos vinculados. Es como mirar un billete de avión: el precio de salida no sirve de mucho si luego aparecen cargos que no esperabas.
+
+Para créditos al consumo, el Banco de España explica que deben facilitarte la Información Normalizada Europea antes de contratar y que, con carácter general, existe derecho de desistimiento en los 14 días naturales siguientes. Puedes consultar sus indicaciones sobre [crédito al consumo](https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/prestamopersonal/guia-textual/tiposprestamospe/El_credito_al_consumo.html) antes de tomar una decisión.
+
+Hay una parte que a veces se pasa por alto: si quieres aclarar tus dientes naturales, conviene planificar el blanqueamiento antes de colocar las carillas. Una carilla ya cementada no cambia de color con el blanqueamiento. Decidirlo al principio puede evitar que, unos meses después, notes diferencias de tono que no estaban previstas.
+
+## ¿Cómo saber si soy candidato ideal?
+
+Las carillas pueden ser una buena opción cuando hay alteraciones de color que no responden como esperas al blanqueamiento, pequeñas fracturas, desgaste moderado, bordes irregulares o espacios leves entre dientes. También pueden ayudar a equilibrar proporciones en una sonrisa, siempre que la mordida y los tejidos estén estables.
+
+La candidatura no se decide mirando únicamente una foto. Se valoran el esmalte disponible, las encías, los hábitos, el desgaste, la mordida y las expectativas. La conservación del esmalte condiciona el pronóstico: un metaanálisis clínico observó mejores resultados en carillas adheridas mayoritariamente a esmalte que en casos con exposición severa de dentina. Puedes revisar el estudio en [PubMed](https://pubmed.ncbi.nlm.nih.gov/38604905/).
+
+No es buena idea colocar carillas con encías inflamadas, que suelen verse rojas o sangrar al cepillado. Las encías deben estar sanas, con un aspecto rosa coral, antes de empezar. Tampoco deben cubrir caries activas ni usarse para disimular una mala mordida relevante sin abordarla. En esos casos, puede ser necesario realizar una [limpieza dental profunda](/tratamientos/limpieza-dental-profunda-arguelles-madrid-espana/), tratar las caries o estudiar alternativas como los [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/).
+
+¿Qué pasa si aprieto o rechino los dientes? El bruxismo no siempre excluye las carillas, pero obliga a evaluar bien la causa y a proteger el resultado. A menudo se indica una férula nocturna, una pieza a medida que amortigua las fuerzas mientras duermes. Ignorarlo sería parecido a poner una funda nueva en un sofá sin reparar antes el muelle roto que la está dañando.
+
+Tampoco buscamos dientes cuadrados ni una sonrisa idéntica a un anuncio. La belleza natural conserva pequeñas texturas, transparencias y formas acordes a cada cara. El objetivo es que la sonrisa encaje contigo, no que parezca prestada. Y todavía falta una parte útil: saber cómo se transforma ese criterio clínico en un tratamiento concreto.
+
+## El proceso paso a paso en Debod
+
+La primera cita sirve para escuchar qué te preocupa y examinar la boca completa. Se revisan dientes, encías, mordida y hábitos. Hacemos fotografías clínicas y escáner intraoral para obtener un modelo digital de la boca sin recurrir, en muchos casos, a las impresiones convencionales. Si el caso lo requiere, el estudio se completa con radiografías o TAC 3D.
+
+Después diseñamos el plan. Puede incluir una prueba estética o mock-up: una previsualización orientativa que permite valorar tamaño, forma y proporción antes de fabricar las carillas definitivas. No es una promesa de resultado idéntico, pero ayuda a conversar con claridad sobre lo que se busca y sobre los límites de cada caso.
+
+Cuando es necesaria una preparación del diente, se intenta que sea mínima y compatible con una adhesión segura. “Sin tallado” no es una etiqueta que sirva para todos. Forzar una carilla sin preparación cuando el caso necesita espacio puede producir volumen excesivo o un contorno poco natural. Cada diente pide su propio diseño.
+
+La fabricación se coordina con **Debod Dental Lab**, nuestro laboratorio propio digital. Esto facilita controlar detalles como el color, la textura y la forma durante el proceso. En la prueba y cementado comprobamos ajuste, mordida y estética; después explicamos higiene, revisiones y, si corresponde, el uso de férula.
+
+¿Cuánto tarda el proceso? Depende del número de piezas, de si hace falta tratar algo antes y de la complejidad del diseño. No conviene acelerar una fase de diagnóstico por encajarla en una fecha concreta. Una revisión de estudios clínicos estimó una supervivencia acumulada de carillas cerámicas del 95,5% a diez años, con fractura y descementado entre los motivos de fallo más comunes; puedes consultar la revisión en [PubMed](https://pubmed.ncbi.nlm.nih.gov/33807504/). Precisamente por eso, la planificación y el mantenimiento cuentan tanto.
+
+## Preguntas que siempre nos hacen antes de pedir cita
+
+### ¿Duele el tratamiento de carillas?
+
+Suele ser un procedimiento cómodo. Si hay que preparar mínimamente algún diente, se emplea anestesia local. Puede aparecer sensibilidad transitoria en algunos casos, sobre todo si había desgaste previo o se han realizado tratamientos asociados. Lo valoramos antes para que sepas qué esperar.
+
+### ¿Cuánto tarda colocar carillas dentales?
+
+No hay una duración única. Tras el diagnóstico, pueden ser necesarias varias citas para el diseño, las pruebas, la fabricación y el cementado. Si hay que tratar encías, caries o problemas de mordida, esa fase va primero. La rapidez no debe sustituir a una indicación correcta.
+
+### ¿Es normal que una carilla se despegue o se fracture?
+
+No es lo habitual, pero puede ocurrir. La mordida, el bruxismo, traumatismos y ciertos hábitos influyen. Si sucede, no intentes pegarla en casa. Guarda la pieza si la tienes y pide revisión. A veces se puede recementar; en otras ocasiones hay que repararla o sustituirla.
+
+### ¿Cuánto dura el resultado?
+
+La cerámica mantiene muy bien el color, pero una carilla no es eterna. Puede requerir reparación o recambio con el paso de los años. El cepillado, la higiene interdental, las revisiones y el uso de férula cuando está indicada ayudan a protegerla. Un ensayo clínico a diez años encontró mejores resultados de supervivencia para carillas cerámicas que para carillas indirectas de composite, aunque el composite puede ser una alternativa reparable y conservadora en casos seleccionados. Está disponible en [PubMed](https://pubmed.ncbi.nlm.nih.gov/31181242/).
+
+### ¿Tienen garantía las carillas?
+
+La cobertura concreta debe figurar por escrito en el presupuesto y depende del tratamiento realizado, del material y de las condiciones de mantenimiento. Lo responsable es explicarlo antes de empezar, junto con los riesgos previsibles y las revisiones recomendadas. Ningún profesional serio puede garantizar que un material no vaya a fracturarse nunca o que una encía no cambie con el tiempo.
+
+### ¿Qué pasa si necesito una corona en vez de una carilla?
+
+Puede ocurrir que un diente tenga una pérdida de estructura demasiado amplia para una carilla. En ese caso, quizá sea más apropiada una [corona dental](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/). No son tratamientos equivalentes: la elección depende de cuánto tejido dental queda, la carga al morder y el estado del diente.
+
+## ¿Por qué elegir Debod Dental Clinic en Argüelles?
+
+Elegir dónde financiar carillas dentales en Madrid no debería reducirse a comparar cuotas. En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, planteamos el tratamiento desde el diagnóstico y no desde una sonrisa prediseñada. La primera visita diagnóstica está incluida para poder decidir con información real.
+
+Contamos con planificación digital mediante escáner intraoral y, cuando está indicado, TAC 3D. Nuestro laboratorio propio, Debod Dental Lab, permite trabajar de cerca los detalles estéticos y funcionales del caso. El tratamiento se indica y supervisa por profesionales colegiados, con una visión conservadora: preservar tejido dental siempre que sea compatible con un resultado estable.
+
+Si estás valorando carillas, trae tus dudas sobre estética, tiempos y financiación. Revisaremos contigo qué incluye el presupuesto, qué tratamientos deben ir antes y si las carillas son realmente la opción más adecuada. Puedes [pedir cita](/contacto/) de lunes a viernes, de 9:00 a 20:00, o llamarnos al +34 914 47 62 25. Estamos cerca de Ventura Rodríguez, Plaza de España y Argüelles.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -6553,6 +6782,228 @@ A crown may be made from materials such as lithium disilicate or monolithic zirc
 If you are considering a same-day dental crown in Madrid, ask what is being proposed: a full crown or a partial restoration, which material is planned, whether a temporary may be needed and how your bite will be checked. You can also ask for the treatment plan and prosthesis documentation in writing.
 
 For patients travelling within Madrid, Debod Dental Clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, España, near Ventura Rodríguez station. To discuss a damaged tooth or a possible crown, [book an appointment](/en/contact/) and let us assess whether same-day treatment is genuinely suitable for you.`
+},
+  'sensibilidad-dental-causas-solucion-madrid': {
+  title: 'Tooth Sensitivity: Causes and Solutions',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Tooth Sensitivity: Causes and Solutions — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn about tooth sensitivity causes, safe solutions and when to see a dentist in Argüelles, Madrid.',
+  excerpt: 'A sharp twinge with cold water is common, but it should not simply be ignored. Here is how tooth sensitivity is assessed and treated.',
+  faqs: [
+    {
+      question: 'Does tooth sensitivity hurt?',
+      answer: 'Yes. Dental sensitivity usually causes a short, sharp pain when a tooth meets cold, air, sweet foods, acidic drinks or touch. Ongoing, throbbing or spontaneous pain is not the typical pattern and needs dental assessment.'
+    },
+    {
+      question: 'How much does treatment for tooth sensitivity cost?',
+      answer: 'The cost depends on the cause and the treatment needed. A desensitising toothpaste may be appropriate for some people, while others need professional fluoride treatment, a sealant, treatment for decay or gum care. A dentist can confirm the options after an examination.'
+    },
+    {
+      question: 'How long does tooth sensitivity last?',
+      answer: 'This depends on the cause. With confirmed dentine sensitivity, regular use of a suitable desensitising toothpaste may bring improvement within two to eight weeks. If sensitivity persists, worsens or affects one tooth in particular, it should be checked.'
+    },
+    {
+      question: 'Is tooth sensitivity urgent?',
+      answer: 'Brief sensitivity is not always urgent, but it should be assessed if it is persistent. Seek prompt dental care for pain that is spontaneous, throbbing, wakes you at night, lingers after hot or cold, or comes with swelling, fever or facial swelling.'
+    },
+    {
+      question: 'What happens if I ignore tooth sensitivity?',
+      answer: 'You may avoid brushing, drinking or certain foods, which can affect oral health and daily comfort. More importantly, a crack, decay, gum disease or a problem with the tooth nerve could be missed if the pain is assumed to be simple sensitivity.'
+    }
+  ],
+  bodyMarkdown: `## What is tooth sensitivity? — The direct answer
+
+Tooth sensitivity, also called dentine hypersensitivity, is a brief, sharp pain triggered by cold, air, touch, sweet foods or acidic drinks when the inner layer of the tooth becomes exposed. At Debod Dental Clinic in Argüelles, Madrid, we first check that the discomfort really is sensitivity and not decay, a crack or another dental problem.
+
+The exposed layer is called dentine. It contains tiny channels that lead towards the nerve of the tooth. Think of them as very fine drinking straws: when cold or pressure moves fluid inside them, the nerve can react with a sudden twinge. It is usually short-lived. **Persistent toothache is different and needs a prompt assessment.**
+
+Sensitivity is common, but “common” does not mean you should put up with it. The useful question is not only, “Is it normal that cold water hurts?” It is also: why has this tooth become sensitive now? The answer changes the best treatment.
+
+## Why does this matter for your dental health?
+
+Sensitivity can make everyday things surprisingly difficult: drinking water, eating fruit, breathing in cold air or brushing near the gumline. Some people start avoiding certain foods or brush less thoroughly because they expect pain. That can create a separate problem with plaque and gums.
+
+The outer enamel is the hard protective surface of the crown of a tooth. Below the gumline, the root is protected by a thinner layer. If gums recede, the root can become exposed. If enamel wears away, dentine may be exposed too. Neither situation should be guessed from symptoms alone.
+
+Several things can lead to this:
+
+- Gum recession, which may be linked to gum disease, traumatic brushing or naturally thin gum tissue.
+- Acid wear from frequent fizzy drinks, citrus, energy drinks, reflux or vomiting.
+- Tooth wear from clenching or grinding, often called bruxism.
+- Decay, a leaking filling, a crack, recent gum treatment or whitening-related sensitivity.
+
+Here is the part that can be missed: a sharp response to cold does not automatically mean the nerve is healthy. A cracked tooth or deep decay can sometimes begin with a similar complaint. That is why a focused examination matters, especially when one tooth is clearly worse than the others.
+
+## How is tooth sensitivity diagnosed?
+
+A dentist will ask when the pain happens, how long it lasts and whether it comes from one tooth or several. They may test the response gently with air, cold and touch, then look for exposed roots, worn enamel, cavities, cracks, gum inflammation or faulty restorations.
+
+Dental sensitivity is diagnosed after other causes have been excluded. This is a little like investigating a warning light in a car: replacing the bulb is not helpful if the engine is the issue. If the examination suggests gum disease, cleaning and gum treatment may be needed first. If there is decay, a crack or an old restoration with a gap, that problem needs treating rather than simply masking symptoms.
+
+At Debod Dental Clinic, our diagnostic visit is included. Where it is relevant, an intraoral scan or 3D imaging can help assess tooth structure and surrounding areas. Imaging is not required for every sensitive tooth; it is chosen according to the clinical findings.
+
+## What can help tooth sensitivity?
+
+The first step is to treat the cause. For confirmed dentine sensitivity, a desensitising toothpaste used twice daily is often a sensible starting point. Different formulas work in different ways: some help block the open dentine channels, while potassium nitrate aims to reduce the nerve’s response.
+
+Evidence from clinical research suggests that stannous fluoride toothpastes can reduce sensitivity within about two weeks for many patients, although nobody can promise the same response for every mouth. A clinical trial also found reduced sensitivity with 5% potassium nitrate from two weeks onwards. These products need consistent use, not one or two applications.
+
+Use an extra-soft toothbrush with light pressure. Avoid aggressive horizontal scrubbing at the gumline. After acidic food or drink, wait around 30 minutes before brushing; brushing straight away can rub softened enamel more easily. Spit after brushing rather than rinsing thoroughly, so the toothpaste ingredients have more time on the teeth.
+
+What happens if that is not enough? Localised sensitivity may respond to treatment in the clinic, such as fluoride varnish, an adhesive coating or a protective sealant. A tooth that has lost structure near the gumline may need a small restoration. If root exposure is extensive and symptoms continue, gum grafting may be considered in selected cases.
+
+Laser treatment can be an additional option in some clinics, but it is not a replacement for finding the cause. Results and duration can vary between protocols. Root canal treatment is not a routine solution for dentine hypersensitivity; it is only considered when the diagnosis shows irreversible nerve damage or another condition that warrants it.
+
+If grinding is contributing to wear, a clinician may discuss bite assessment and a protective approach. If cosmetic treatment is being considered, the tooth and gums should be healthy first. Whitening can temporarily increase sensitivity, so it is wise to discuss this before starting. Similarly, [porcelain veneers](/en/treatments/porcelain-veneers-arguelles-madrid/) should never be used to cover up active decay, inflamed gums or an untreated bite problem.
+
+## Frequently asked questions
+
+### Is it normal that my teeth hurt when I drink something cold?
+
+Brief pain with cold can be typical of dentine sensitivity, particularly if there is exposed root surface or enamel wear. It is not a diagnosis by itself. If the pain lingers, is severe, occurs without a trigger or comes from one tooth, book an assessment to rule out decay, a crack or inflammation inside the tooth.
+
+### Does treatment for tooth sensitivity hurt?
+
+Most first-line measures do not hurt. Changing toothpaste and brushing technique is straightforward. In-clinic treatments such as fluoride varnish or protective coatings are usually quick and well tolerated. If the source is gum disease, decay or a crack, the comfort and steps involved depend on the treatment required; these should be explained before anything begins.
+
+### How long does it take for desensitising toothpaste to work?
+
+Some people notice improvement after around two weeks, while others need two to eight weeks of regular use. It should be used continuously as directed, not only on days when the tooth feels sore. If there is no improvement, or the sensitivity becomes more specific or intense, the cause needs checking.
+
+### How much does tooth sensitivity treatment cost in Madrid?
+
+There is no honest single price because sensitivity can have very different causes. Treatment may range from home care advice to a professional coating, gum treatment, a restoration or treatment for a cracked tooth. The appropriate plan and written estimate can only be confirmed after an examination. Do not let cost uncertainty delay a diagnosis if the pain is persistent.
+
+### Is tooth sensitivity urgent?
+
+It can wait for a routine appointment if it is mild, brief and predictable, but it should not be ignored for months. Seek prompt dental care if pain is spontaneous, pulsating, severe, wakes you at night, lasts after hot or cold, or is accompanied by swelling, fever, a bad taste or facial swelling. Those signs are not typical of simple sensitivity.
+
+### Is tooth sensitivity caused by brushing too hard?
+
+It can be. Firm pressure, a hard brush or repeated scrubbing along the gumline can contribute to wear and gum recession. Acid exposure and grinding can also be involved. Many people have more than one cause, which is why switching brushes alone may not solve the problem.
+
+## What should you know before your first visit?
+
+Bring a clear picture of the pattern. It helps to note whether cold, heat, sweets, brushing or biting triggers the pain, and whether it is one tooth or several.
+
+- Do not stop brushing because of sensitivity; use a soft brush and gentle pressure.
+- Avoid starting whitening while you have unexplained sensitivity.
+- Tell the dentist about reflux, frequent acidic drinks, vomiting, clenching or grinding.
+- Mention any swelling, lingering pain, recent injury or a filling that feels different.
+
+You do not need to diagnose yourself before coming in. A first assessment is the place to separate ordinary hypersensitivity from a tooth that needs more specific care. If you are already worried about your gums, a professional [dental examination and cleaning](/en/treatments/dental-exams-and-cleanings-arguelles-madrid/) may also be part of the plan.
+
+## When is it urgent to see a dentist?
+
+Arrange urgent dental advice if facial or gum swelling develops, you have fever, difficulty swallowing or breathing, or pain becomes severe and uncontrolled. These symptoms can indicate infection and need timely care.
+
+Do not wait if a tooth becomes painful on its own, throbs, wakes you at night or remains painful long after a cold or hot drink. A tooth that hurts when biting may have a crack or another issue that is not dentine sensitivity. The earlier the cause is identified, the more conservative the treatment may be.
+
+## Why choose Debod Dental Clinic?
+
+At Debod Dental Clinic in Argüelles, Madrid, we take an honest, cause-first approach. Sensitivity is assessed rather than dismissed as something you simply have to live with. Your first diagnostic visit is included, so we can discuss the symptoms, examine the teeth and gums, and explain the realistic options.
+
+Our in-house Debod Dental Lab supports digital planning when restorative treatment is appropriate. Intraoral scanning and 3D imaging are used when clinically indicated, not as a substitute for a careful examination. If a sensitive tooth needs a protective restoration or a [dental crown](/en/treatments/dental-crowns-arguelles-madrid/), the aim is to protect function while keeping the result natural.
+
+You can [book an appointment](/en/contact/) at C. de Ferraz, 24, Argüelles, 28008 Madrid, Spain, near Ventura Rodríguez station. We are open Monday to Friday, 9:00–20:00. A proper diagnosis is the best first step towards drinking, eating and brushing comfortably again.`
+},
+  'financiar-carillas-dentales-madrid': {
+  title: 'Can You Finance Dental Veneers in Madrid?',
+  categoryLabel: 'Cosmetic Dentistry',
+  metaTitle: 'Finance Dental Veneers in Madrid — Debod Dental Clinic Argüelles',
+  metaDescription: 'Can you finance dental veneers in Madrid? Explore clear payment options, candidacy and treatment planning at Debod Dental Clinic in Argüelles.',
+  excerpt: 'Considering veneers but want to spread the cost? Learn how dental veneer finance works in Madrid, what to check first, and when veneers are suitable.',
+  faqs: [
+    {
+      question: 'Can I finance dental veneers at Debod Dental Clinic?',
+      answer: 'Yes. Debod Dental Clinic offers financing for up to 60 months, with 0% interest for the first 12 months and no deposit, subject to approval. Your personalised plan is confirmed after the included diagnostic appointment.'
+    },
+    {
+      question: 'Do dental veneers hurt?',
+      answer: 'Veneer treatment is usually comfortable. If tooth preparation is needed, local anaesthetic can be used. Some patients notice short-lived sensitivity afterwards, which the clinical team will explain and monitor.'
+    },
+    {
+      question: 'How long do dental veneers last?',
+      answer: 'Well-planned ceramic veneers can last many years, but longevity depends on the material, the amount of healthy enamel available, bite forces, oral hygiene and regular reviews. They may eventually need repair or replacement.'
+    },
+    {
+      question: 'Are veneers guaranteed?',
+      answer: 'Veneers are carefully planned restorations, not an unconditional promise. The clinic will explain the expected outcome, maintenance and any applicable treatment terms before you decide, based on your individual case.'
+    }
+  ],
+  bodyMarkdown: `## What do dental veneers include at Debod Dental Clinic?
+
+Dental veneers at **Debod Dental Clinic** are personalised, thin restorations designed to improve the visible surface of selected teeth. They may help with colour differences, minor chips, wear, small gaps or uneven shapes, but they are not a shortcut around underlying dental problems.
+
+For patients in Madrid and Argüelles, the first step is an included diagnostic appointment. The team examines your teeth, gums and bite, then discusses whether porcelain veneers, composite bonding, whitening, orthodontics or a different approach would suit you better. A beautiful smile should still look like yours: natural texture, proportion and character, rather than overly square, uniform “advert” teeth.
+
+The question is often not simply whether veneers can be financed. It is whether they are the right treatment to finance. That distinction can save you from committing to cosmetic work before the foundations are healthy.
+
+## How much do dental veneers cost in Madrid? — Honest prices
+
+The cost of dental veneers in Madrid varies considerably. It depends on the material chosen, the number of teeth being treated, whether existing restorations need replacing, how much preparation is clinically appropriate and whether treatment is needed first for decay, gum disease or the bite.
+
+For that reason, Debod Dental Clinic does not give a misleading fixed price before examining you. Your real treatment plan and written estimate are confirmed after the included diagnostic visit, using the appropriate digital assessment, such as an intraoral scan and, where indicated, 3D imaging. It should clearly separate the veneers themselves from any prior care, temporary work, night guard and review appointments.
+
+**Financing is available for up to 60 months**, with 0% interest for the first 12 months and no deposit, subject to approval. Before signing a consumer-credit agreement, ask for the total amount repayable, monthly instalments, duration, interest information, any fees, insurance and conditions for early repayment. In Spain, consumer credit information should be supplied before contracting; the [Banco de España guidance on consumer credit](https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/prestamopersonal/guia-textual/tiposprestamospe/El_credito_al_consumo.html) explains the general protections available.
+
+What happens if a quote seems surprisingly low? It may not include the work needed to make veneers safe and predictable. Comparing like for like matters more than comparing a headline figure.
+
+## How do I know if I am an ideal candidate?
+
+You may be a suitable candidate if your gums are healthy, your teeth are stable, you have enough sound enamel and your aesthetic concern is limited to the teeth veneers can realistically improve. Veneers can be a conservative alternative to more extensive restorations in the right situation, but “no-prep veneers” are not automatically suitable for everyone.
+
+Healthy gums come first. Veneers should not be placed over inflamed gums, active decay or untreated gum disease. Gums should be healthy and coral pink before cosmetic work begins. If bleeding, swelling or bad breath are present, a [professional dental cleaning](/en/treatments/dental-exams-and-cleanings-arguelles-madrid/) or periodontal treatment may be recommended first.
+
+A careful assessment also looks at your bite. **Uncontrolled grinding or a significant bite problem can damage veneers.** In some cases, a night guard is advised; in others, tooth alignment should be addressed before veneers. Clear aligners can be the more sensible first step when the teeth are crowded, protruding or poorly positioned. You can read about [clear aligner treatment](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) if this may apply to you.
+
+Is it normal to want a whiter smile before deciding on veneers? Yes. Whitening does not lighten a veneer once it is bonded, so the desired tooth shade should be planned in advance. The team can explain the order of treatment so that the result does not become mismatched later.
+
+## The step-by-step process at Debod
+
+The process begins with listening. You can explain what you would like to change and what worries you about treatment or finance. Then comes a clinical examination of the gums, teeth, bite and existing fillings or crowns. Photographs and a digital intraoral scan help plan accurately without relying only on a quick visual impression.
+
+Next, the team discusses suitable materials and the least invasive design that can achieve a realistic result. Porcelain, including ceramic options, can offer stable colour and a lifelike finish. Composite may suit smaller corrections and is often easier to repair, although it can need more aesthetic maintenance over time. Neither choice is automatically “best” without seeing your teeth.
+
+A trial smile or mock-up may be used to help you understand proportions before final treatment. If preparation is required, the aim is to preserve as much healthy enamel as possible. Research has found better long-term outcomes for ceramic veneers bonded mainly to enamel than where there is substantial exposed dentine; this is one reason conservative planning matters. You can read the [clinical review on veneer bonding and tooth structure](https://pubmed.ncbi.nlm.nih.gov/38604905/).
+
+Your final veneers are made with support from **Debod Dental Lab**, the clinic’s in-house digital laboratory. This close collaboration helps the clinician and technician refine fit, shade and natural surface detail. Once checked, each veneer is adhesively bonded and your bite is reviewed.
+
+How long does it take? It depends on the number of veneers and whether preparatory treatment is needed. Some straightforward cases involve only a few appointments, while gum care, alignment or bite stabilisation may extend the timeline. This is not a delay for its own sake. It is how cosmetic work is protected.
+
+## Questions patients always ask before booking an appointment
+
+### Does veneer treatment hurt?
+
+The assessment and digital scan are comfortable. If tooth preparation is necessary, local anaesthetic can be used so you should not feel pain during the procedure. Mild temporary sensitivity can occur afterwards. Tell the team if you already have sensitive teeth, as this affects planning.
+
+### How long do veneers last?
+
+Ceramic veneers can have a long clinical lifespan when they are properly indicated, bonded and cared for. A review of clinical studies estimated around 95.5% survival at 10 years, while recognising that fracture and debonding can occur. Read the [published systematic review](https://pubmed.ncbi.nlm.nih.gov/33807504/). Your own outcome depends on your bite, hygiene, enamel, habits and follow-up care.
+
+### What happens if a veneer chips or comes loose?
+
+A chip or debonding does not always mean every veneer must be replaced. The clinician assesses the tooth, veneer and bite to decide whether repair, rebonding or replacement is appropriate. Avoiding hard-object biting, such as opening packaging with your teeth, helps reduce unnecessary stress.
+
+### Is financing for veneers worth it?
+
+It may be worth it if you understand the total commitment and the treatment is clinically appropriate. Finance can spread payments, but it should never pressure you into cosmetic treatment before you are ready. Ask for the written estimate and credit documentation, then take time to decide.
+
+### Are porcelain veneers better than composite?
+
+Not in every case. Ceramic often offers excellent colour stability and surface appearance. Composite can be more conservative and repairable for selected small changes. The right choice depends on the amount of correction needed, your enamel, bite and expectations. For teeth needing greater structural coverage, [dental crowns](/en/treatments/dental-crowns-arguelles-madrid/) may sometimes be discussed instead.
+
+### Is there a guarantee?
+
+A responsible clinic cannot promise that a restoration will never chip, loosen or need replacement. What you should expect is clear information before treatment: what is being provided, how to care for it, foreseeable limitations and what support is available if a concern arises.
+
+## Why choose Debod Dental Clinic in Argüelles?
+
+Debod Dental Clinic offers a calm, honest route to cosmetic dentistry in Argüelles, Madrid, a short walk from the Temple of Debod. The care is led by qualified dental professionals and treatment is planned around your oral health, function and appearance together.
+
+The combination of **digital planning and Debod Dental Lab** supports detailed, personalised work rather than a one-size-fits-all smile. The included diagnostic first visit gives you space to understand your options before agreeing to treatment or finance.
+
+If you are considering financed dental veneers, book an appointment through [Debod Dental Clinic’s contact page](/en/contact/). The clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, España, near Ventura Rodríguez metro station, and is open Monday to Friday, 9:00–20:00.`
 },
   // ← Agent appends new EN overlays here
 }
