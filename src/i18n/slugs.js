@@ -51,6 +51,7 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'precio-puente-dental-sobre-implantes-madrid': { es_cat: 'servicios', en: 'dental-implant-bridge-cost-madrid', en_cat: 'services' },
   'financiar-carillas-dentales-madrid': { es_cat: 'odontologia-estetica', en: 'can-you-finance-dental-veneers-madrid', en_cat: 'cosmetic-dentistry' },
   'sensibilidad-dental-causas-solucion-madrid': { es_cat: 'salud-dental', en: 'tooth-sensitivity-causes-solutions', en_cat: 'dental-health' },
   'corona-dental-mismo-dia-madrid': { es_cat: 'odontologia-estetica', en: 'same-day-dental-crown-in-house-lab', en_cat: 'cosmetic-dentistry' },
