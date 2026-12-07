@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'cuanto-tarda-cicatrizar-implante-dental-madrid': { es_cat: 'servicios', en: 'how-long-dental-implant-healing-takes', en_cat: 'services' },
+  'que-pasa-no-sustituir-diente-perdido-implante-madrid': { es_cat: 'servicios', en: 'what-happens-if-you-dont-replace-a-missing-tooth-with-an-implant', en_cat: 'services' },
   'precio-puente-dental-sobre-implantes-madrid': { es_cat: 'servicios', en: 'dental-implant-bridge-cost-madrid', en_cat: 'services' },
   'financiar-carillas-dentales-madrid': { es_cat: 'odontologia-estetica', en: 'can-you-finance-dental-veneers-madrid', en_cat: 'cosmetic-dentistry' },
   'sensibilidad-dental-causas-solucion-madrid': { es_cat: 'salud-dental', en: 'tooth-sensitivity-causes-solutions', en_cat: 'dental-health' },

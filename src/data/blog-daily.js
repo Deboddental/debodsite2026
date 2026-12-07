@@ -3662,6 +3662,242 @@ El Dr. César Rodríguez, especialista en Prostodoncia y Rehabilitación Oral y 
 
 Estamos a pocos metros del Templo de Debod, cerca de Ventura Rodríguez (L3), Plaza de España y Argüelles. Si quieres saber qué solución encaja con tu caso y recibir un plan claro, puedes [pedir cita](/contacto/) o consultar [todos los tratamientos](/tratamientos/).`
 },
+  {
+  slug: 'que-pasa-no-sustituir-diente-perdido-implante-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: '¿Y si no sustituyo un diente perdido?',
+  publishDate: '2026-12-07',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'No sustituir un diente perdido — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre qué pasa si no sustituyes un diente perdido con un implante y qué alternativas valorar en Madrid.',
+  excerpt: 'Un hueco dental no siempre exige un implante, pero conviene valorar hueso, mordida, función e higiene antes de decidir esperar.',
+  heroImageUrl: '/Images/blog/webp/implante-dental.webp',
+  faqs: [
+    {
+      question: '¿Es urgente sustituir un diente perdido con un implante?',
+      answer: 'No siempre. Depende de qué diente falte, de cómo muerdas, de la cantidad de hueso, de la estética y de tu capacidad para masticar. Sí conviene pedir una valoración pronto para conocer las consecuencias de esperar.'
+    },
+    {
+      question: '¿Duele ponerse un implante dental?',
+      answer: 'La cirugía se realiza con anestesia local. Durante el procedimiento no deberías sentir dolor; después puede haber molestias e inflamación temporales, que se controlan siguiendo las indicaciones del dentista.'
+    },
+    {
+      question: '¿Cuánto cuesta sustituir un diente perdido con un implante?',
+      answer: 'El coste depende de si hay hueso y encía suficientes, de la complejidad quirúrgica, de la corona y de si hace falta regeneración ósea. Tras una valoración y las pruebas necesarias se puede entregar un presupuesto completo.'
+    },
+    {
+      question: '¿Cuánto dura un implante dental?',
+      answer: 'Un implante no es para siempre de forma automática. Su duración depende de la salud de las encías, la higiene, el tabaco, la mordida y las revisiones. Una revisión científica comunicó una supervivencia del implante del 98,5% a cinco años, aunque los resultados individuales varían.'
+    },
+    {
+      question: '¿Qué pasa si dejo el hueco de una muela sin sustituir?',
+      answer: 'Puede no causar un problema inmediato, pero los dientes vecinos pueden inclinarse y el diente de la arcada contraria puede salir más de lo debido. También puede reducirse el hueso de la zona y cambiar la forma de masticar.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es no sustituir un diente perdido? — La respuesta directa
+
+No sustituir un diente perdido significa dejar el espacio que queda tras una extracción, un traumatismo o la pérdida de una pieza sin implante, puente ni prótesis. No es una decisión automáticamente equivocada: depende de la posición del diente, tu mordida, tu función al comer y la salud de tus encías.
+
+En Debod Dental Clinic en Argüelles, Madrid, estudiamos cada caso antes de recomendar un implante. A veces el hueco puede mantenerse con control; otras, esperar hace que el tratamiento futuro sea más complejo. La clave está en saber qué está ocurriendo bajo la encía, no solo en que el espacio se vea o no se vea.
+
+Un implante dental es una pieza de titanio u otro material biocompatible que se coloca en el hueso para hacer de raíz artificial y, después, sostiene una corona. Puedes conocer el tratamiento en nuestra página sobre [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/). No obstante, sustituir no es siempre sinónimo de implantar. Hay alternativas que deben valorarse con honestidad.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Tras perder un diente, el hueso que lo rodeaba deja de recibir la estimulación de la raíz al masticar. Como cuando un camino deja de usarse y empieza a cubrirse, el organismo remodela esa zona. Una revisión científica observó pérdidas medias de anchura y altura del hueso tras la cicatrización de una extracción, aunque la cantidad exacta cambia según la zona y cada persona. [La revisión publicada en PubMed](https://pubmed.ncbi.nlm.nih.gov/33067890/) explica por qué no conviene dar por hecho que habrá el mismo hueso meses después.
+
+Esto no significa que todo hueco termine necesariamente en una cirugía compleja. Significa que merece la pena revisar el momento adecuado. Si se prevé una extracción, puede hablarse de preservar el alvéolo, es decir, el espacio óseo donde estaba la raíz, para limitar la pérdida de volumen. No la elimina por completo, pero puede facilitar opciones posteriores. [Esta revisión sobre preservación alveolar](https://pubmed.ncbi.nlm.nih.gov/30231083/) describe ese efecto.
+
+Los dientes tampoco se quedan inmóviles por obligación. Los que están al lado pueden inclinarse hacia el espacio y el diente de la arcada contraria puede alargarse buscando contacto. Es como una estantería a la que le quitas un apoyo: no siempre se mueve de golpe, pero con el tiempo puede desordenarse. El [Consejo General de Dentistas](https://consejodentistas.es/informacion-publica/informacion-clinica/tratamientos/) advierte de que esos desplazamientos pueden afectar a la higiene y a la masticación.
+
+La zona que falta también importa mucho. Perder un incisivo o un canino puede influir en el habla, la sonrisa y el apoyo del labio. Perder una muela puede pasar más desapercibido al principio, pero algunas personas empiezan a masticar solo por un lado. Una investigación en personas con pérdidas posteriores observó peor función masticatoria en las ausencias bilaterales y una tendencia a masticar de un único lado cuando la pérdida era unilateral. [Puedes consultar el estudio aquí](https://pubmed.ncbi.nlm.nih.gov/24951162/).
+
+Hay una pregunta que escuchamos mucho: ¿Qué pasa si no sustituyo una muela y sigo comiendo bien? Puede que no ocurra nada relevante durante un tiempo. También puede que tu mordida se adapte mal o que el hueso disminuya más de lo deseable. Esa diferencia no se resuelve mirando una oferta ni una radiografía panorámica aislada; requiere exploración de encías, mordida y, cuando procede, escáner intraoral o TAC 3D.
+
+## Preguntas frecuentes
+
+### ¿Es normal que no note ningún problema justo después de perder un diente?
+
+Sí. Muchas consecuencias son graduales. El cuerpo cicatriza, la inflamación desaparece y puedes sentir que todo está bien. Eso no permite saber por sí solo si el hueso se está remodelando o si otros dientes empiezan a desplazarse. Una revisión permite comprobarlo antes de que el hueco condicione las opciones disponibles.
+
+### ¿Duele ponerse un implante dental?
+
+El implante se coloca con anestesia local, por lo que durante el procedimiento no deberías sentir dolor. Después puede haber inflamación, tirantez o molestias transitorias. La intensidad depende de la cirugía realizada, de si se ha añadido hueso y de la respuesta de cada persona. El equipo debe explicarte qué esperar y cómo cuidarte antes de empezar.
+
+### ¿Cuánto tarda sustituir un diente perdido con un implante?
+
+No hay un plazo único. Algunas situaciones permiten colocar el implante cerca del momento de la extracción; otras necesitan primero cicatrización o regeneración ósea. Luego hay que esperar a que el implante se una al hueso, un proceso llamado osteointegración, antes de colocar la corona definitiva cuando el caso lo requiere. La planificación individual determina los tiempos, no una promesa genérica.
+
+### ¿Cuánto cuesta sustituir un diente perdido con un implante?
+
+Depende del estado del hueso y de la encía, de la necesidad de pruebas diagnósticas, de la cirugía y de la corona. Si hace falta regeneración ósea, el plan cambia. En una primera visita diagnóstica se puede estudiar el caso y explicar un presupuesto completo, sin convertir una decisión clínica en una cifra rápida.
+
+### ¿Merece la pena poner un implante si solo falta una muela?
+
+Puede merecer la pena, pero no por norma. Se valora si tienes contactos suficientes para masticar, si el diente de arriba o abajo está empezando a extruirse, si los dientes vecinos se inclinan, cómo está tu mordida y qué previsión hay para el resto de la boca. Una cohorte de adultos mayores encontró diferencias iniciales en fuerza y rendimiento masticatorio en arcadas acortadas, pero no una diferencia longitudinal clara en el declive global de función oral. [El estudio está disponible en PubMed](https://pubmed.ncbi.nlm.nih.gov/39759356/). Cada boca tiene su propio contexto.
+
+### ¿Qué pasa si tengo enfermedad de encías y quiero un implante?
+
+Primero hay que tratar y estabilizar la enfermedad periodontal, que afecta a las encías y al hueso que sostiene los dientes. Colocar un implante sobre una infección activa sería como pintar una pared con humedad sin arreglar la tubería. El tabaco y la periodontitis elevan el riesgo de complicaciones alrededor del implante; las [guías clínicas de la Fundación Dental Española](https://guiasclinicas.fundaciondental.es/) recomiendan control periodontal y revisiones periódicas en estos pacientes.
+
+### ¿Siempre hay que hacer implante o existen alternativas?
+
+No siempre hace falta un implante. Un puente fijo puede ser una buena opción si los dientes vecinos ya necesitan coronas; un puente adhesivo puede resultar conservador en zonas anteriores seleccionadas; una prótesis removible puede servir en ausencias múltiples o cuando la cirugía no procede. También puede ser razonable no reponer algunos espacios posteriores estables con seguimiento. Si los dientes vecinos requieren protección, las [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) pueden formar parte de otra solución protésica.
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Anota cuándo perdiste el diente, si hubo infección, fractura, dolor o extracción complicada.
+- Indica si fumas, aprietas los dientes, tienes sangrado de encías o tomas medicación relevante.
+- Piensa qué te preocupa más: comer, hablar, estética, limpieza o el miedo a que el hueco empeore.
+- Pregunta por todas las opciones, incluido qué ocurriría si decides esperar con revisiones.
+
+No hace falta llegar con la decisión tomada. Conviene salir con un plan comprensible: estado de las encías, cantidad de hueso, pronóstico del diente si todavía puede salvarse, alternativas, mantenimiento y riesgos. Si una pieza es recuperable con un tratamiento conservador o endodoncia, conservar el diente viable suele ser la primera alternativa a estudiar.
+
+En Debod Dental Clinic empleamos planificación digital con escáner intraoral y TAC 3D cuando está indicado. Es una forma de ver el terreno antes de construir, no una excusa para indicar tratamientos de más. Para determinados casos, la [cirugía guiada de implantes](/tratamientos/cirugia-guiada-de-implantes-dentales-arguelles-madrid/) ayuda a trasladar esa planificación al procedimiento.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Pide valoración pronta si tienes dolor intenso, hinchazón, fiebre, supuración, mal sabor persistente, sangrado que no mejora o dificultad para abrir la boca, tragar o respirar. También si el diente se perdió por un golpe: en algunos traumatismos el tiempo influye en las opciones de atención.
+
+Consulta sin demorarlo si notas movilidad de los dientes vecinos, una mordida que ha cambiado, dificultad progresiva para comer o una herida que no cicatriza. ¿Es normal que un hueco siga doliendo semanas después? No conviene asumirlo. Puede existir infección, una fractura, restos radiculares o una patología que necesita diagnóstico.
+
+Para dolor, infecciones, traumatismos y extracciones, las Unidades de Salud Bucodental de Atención Primaria de la Comunidad de Madrid ofrecen atención según su cartera de servicios. [La información oficial de la Comunidad de Madrid](https://www.comunidad.madrid/salud/atencion-salud-bucodental) detalla las vías de acceso y prestaciones. Para estudiar una rehabilitación individual, se necesita una valoración odontológica específica.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, 28008 Madrid, abordamos la pérdida dental desde la odontología honesta: explicar qué se ve, qué no se puede asegurar aún y qué alternativas encajan en tu caso. La primera visita diagnóstica está incluida para poder hablar con calma antes de decidir.
+
+Contamos con Debod Dental Lab, nuestro laboratorio propio digital, que permite coordinar la planificación y la fabricación de restauraciones con el equipo clínico. Una corona debe recuperar función y estética sin parecer un diente cuadrado o artificial; la forma, textura y color se adaptan a la boca real.
+
+Si falta un diente, no tienes que aceptar un implante por miedo ni descartar una solución por falta de información. Puedes [pedir cita](/contacto/) para revisar el hueso, la mordida y las encías, y decidir con datos si conviene reponer ahora, escoger otra alternativa o hacer seguimiento. Estamos cerca de Ventura Rodríguez, Plaza de España y Argüelles, de lunes a viernes, de 9:00 a 20:00.`
+},
+  {
+  slug: 'cuanto-tarda-cicatrizar-implante-dental-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: '¿Cuánto tarda en cicatrizar un implante dental?',
+  publishDate: '2026-12-07',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: '¿Cuánto tarda un implante dental? — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre cuánto tarda en cicatrizar un implante dental, qué es normal y cuándo consultar en Madrid.',
+  excerpt: 'Te explicamos los plazos reales de curación de un implante, qué puede retrasarlos y cuándo conviene revisarlo.',
+  heroImageUrl: '/Images/blog/webp/implante-dental.webp',
+  faqs: [
+    {
+      question: '¿Cuánto tarda en cicatrizar un implante dental?',
+      answer: 'La encía suele mejorar en días o semanas, pero la unión del implante con el hueso suele requerir entre 3 y 6 meses. El plazo exacto depende de la zona, el hueso disponible y la evolución clínica.'
+    },
+    {
+      question: '¿Duele la cicatrización de un implante dental?',
+      answer: 'Es habitual notar molestias, inflamación leve o moderada y algo de sensibilidad durante los primeros días. Lo esperable es que disminuyan progresivamente durante la primera semana.'
+    },
+    {
+      question: '¿Cuánto cuesta un implante dental?',
+      answer: 'El coste depende de si hace falta extracción, injerto de hueso, cirugía, corona y del plan de mantenimiento. Debe confirmarse tras una valoración clínica y pruebas diagnósticas.'
+    },
+    {
+      question: '¿Cuánto dura un implante dental?',
+      answer: 'Un implante puede durar muchos años si se integra bien, se controla la mordida, se mantiene una buena higiene y se acude a revisiones. No hay una duración idéntica para todos los pacientes.'
+    },
+    {
+      question: '¿Es urgente si me duele un implante dental?',
+      answer: 'Consulta pronto si el dolor o la inflamación aumentan tras los primeros dos o tres días, aparece fiebre, pus, sangrado persistente, mal sabor intenso o movilidad.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es la cicatrización de un implante dental? — La respuesta directa
+
+La cicatrización de un implante dental ocurre en dos tiempos. La encía suele cerrar y mejorar en **días o pocas semanas**, mientras que el hueso necesita habitualmente entre 3 y 6 meses para unirse de forma estable al implante, un proceso llamado osteointegración.
+
+En Debod Dental Clinic en Argüelles, Madrid, explicamos siempre esta diferencia porque llevar un diente provisional no significa que el implante ya esté completamente curado. Puede verse bien por fuera y seguir madurando por dentro. Como una pared recién pintada: parece terminada antes de que todo el material haya asentado.
+
+La fecha de la corona definitiva no debería decidirse solo mirando el calendario. Depende de cómo evolucione cada caso y de los controles clínicos.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Un implante es una raíz artificial que se coloca en el hueso para sustituir una pieza dental perdida. Para que funcione, el hueso debe adherirse a su superficie y mantenerlo estable cuando masticas. Esa unión es la que permite colocar una corona con seguridad y recuperar la función.
+
+Forzar los tiempos puede someter al implante a demasiada presión antes de que esté listo. No se trata de esperar por esperar, sino de proteger la inversión biológica del tratamiento. La estabilidad inicial del implante, la calidad y cantidad de hueso, la zona de la boca, la mordida y la necesidad de un injerto modifican el plan.
+
+En algunos pacientes se puede colocar una prótesis provisional el mismo día o poco después de la cirugía. Se conoce como carga inmediata cuando entra en función en las primeras 48 horas. No es una promesa automática ni una solución mejor para todos: necesita una buena estabilidad inicial y un control muy preciso de las fuerzas al morder. El consenso del ITI clasifica la carga convencional como la realizada después de más de dos meses, aunque en la práctica muchos tratamientos se sitúan entre los 3 y 6 meses según la situación clínica. [Consulta las definiciones del ITI](https://network.iti.org/iti-academy-consensus/CC4_Group3_Weber_et_al.pdf#page=2).
+
+Aquí aparece una duda frecuente: ¿qué pasa si el implante tiene un provisional y no duele? Es una buena señal, pero no sustituye las revisiones. La integración se confirma con exploración, control de la encía, valoración de la estabilidad y radiografías cuando están indicadas.
+
+## ¿Cuánto tarda cada fase de la cicatrización?
+
+Las primeras 72 horas suelen concentrar la mayor parte de las molestias. Puede haber inflamación, sensibilidad y un pequeño sangrado inicial. Lo habitual es que estos síntomas empiecen a bajar durante la primera semana. Un estudio sobre implantes unitarios observó que el dolor, el sangrado y la hinchazón fueron bajos y descendieron de manera progresiva en los días posteriores a la cirugía. [Puedes consultar el estudio clínico aquí](https://pubmed.ncbi.nlm.nih.gov/24984662/).
+
+La encía continúa adaptándose en las semanas siguientes. En ese momento, una higiene cuidadosa y no masticar directamente sobre la zona si se ha indicado ayuda a evitar contratiempos. Fumar o vapear durante esta etapa no es una cuestión menor: el tabaco puede perjudicar la cicatrización y la salud de los tejidos que rodean al implante.
+
+La fase más lenta es la osteointegración. En mandíbula, históricamente se han manejado plazos próximos a tres meses; en maxilar superior, donde el hueso puede ser menos denso, es habitual esperar de cuatro a seis meses. Son referencias clínicas, no una fecha cerrada para todos.
+
+Una investigación con pacientes tratados en zonas posteriores comparó una carga a unos 25 días con otra a unas 13 semanas y encontró resultados similares al año en los grupos seleccionados. Esto abre opciones cuando las condiciones son adecuadas, pero no convierte la carga temprana en una indicación universal. [Lee el ensayo multicéntrico](https://pubmed.ncbi.nlm.nih.gov/27747702/).
+
+## Preguntas frecuentes
+
+### ¿Es normal que me moleste un implante dental después de la cirugía?
+
+Sí, una molestia leve o moderada, inflamación y sensibilidad los primeros días pueden ser normales. Deben ir a menos, no a más. La pauta de medicación debe ser siempre la indicada para ti; no conviene automedicarse, especialmente si tomas otros fármacos o tienes alguna condición médica.
+
+Si el dolor aumenta a partir del segundo o tercer día, hay fiebre, pus, sangrado que no se detiene o un mal sabor intenso, toca contactar con la clínica. No esperes a la siguiente revisión prevista.
+
+### ¿Duele el implante dental durante la cicatrización?
+
+Durante la colocación del implante se utiliza anestesia local. Después, las molestias suelen concentrarse al inicio y se controlan con las indicaciones posoperatorias adecuadas. Cada persona percibe el dolor de manera distinta, y procedimientos como una extracción previa o un injerto óseo pueden hacer que la recuperación requiera más atención.
+
+El objetivo no es normalizar un dolor intenso. ¿Es normal que siga empeorando varios días después? No. Esa evolución necesita valoración.
+
+### ¿Cuánto tarda en ponerse la corona definitiva sobre un implante?
+
+Con frecuencia, la corona definitiva se coloca cuando se confirma que el implante se ha integrado, lo que puede estar entre los **3 y 6 meses**. En algunos casos se emplea una corona provisional antes; no debe confundirse con el final de la cicatrización.
+
+La corona se diseña para que encaje con la sonrisa y distribuya bien las fuerzas al masticar. En tratamientos de rehabilitación, las [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) forman parte de una planificación que debe tener en cuenta encía, hueso y mordida.
+
+### ¿Cuánto cuesta un implante dental?
+
+No existe un precio responsable sin estudiar el caso. El presupuesto cambia si hay que retirar un diente, tratar una infección, regenerar hueso, realizar una elevación de seno, colocar una corona o abordar varias piezas. La valoración con exploración y pruebas de imagen permite plantear alternativas y dejar las fases por escrito.
+
+Antes de aceptar un tratamiento, pide que se explique qué incluye el plan, cuáles son sus tiempos y qué mantenimiento necesitará. La Comunidad de Madrid recomienda comprobar que la clínica está autorizada y evitar abonar todo el tratamiento por adelantado. [Consulta tus derechos en clínicas dentales](https://www.comunidad.madrid/consumo/clinicas-dentales-derechos-consumidores).
+
+### ¿Cuánto dura un implante dental?
+
+Puede durar muchos años, pero necesita cuidados continuos. La higiene diaria, las revisiones, el control del bruxismo y evitar el tabaco influyen en su pronóstico. Igual que un diente natural, un implante no queda libre de problemas por el hecho de ser artificial.
+
+Sangrado al cepillado, inflamación, supuración o molestias al morder pueden indicar una enfermedad alrededor del implante. Detectarla pronto marca la diferencia. [Estos son los criterios clínicos de las enfermedades periimplantarias](https://pubmed.ncbi.nlm.nih.gov/34726848/).
+
+### ¿Es urgente ver a un dentista si el implante se mueve?
+
+Sí. Un implante no debe moverse. No intentes apretarlo ni mastiques sobre él. Contacta con un dentista para revisar si el movimiento procede de la corona, del tornillo o del propio implante, porque el manejo es distinto en cada situación.
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Lleva información sobre enfermedades, alergias y la medicación que tomas.
+- Comenta si fumas, vapeas, aprietas los dientes o tienes diabetes.
+- Pregunta si necesitas TAC 3D, injerto óseo o una alternativa al implante.
+- Solicita un plan por escrito con fases, revisiones y cuidados posteriores.
+
+Una primera visita sirve para decidir si el implante es adecuado ahora o si primero hay que tratar encías, caries, infección o una mala mordida. En personas con diabetes, por ejemplo, el control glucémico debe formar parte de la decisión clínica; SEPA aconseja aplazar el tratamiento si no existe un control razonable. [Revisa la recomendación de SEPA](https://sepa.es/wp-content/uploads/2021/06/Revista-Diabetes.-Implantes-dentales-en-personas-con-diabetes.pdf#page=4).
+
+También conviene preguntar por la técnica. La [cirugía guiada de implantes](/tratamientos/cirugia-guiada-de-implantes-dentales-arguelles-madrid/) puede utilizarse en determinados tratamientos para planificar la posición del implante a partir de pruebas digitales, pero la idoneidad se confirma tras estudiar tu boca.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Busca atención dental sin demora si el dolor o la inflamación aumentan después de dos o tres días, aparece fiebre, notas pus, el sangrado no cede, hay mal olor o sabor intenso, o el implante o la prótesis se mueven.
+
+La dificultad para abrir la boca, tragar o respirar requiere atención urgente. No tomes antibióticos por tu cuenta ni intentes resolver una movilidad en casa. Puede ser algo sencillo, como un componente de la corona, pero necesita diagnóstico.
+
+A medio plazo, sangrar alrededor de un implante tampoco es normal. La inflamación puede avanzar sin dar mucho dolor, igual que ocurre con las encías de los dientes naturales. Una revisión a tiempo permite actuar antes de que haya pérdida de hueso.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, 28008 Madrid, el enfoque parte de una valoración individual. La **primera visita diagnóstica está incluida** y permite estudiar el punto de partida antes de hablar de plazos definitivos.
+
+La planificación puede apoyarse en escáner intraoral y TAC 3D cuando el caso lo requiere. Contar con Debod Dental Lab, el laboratorio propio de la clínica, facilita coordinar la fase protésica y buscar una restauración que se integre de forma natural con tu sonrisa, sin formas artificiales ni decisiones apresuradas.
+
+Si estás valorando un implante o tienes dudas sobre la recuperación, puedes [pedir cita](/contacto/) para revisar tu caso. La clínica atiende de lunes a viernes, de 9:00 a 20:00, y está cerca de Ventura Rodríguez, Plaza de España y Argüelles.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -7222,6 +7458,238 @@ Debod Dental Clinic combines clinical planning with an in-house digital laborato
 The clinic is located at **C. de Ferraz, 24, Argüelles, 28008 Madrid, España**, close to Ventura Rodríguez metro station on Line 3, as well as Plaza de España and Argüelles. Its first diagnostic visit is included, so you can understand the condition of your mouth and receive a clear treatment proposal before making a decision.
 
 If you are comparing options for a bridge on implants in Madrid, bring your previous scans or quotations if you have them. The team can explain what is included, what may be additional and whether a [guided implant surgery plan](/en/treatments/guided-implant-surgery-arguelles-madrid/) or another approach is appropriate. To discuss your case, [book an appointment](/en/contact/) with Debod Dental Clinic.`,
+},
+  'que-pasa-no-sustituir-diente-perdido-implante-madrid': {
+  title: 'What Happens If You Do Not Replace a Missing Tooth?',
+  categoryLabel: 'Services',
+  metaTitle: 'Missing Tooth Replacement — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn what can happen if you do not replace a missing tooth with an implant, and explore your treatment options in Madrid.',
+  excerpt: 'A missing tooth does not always need an implant straight away, but leaving a gap can affect bone, bite and chewing. Here is how to assess it calmly.',
+  faqs: [
+    {
+      question: 'Does replacing a missing tooth with an implant hurt?',
+      answer: 'Implant treatment is carried out with local anaesthetic, so you should not feel pain during the procedure. Some swelling or discomfort afterwards is common and is usually manageable with the advice and medication recommended by your dentist.'
+    },
+    {
+      question: 'How much does it cost to replace a missing tooth with an implant?',
+      answer: 'The cost depends on the position of the tooth, the amount of available bone and gum, the type of restoration and whether additional treatment is needed. A personalised estimate should be confirmed after an examination and, where appropriate, 3D imaging.'
+    },
+    {
+      question: 'How long does a dental implant last?',
+      answer: 'Implants can function for many years with suitable planning, healthy gums and regular maintenance, but they are not permanent or risk-free. Reviews have reported high five-year survival rates for single implants, while the long-term result still depends on each person’s oral health and habits.'
+    },
+    {
+      question: 'Is it urgent to replace a missing tooth?',
+      answer: 'Not every missing tooth is an emergency, especially if it is a stable back-tooth space and chewing remains comfortable. It is urgent to seek dental assessment if there is pain, swelling, pus, trauma, progressive difficulty eating or loose neighbouring teeth.'
+    },
+    {
+      question: 'What happens if I leave a missing tooth untreated?',
+      answer: 'The bone in the area may shrink, nearby teeth may drift and the opposing tooth may over-erupt. The impact varies according to which tooth is missing, your bite, gum health and how well you can chew.'
+    }
+  ],
+  bodyMarkdown: `## What happens if you do not replace a missing tooth with an implant? — The direct answer
+
+If you do not replace a missing tooth, the gap may remain comfortable for a while, but the bone around it can gradually reduce and nearby teeth may begin to move. In some cases, leaving the space alone is a reasonable option; in others, it can make later treatment more complicated.
+
+At Debod Dental Clinic in Argüelles, Madrid, we assess the whole situation rather than assuming every gap needs an implant. The missing tooth’s position, your bite, gum health, chewing ability and future plans all matter. **A personalised diagnosis comes before a definitive recommendation.**
+
+A dental implant replaces the root of a missing tooth and usually supports a crown. It can be an excellent solution, but it is not the only one. A bridge, removable partial denture or monitored space may suit particular circumstances. The question is not simply “Do I have a gap?” It is “What will this gap mean for my mouth over time?”
+
+## Why does this matter for your dental health?
+
+After a tooth is extracted or lost, the jawbone that once supported its root no longer receives the same stimulation from chewing. The body naturally remodels that area. Think of it like a path that is no longer used: over time, its edges become less defined.
+
+Research has found measurable shrinkage of the tooth socket after healing. A systematic review reported average horizontal bone loss of 2.73 mm and outer-wall height loss of 1.71 mm in non-molar areas; molar sites showed average horizontal loss of 3.61 mm. This does not mean that every person will need bone grafting later, but it explains why waiting can sometimes make an implant more complex. [Read the review](https://pubmed.ncbi.nlm.nih.gov/33067890/).
+
+The consequences are not only about bone. Teeth next to the space can tip towards it, while the tooth opposite may grow further out because it has lost its contact point. That can change the way the teeth meet, make cleaning more awkward and create food traps. The Spanish General Council of Dentists also highlights these possible shifts and their effect on chewing and hygiene. [See its patient information](https://consejodentistas.es/informacion-publica/informacion-clinica/tratamientos/).
+
+What happens if the missing tooth is a front tooth? Speech, smile appearance and lip support may be affected, particularly when an incisor or canine is absent. With a back tooth, the change may be quieter at first: you may start chewing on one side without noticing. That habit can be a useful clue.
+
+The location of the gap changes the decision. A single missing molar at the very back does not always cause the same problem as a missing tooth in the smile line or a gap between teeth that are already drifting. There is a detail that often surprises people: **doing nothing can be a treatment choice too**, provided it is planned and monitored rather than simply ignored.
+
+## Questions people often ask
+
+### Is it normal that I can chew after losing a tooth?
+
+Yes, it can be normal to manage quite well, especially with one missing back tooth. Your mouth is adaptable. Yet coping is not always the same as chewing evenly. A clinical study found that people with missing posterior teeth on both sides had lower chewing function, while those with a gap on one side often favoured the other side. [Read the study](https://pubmed.ncbi.nlm.nih.gov/24951162/).
+
+If you are repeatedly choosing one side, avoiding firmer foods or getting food caught around the gap, arrange an assessment. Those changes help us judge whether replacing the tooth would improve day-to-day function.
+
+### What happens if I wait before having an implant?
+
+Waiting may allow more bone and gum changes to occur. This can mean that an implant is still possible later, but the plan may involve bone regeneration or a different approach. It is not possible to predict that from a photograph or a routine assumption.
+
+A dental assessment can include an intraoral scan and, when clinically indicated, a 3D CT scan. This lets the team evaluate the bone in three dimensions, the neighbouring roots and important structures such as nerves or sinus spaces. It also gives you a realistic explanation of what waiting may mean in your own case.
+
+If an extraction is planned but replacement is undecided, ask about socket preservation at that appointment. Placing graft material in the socket may reduce dimensional bone loss, though it cannot prevent it entirely. [A review of socket preservation studies](https://pubmed.ncbi.nlm.nih.gov/30231083/) explains why this conversation is best had before or at the time of extraction.
+
+### Does a dental implant hurt?
+
+The procedure is normally performed under local anaesthetic, so you should not feel pain during surgery. Afterwards, tenderness, minor swelling or bruising can occur. Most people describe it as manageable, but recovery differs according to the procedure and the individual.
+
+Pain is not a reason to delay checking a missing-tooth area if it is already sore. Pain, swelling or discharge can point to infection, a retained root, gum disease or another issue that needs prompt care. The aim is not to push treatment; it is to understand why the area is reacting.
+
+### How much does it cost to replace a missing tooth with an implant?
+
+The cost depends on the clinical situation. Bone quantity, gum condition, the tooth’s position, the material for the final crown, temporary teeth and whether regeneration is needed all influence the plan. **A responsible quote follows examination and appropriate imaging**, not a one-size-fits-all online price.
+
+An implant and crown may be a sensible option because adjacent teeth do not usually need to be filed down. If the neighbouring teeth already need crowns, however, a fixed bridge may be worth discussing. For suitable front-tooth spaces, an adhesive bridge can be a conservative alternative. A removable partial denture can also help where several teeth are missing, surgery is unsuitable or budget is a concern.
+
+You can explore [dental implant treatment](/en/treatments/dental-implants-arguelles-madrid/) before your consultation, but the final recommendation should always be based on your mouth rather than a generic offer.
+
+### How long does a dental implant last?
+
+A well-maintained implant can last many years, but it is not “for life” by default. One review reported a 98.5% five-year implant survival rate and 91% survival for the associated single crown, while noting limits in the comparative evidence. [Read the review](https://pubmed.ncbi.nlm.nih.gov/23101036/).
+
+Gum disease, smoking, poorly controlled health conditions, heavy biting forces and missed reviews can affect the outcome. Active periodontitis should be stabilised before implant treatment. Spanish clinical guidance advises ongoing follow-up, at least annually for patients with a history of periodontitis. [See the clinical guidance](https://guiasclinicas.fundaciondental.es/).
+
+This is where maintenance matters. Daily brushing, cleaning between teeth and professional reviews protect both natural teeth and implants. An implant is not immune to inflammation around it.
+
+### Is it urgent to replace a missing tooth?
+
+Not always. Some stable back-tooth spaces can be monitored where there are enough working biting pairs, hygiene is good and function is comfortable. A prospective study in older adults found lower initial chewing force and performance in shortened dental arches, but did not show a clear difference in overall oral-function decline over two years. [Read the study](https://pubmed.ncbi.nlm.nih.gov/39759356/).
+
+Urgency changes when there are symptoms or active disease. The same is true if a tooth has just been lost through trauma, when early planning may preserve more options. A calm consultation now can prevent a rushed decision later.
+
+## What should you know before your first visit?
+
+- Note when the tooth was lost, whether it was extracted, fractured or knocked out, and whether there has been pain or swelling since.
+- Bring any previous X-rays, treatment plans or medical information if you have them.
+- Think about what you want to improve: chewing, appearance, speech, comfort or ease of cleaning.
+- Tell the dentist about smoking, gum treatment, grinding, medicines and any concerns about surgery.
+
+Before removing a tooth that may still be treatable, ask whether conservative treatment or root canal treatment offers a reasonable prognosis. Keeping a viable natural tooth is often preferable. If replacement is needed, the first visit should also cover alternatives, risks, maintenance and what may happen if you choose to wait.
+
+At Debod Dental Clinic, digital planning can combine an intraoral scan with 3D imaging where appropriate. The work of Debod Dental Lab, the clinic’s in-house digital laboratory, supports careful planning of restorations such as [dental crowns](/en/treatments/dental-crowns-arguelles-madrid/). The goal is a tooth that fits your bite and looks natural, not one that looks overly square or artificial.
+
+## When is it urgent to see a dentist?
+
+Seek prompt dental care if the missing-tooth area is painful, swollen, bleeding heavily, producing pus or accompanied by fever. You should also be checked soon if a tooth becomes loose, you have new difficulty opening your mouth or swallowing, or the tooth was lost after an injury.
+
+A gap can sometimes hide an unresolved infection or fracture. Do not wait for the area to “settle” if symptoms are worsening. In Madrid, public primary-care dental services can assess pain, infections, trauma and extractions; information is available through the [Community of Madrid oral-health service](https://www.comunidad.madrid/salud/atencion-salud-bucodental).
+
+If there is no urgent symptom, book a diagnostic visit while the decision is still yours to make at a comfortable pace. That is especially worthwhile if the gap is new, visible when you smile or changing how your teeth meet.
+
+## Why choose Debod Dental Clinic?
+
+Debod Dental Clinic is located at C. de Ferraz, 24, Argüelles, 28008 Madrid, close to Ventura Rodríguez station. The first diagnostic visit is included, giving you space to discuss whether an implant, bridge, monitored space or another route makes sense for you.
+
+Planning is based on clear clinical information. Where needed, this includes intraoral scanning and 3D CT imaging, along with the support of Debod Dental Lab. For implant cases in which surgery is suitable, [guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/) may form part of the plan after assessment.
+
+The approach is straightforward: no assumptions, no promises that cannot be made before examination, and no pressure to choose an implant simply because a tooth is missing. To arrange your assessment, you can [contact the clinic](/en/contact/) or call +34 914 47 62 25.`
+},
+  'cuanto-tarda-cicatrizar-implante-dental-madrid': {
+  title: 'How Long Does a Dental Implant Take to Heal?',
+  categoryLabel: 'Services',
+  metaTitle: 'Dental Implant Healing Time — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn how long a dental implant takes to heal, what affects recovery, and when to seek help in Argüelles, Madrid.',
+  excerpt: 'Dental implant healing has two stages: the gum settles first, while the implant bonds with the bone over several months.',
+  faqs: [
+    {
+      question: 'How long does a dental implant take to heal?',
+      answer: 'The gum commonly settles within days to a few weeks, but the implant usually needs around 3–6 months to bond securely with the jawbone. The exact timeline depends on the bone, implant site, bite and your general health.'
+    },
+    {
+      question: 'Does dental implant healing hurt?',
+      answer: 'Mild to moderate soreness, swelling and slight bleeding can be normal after implant surgery and usually improve during the first week. Pain or swelling that worsens after two or three days should be assessed by a dentist.'
+    },
+    {
+      question: 'How much does a dental implant cost?',
+      answer: 'The cost depends on the individual plan, including whether you need an extraction, bone graft, temporary tooth, implant and final crown. A written estimate should follow a clinical assessment and 3D scan where needed.'
+    },
+    {
+      question: 'How long does a dental implant last?',
+      answer: 'A well-planned implant can serve for many years, but it needs daily cleaning and regular reviews. Smoking, gum disease, uncontrolled diabetes and heavy bite forces can affect its long-term health.'
+    },
+    {
+      question: 'Is it urgent if my dental implant is moving?',
+      answer: 'Yes. An implant should not move. Contact your dentist promptly if you notice movement, increasing pain, pus, persistent bleeding, fever or a strong bad taste.'
+    }
+  ],
+  bodyMarkdown: `## What is dental implant healing time? — The direct answer
+
+Dental implant healing time has two different stages. **The gum may settle in days or a few weeks, while the implant usually needs around 3–6 months to bond with the jawbone.** This bone-to-implant bond is called osseointegration: put simply, the bone grows tightly around the implant so it can support a tooth safely.
+
+At Debod Dental Clinic in Argüelles, Madrid, we explain this distinction clearly because a tooth placed soon after surgery does not always mean the implant has fully healed. In suitable cases, a temporary tooth may be fitted early, while the bone continues its quiet work underneath.
+
+Think of it like fresh cement around a post. It may look stable from the outside quite quickly, but it still needs time to set properly. That time is not identical for everyone, and the final crown should be placed when clinical checks show that healing is progressing well.
+
+## Why does this matter for your dental health?
+
+An implant replaces the root of a missing tooth. It is usually made from titanium and placed in the jawbone, then topped with a crown once the tissues are ready. The goal is not simply to fill a gap. It is to restore comfortable chewing, support the bite and help keep neighbouring teeth from drifting.
+
+Rushing the process can place too much pressure on a healing implant. Waiting longer than necessary can also be frustrating. The sensible route is a plan tailored to the implant position, the amount and quality of bone, your bite, gum health and any need for bone grafting.
+
+There are recognised loading schedules. An implant may receive a tooth within 48 hours in selected situations, which is called immediate loading. Early loading happens after 48 hours and before three months. Conventional loading generally takes place after more than two months, often around **3 months in the lower jaw and 4–6 months in the upper jaw**. These are useful guides, not promises. The International Team for Implantology explains the terminology and why treatment timing must be based on the individual case: [ITI implant loading consensus](https://network.iti.org/iti-academy-consensus/CC4_Group3_Weber_et_al.pdf#page=2).
+
+What happens if a temporary tooth is fitted on the day of surgery? It may be a perfectly appropriate choice when stability is high and forces can be controlled. It does not remove the need for careful healing. The tooth is often kept out of heavy contact while the implant integrates.
+
+Research suggests that early loading can work well for properly selected patients. In one multicentre trial of single back-tooth implants, both early and conventional loading had 100% implant survival at 12 months. That does not mean the same schedule suits every person; it means selection and planning matter: [clinical trial on early versus conventional loading](https://pubmed.ncbi.nlm.nih.gov/27747702/).
+
+## Questions people ask about implant healing
+
+### Is it normal for my gum to look swollen after a dental implant?
+
+Yes, a small amount of swelling, tenderness, bruising or light bleeding can be expected after surgery. These symptoms tend to be most noticeable during the first few days and should gradually improve over the first week. **The first 72 hours are often the most uncomfortable period.**
+
+Follow the aftercare instructions given to you, use prescribed or recommended pain relief only as advised, eat soft foods and avoid disturbing the area. Do not start antibiotics left over from another treatment. If symptoms are getting worse rather than better, contact the clinic.
+
+### How long does it take for the gum to heal around an implant?
+
+The surface gum usually closes and settles much earlier than the bone. Many people notice a clear improvement within one or two weeks, although the exact appearance of the gum continues to mature. The deeper healing process takes longer.
+
+This can be confusing because the mouth may feel normal before the implant is ready for its final tooth. A review appointment checks the gum, bite and implant stability rather than relying only on how comfortable you feel.
+
+### Does a dental implant hurt during healing?
+
+The procedure is carried out with local anaesthetic, so you should not feel pain during surgery. Once the anaesthetic wears off, mild to moderate discomfort is common. Studies following patients after single-implant treatment found that pain, swelling and bleeding generally reduced progressively over the first week: [study of patient-reported recovery after implant placement](https://pubmed.ncbi.nlm.nih.gov/24984662/).
+
+Does pain mean the implant is failing? Not necessarily. A little soreness is expected. Increasing pain after two or three days, throbbing that does not settle, or pain together with fever or discharge needs a professional assessment.
+
+### How much does a dental implant cost in Madrid?
+
+The total cost depends on what your mouth needs. Some people need only an implant and crown; others may need an extraction, treatment for gum disease, a bone graft or a temporary restoration before the final tooth. **A reliable price can only be confirmed after an assessment, and often a 3D scan.**
+
+Ask for a written plan that sets out each phase, alternatives, likely timings and maintenance needs. It is reasonable to understand what is included before deciding. You can also learn about the treatment itself on our [dental implants page](/en/treatments/dental-implants-arguelles-madrid/).
+
+### How long does a dental implant last?
+
+There is no fixed expiry date. With good home care and professional maintenance, implants can function for many years. The crown may need attention at a different time from the implant itself, especially if it is exposed to heavy chewing forces.
+
+Smoking or vaping, untreated gum disease, poor cleaning, uncontrolled diabetes and clenching or grinding can make complications more likely. A review of clinical studies found broadly similar tissue and bone outcomes across loading protocols, while immediate loading showed slightly lower survival than conventional loading overall: [systematic review of implant loading protocols](https://pubmed.ncbi.nlm.nih.gov/31421892/).
+
+### Is it urgent if my implant feels loose?
+
+Yes. **An implant should not feel mobile.** Do not chew on it and contact a dentist promptly. A loose crown is different from a moving implant, but it still needs checking so the cause can be identified.
+
+Urgent care is also appropriate if you develop pus, persistent bleeding, fever, a strong unpleasant taste or smell, or difficulty opening your mouth, swallowing or breathing. These signs do not automatically confirm a specific problem, but they should not be ignored.
+
+## What should you know before your first visit?
+
+- Bring details of your medical history, medicines, allergies and any recent dental X-rays if you have them.
+- Tell the dentist if you smoke, vape, grind your teeth, have diabetes or have had gum treatment.
+- Ask whether a temporary tooth is appropriate, and whether immediate, early or conventional loading is recommended for your case.
+- Ask for the proposed phases, expected review visits and maintenance plan in writing.
+
+A first appointment is where assumptions are replaced with evidence. An intraoral scan creates a detailed digital map of the mouth, while a CBCT scan, often called a 3D dental scan, may be used when needed to assess bone and nearby structures. At Debod Dental Clinic, treatment planning is based on these findings, not on a one-size-fits-all timetable.
+
+The final tooth is planned around comfort, cleaning access and a natural bite. If you need a replacement tooth, [dental crowns](/en/treatments/dental-crowns-arguelles-madrid/) are part of the conversation too, because the crown and implant must work together.
+
+## When is it urgent to see a dentist?
+
+Contact a dentist promptly if pain or swelling increases after the second or third day instead of easing. Seek urgent advice for fever, pus, persistent bleeding, pronounced bad taste, visible swelling that spreads, or an implant that seems to move.
+
+Difficulty breathing, swallowing or opening the mouth normally needs urgent medical attention. Do not try to adjust, tighten or clean forcefully around a suspected loose implant yourself.
+
+Later on, bleeding when the implant is checked, discharge, deeper gum pockets or bone changes on an X-ray can point to disease around an implant. These findings need a clinical examination and radiographs. They are not problems to manage with self-prescribed antibiotics. Diagnostic criteria for implant-related gum and bone disease are set out in this [clinical consensus paper](https://pubmed.ncbi.nlm.nih.gov/34726848/).
+
+## Why choose Debod Dental Clinic?
+
+Implant treatment benefits from a clear, staged plan. Debod Dental Clinic is located at C. de Ferraz, 24, Argüelles, 28008 Madrid, España, close to Ventura Rodríguez Metro station. **Your first diagnostic visit is included**, giving you space to understand the options before committing to treatment.
+
+Our planning can combine an intraoral scan and 3D imaging where clinically indicated. Debod Dental Lab, our in-house digital laboratory, supports close coordination when designing temporary and final restorations. For cases where precise implant positioning is suitable, you can also read about [guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/).
+
+Honest dentistry means saying when an implant needs more time. It also means explaining when a faster route may be safe, and when it is not. If you are considering an implant in Madrid, [book an appointment](/en/contact/) for an individual assessment and a written treatment plan that reflects your health, your bite and your goals.`
 },
   // ← Agent appends new EN overlays here
 }
