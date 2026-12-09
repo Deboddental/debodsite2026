@@ -3898,6 +3898,235 @@ La planificación puede apoyarse en escáner intraoral y TAC 3D cuando el caso l
 
 Si estás valorando un implante o tienes dudas sobre la recuperación, puedes [pedir cita](/contacto/) para revisar tu caso. La clínica atiende de lunes a viernes, de 9:00 a 20:00, y está cerca de Ventura Rodríguez, Plaza de España y Argüelles.`
 },
+  {
+  slug: 'dentista-especializado-implantes-dentales-cerca-plaza-espana-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: 'Implantes dentales cerca de Plaza de España',
+  publishDate: '2026-12-09',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Implantes dentales cerca de Plaza de España — Debod Dental Clinic Argüelles',
+  metaDescription: 'Conoce el proceso de implantes dentales cerca de Plaza de España, opciones, tiempos y valoración en Debod Dental Clinic.',
+  excerpt: 'Si buscas implantes dentales cerca de Plaza de España, te explicamos qué incluyen, cuándo son recomendables y cómo decidir con información clara.',
+  heroImageUrl: '/Images/blog/webp/implante-dental.webp',
+  faqs: [
+    {
+      question: '¿Duele ponerse un implante dental?',
+      answer: 'La cirugía se realiza con anestesia local. Es habitual notar molestias e inflamación los primeros días, que se controlan con las pautas indicadas tras la valoración.'
+    },
+    {
+      question: '¿Cuánto tarda un implante dental?',
+      answer: 'Depende del hueso, la estabilidad del implante, la necesidad de regeneración y el tipo de restauración. Algunos casos permiten una corona temprana y otros necesitan varios meses de cicatrización.'
+    },
+    {
+      question: '¿Puede fracasar un implante dental?',
+      answer: 'Sí. Aunque los implantes tienen buenos resultados a largo plazo, influyen la higiene, el tabaco, los antecedentes de enfermedad de encías, la mordida y la asistencia a revisiones.'
+    },
+    {
+      question: '¿Hay garantía en los implantes dentales?',
+      answer: 'Las condiciones de garantía dependen del plan de tratamiento, los componentes utilizados y del seguimiento indicado. Deben explicarse por escrito antes de iniciar el tratamiento.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué incluye un implante dental en Debod Dental Clinic?
+
+Un implante dental sustituye la raíz de un diente perdido mediante una pieza que se integra en el hueso y que, después, sostiene una corona, un puente o una prótesis. En Debod Dental Clinic, cerca de Plaza de España y en Argüelles, el tratamiento empieza por entender qué ha pasado en vuestra boca y qué opción conserva mejor vuestra salud.
+
+No todos los dientes ausentes necesitan la misma solución. **Un implante no es solo una cirugía: también es planificación, prótesis y mantenimiento.** Antes de recomendarlo, se revisan las encías, el hueso, la mordida y el estado de los dientes vecinos.
+
+Muchas personas llegan buscando “un dentista especializado en implantes dentales cerca de Plaza de España” con una idea muy concreta: poner el diente cuanto antes. Tiene sentido. Pero hay una pregunta previa que cambia el plan: ¿todavía se puede conservar el diente? A veces una endodoncia, un tratamiento periodontal o una corona permiten mantenerlo. Esa posibilidad se valora antes de extraer.
+
+Si falta una pieza, los [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/) pueden recuperar función y estabilidad sin tener que tallar los dientes contiguos, como suele ocurrir con determinados puentes. La indicación se confirma siempre después de la primera visita diagnóstica incluida.
+
+## ¿Cuánto cuesta un implante dental en Madrid? — Precios honestos
+
+Dar un precio cerrado por teléfono sin estudiar el caso no sería honesto. El coste de un implante dental en Madrid cambia según falte una pieza o varias, el tipo de corona o prótesis, la cantidad de hueso disponible, si hace falta una extracción y si se requiere regeneración ósea o elevación de seno maxilar.
+
+**El presupuesto real se confirma tras la valoración clínica y las pruebas necesarias.** En esa visita se explica qué incluye cada fase: cirugía, implante, componente protésico, corona o prótesis, revisiones y mantenimiento. Conviene pedirlo por escrito para comparar tratamientos con el mismo alcance, no solo una cifra llamativa.
+
+Debod Dental Clinic ofrece financiación hasta 60 meses, sin entrada y con 0% de interés durante los primeros 12 meses. Las condiciones aplicables se revisan antes de iniciar el tratamiento. La primera visita diagnóstica está incluida y permite hablar de alternativas con calma.
+
+¿Qué pasa si se necesita más hueso? No significa automáticamente que el implante sea imposible. Puede requerir una técnica adicional y modificar tanto el tiempo como el presupuesto. El escáner 3D permite estudiar la situación antes de decidir, como cuando se mira el plano de una vivienda antes de reformarla.
+
+## ¿Cómo saber si soy candidato ideal?
+
+Un buen candidato no es quien simplemente tiene un hueco. Es quien puede recibir un implante con un pronóstico razonable y mantenerlo limpio a largo plazo. Se valora el estado de las encías, el volumen y calidad del hueso, la higiene diaria, la mordida, el tabaco, enfermedades generales y medicación relevante.
+
+**Las encías deben estar sanas antes de colocar un implante.** El sangrado, la inflamación, el mal olor persistente o la movilidad dental merecen estudio antes de seguir adelante. La enfermedad de encías previa aumenta el riesgo de problemas alrededor de los implantes, sobre todo si se abandonan las revisiones.
+
+Tampoco es buena idea tratar una caries activa o una infección sin control como si no existiera. Primero se resuelve el problema de base. Si apretáis o rechináis los dientes, se estudia la mordida para proteger la futura restauración. Y si fumáis, conviene hablarlo con claridad: el tabaco se asocia a un mayor riesgo de periimplantitis, una inflamación con pérdida de hueso alrededor del implante.
+
+¿Es normal que un implante no duela aunque tenga un problema? Sí, puede pasar. La mucositis periimplantaria puede dar sangrado, placa y encía inflamada sin que aparezca dolor. Cuando existe pérdida de hueso hablamos de periimplantitis. Esperar a que haya pus, movilidad o dolor intenso no suele ser una buena estrategia.
+
+La carga inmediata —colocar una pieza provisional pronto— puede ser adecuada en casos seleccionados. No es un premio por ir rápido ni una promesa que deba hacerse antes de conocer el hueso, la estabilidad inicial, la infección y la mordida. Para algunas personas, cicatrizar durante más tiempo es la opción más prudente.
+
+## El proceso paso a paso en Debod
+
+El primer paso es una conversación clínica y una exploración completa. Se revisa vuestro historial médico, la salud periodontal y las piezas que quedan. Si procede, se realizan radiografías y un TAC 3D para localizar estructuras como el nervio dentario, estudiar el seno maxilar y planificar la posición del implante.
+
+**La posición se diseña pensando primero en el diente que va a verse y morder.** No basta con que el implante entre en el hueso; debe permitir una corona estable, natural y accesible para limpiarla. Una prótesis difícil de higienizar puede facilitar que se acumule placa.
+
+Después se decide si conviene extraer el diente y colocar el implante en el mismo acto, esperar a que cicatrice o realizar una regeneración ósea previa. Cada ruta tiene indicaciones distintas. Si procede, la [cirugía guiada de implantes](/tratamientos/cirugia-guiada-de-implantes-dentales-arguelles-madrid/) ayuda a trasladar la planificación digital a la intervención.
+
+La cirugía se realiza con anestesia local. Tras ella se pauta el cuidado de la zona y se programan controles. Durante la cicatrización, el implante se une al hueso. El plazo no es idéntico para todo el mundo: depende de la zona tratada, la estabilidad conseguida y de si se ha realizado algún procedimiento complementario.
+
+Cuando llega el momento de la prótesis, se toman registros digitales con escáner intraoral. Debod Dental Lab, el laboratorio propio de la clínica, participa en la fabricación y ajuste de la restauración. Esto permite coordinar el diseño de la corona con la función, el color, la textura y la forma de los dientes vecinos.
+
+¿Merece la pena una corona atornillada? En algunos casos facilita el acceso para mantenimiento y posibles reparaciones. No es una respuesta automática; el diseño se decide según la situación clínica. Lo que sí debe poder hacerse siempre es limpiar bien alrededor de la restauración.
+
+## Preguntas que siempre nos hacen antes de pedir cita
+
+### ¿Duele el implante dental?
+
+Durante la intervención se usa anestesia local. Después puede haber inflamación, sensibilidad o molestias durante unos días. Se entregan indicaciones personalizadas y se revisa la evolución. Si el dolor aumenta en lugar de mejorar, aparece fiebre o hay sangrado persistente, hay que contactar con la clínica.
+
+### ¿Cuánto tarda un implante dental?
+
+Puede variar desde un tratamiento con fases próximas hasta varios meses. Influyen la extracción previa, la necesidad de regeneración, el tipo de carga y la cicatrización. **El calendario se fija tras estudiar vuestro caso, no antes.**
+
+### ¿Cuánto dura un implante dental?
+
+No hay una duración idéntica garantizable para todas las personas. Los estudios a largo plazo muestran buenas tasas de supervivencia, pero que el implante siga en boca no significa por sí solo que esté sano. La limpieza, el control de la mordida y las revisiones periódicas forman parte del tratamiento durante toda su vida útil.
+
+### ¿Qué pasa si fumo o he tenido periodontitis?
+
+No impide siempre el tratamiento, pero exige valorar el riesgo con más cuidado. Reducir o abandonar el tabaco, tratar la enfermedad de encías y acudir al mantenimiento pautado mejora las condiciones para conservar el implante. La decisión debe ser compartida y basada en información clara.
+
+### ¿Hay garantía para la cirugía y la corona?
+
+Las garantías dependen del tratamiento indicado, los materiales, las condiciones de uso y el seguimiento. Pedid que se expliquen por escrito antes de aceptar el presupuesto. Una propuesta seria incluye qué ocurre si surge una incidencia y cómo se planifican los controles posteriores.
+
+## ¿Por qué elegir Debod Dental Clinic en Argüelles?
+
+Debod Dental Clinic está en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, cerca de Plaza de España, del Templo de Debod y de Ventura Rodríguez. La clínica combina diagnóstico digital, escáner intraoral y TAC 3D cuando está indicado para estudiar cada caso con mayor precisión.
+
+**El laboratorio propio Debod Dental Lab permite coordinar cirugía y prótesis en el mismo entorno clínico.** Esa coordinación ayuda a diseñar restauraciones que no parezcan dientes cuadrados ni artificiales, sino que respeten la forma y la textura natural de vuestra sonrisa.
+
+La atención se apoya en una odontología honesta: explicar opciones, límites, fases y cuidados antes de tomar una decisión. Si necesitáis reponer una pieza, mejorar una corona o valorar una rehabilitación más amplia, también podéis consultar los tratamientos de [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/).
+
+La primera visita diagnóstica está incluida. Podéis [pedir cita](/contacto/) o llamar al +34 914 47 62 25 de lunes a viernes, de 9:00 a 20:00. La valoración presencial es la forma adecuada de saber si un implante es vuestra mejor opción y de recibir un plan adaptado a vuestra boca.`
+},
+  {
+  slug: 'cuanto-tarda-cicatrizar-extraccion-dental-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: '¿Cuánto tarda en cicatrizar una extracción dental?',
+  publishDate: '2026-12-09',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Cicatrización tras extracción dental — Debod Dental Clinic Argüelles',
+  metaDescription: '¿Cuánto tarda en cicatrizar una extracción dental? Te explicamos plazos, cuidados y señales de alerta en Madrid.',
+  excerpt: 'Descubre cuánto tarda en cerrar la encía tras una extracción, qué cuidados protegen el coágulo y cuándo conviene revisarlo.',
+  heroImageUrl: '/Images/blog/webp/dolor-muelas-juicio.webp',
+  faqs: [
+    {
+      question: '¿Cuánto tarda en cicatrizar una extracción dental?',
+      answer: 'Tras una extracción simple, la encía suele cerrar en 2 a 4 semanas. El hueso del alveolo continúa remodelándose durante varias semanas o meses.'
+    },
+    {
+      question: '¿Duele una extracción dental cuando está cicatrizando?',
+      answer: 'Las molestias suelen mejorar día a día. Si el dolor aumenta entre los días 2 y 5, aparece mal sabor, mal olor o el coágulo parece haberse perdido, conviene una revisión.'
+    },
+    {
+      question: '¿Cuánto cuesta revisar una extracción dental?',
+      answer: 'El coste depende de la causa de la extracción, de si hay una complicación y del tratamiento necesario. En Debod Dental Clinic la primera visita diagnóstica está incluida.'
+    },
+    {
+      question: '¿Cuánto dura el agujero después de sacar una muela?',
+      answer: 'El hueco visible va cerrándose con la encía durante las primeras semanas, pero el interior se rellena y el hueso se adapta más despacio. Que parezca cerrado no significa que el hueso ya esté maduro.'
+    },
+    {
+      question: '¿Es urgente si me duele más después de una extracción?',
+      answer: 'Puede requerir valoración rápida, sobre todo si el dolor empeora después de 48 a 72 horas, hay fiebre, pus, inflamación progresiva, sangrado persistente o dificultad para tragar o respirar.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es la cicatrización tras una extracción dental? — La respuesta directa
+
+La cicatrización tras una extracción dental es el proceso por el que el alveolo, el hueco que deja la raíz en el hueso, se protege con un coágulo y se va rellenando de tejido nuevo. Tras una extracción simple, la encía suele cerrar clínicamente en **2 a 4 semanas**, aunque el hueso necesita más tiempo para remodelarse.
+
+En Debod Dental Clinic en Argüelles, Madrid, explicamos siempre esta diferencia: que la herida deje de verse no significa que todo el interior esté terminado de curar. Es parecido a pintar una pared reparada: por fuera puede parecer lista antes de que el material interior haya secado y asentado por completo.
+
+El primer día se forma el coágulo. No es suciedad ni algo que haya que retirar: es la protección natural de la herida. Durante los días siguientes, el cuerpo sustituye poco a poco ese coágulo por tejido de reparación, encía y hueso nuevo. Y ahí está la parte que suele generar dudas: ¿qué pasa si el dolor mejora, pero el hueco sigue visible? Lo veremos enseguida.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Respetar la cicatrización reduce el riesgo de dolor intenso, sangrado y complicaciones como la alveolitis. La alveolitis, conocida a veces como alveolo seco, ocurre cuando el coágulo se pierde o se deshace antes de tiempo y el hueso queda más expuesto. No es una cicatrización normal.
+
+El riesgo puede variar según la dificultad de la extracción, si había infección previa, el tabaco o vapeo, una diabetes mal controlada, algunos medicamentos y la higiene durante esos días. Fumar, usar pajita, escupir con fuerza o enjuagarse enérgicamente durante las primeras 24 horas puede crear una especie de efecto vacío sobre la herida. Justo lo que no queremos.
+
+La molestia inicial no siempre significa problema. ¿Es normal que duela después de sacar una muela? Sí, puede haber dolor, inflamación leve y sensibilidad, sobre todo las primeras 48 horas. Lo esperable es que la tendencia sea a mejor. **El dolor que aumenta** en lugar de disminuir merece que lo valore un dentista.
+
+La cicatrización también condiciona decisiones futuras. Si se ha extraído una pieza y se plantea sustituirla con un implante, el hueso puede cambiar de forma y volumen durante los meses posteriores. Un estudio clínico observó reducción de la cresta ósea ya a las 6-8 semanas tras una extracción única en zona estética. Por eso, si faltará un diente visible o necesario para masticar, conviene hablar del plan antes de la extracción o en esos primeros días. Podéis consultar cómo se planifican los [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/) cuando sea adecuado para vuestro caso.
+
+## Cómo evoluciona la herida día a día
+
+El mismo día, la prioridad es controlar el sangrado y conservar el coágulo. Se suele morder la gasa el tiempo indicado por el profesional. Una pequeña coloración rojiza de la saliva puede ser normal; un sangrado abundante que no cede, no.
+
+Entre el segundo y el tercer día puede aparecer inflamación, especialmente tras una muela del juicio o una extracción quirúrgica. A menudo alcanza su punto máximo en este periodo y empieza a remitir después. Pero hay una diferencia que conviene tener clara: la hinchazón esperable se estabiliza y mejora; la que sigue aumentando, se acompaña de fiebre o dificulta abrir la boca necesita revisión.
+
+Entre los días 2 y 5 es cuando puede aparecer alveolitis. Suele dar **dolor creciente**, mal sabor u olor y, en ocasiones, sensación de hueco vacío. No intentéis limpiar profundamente el alveolo en casa ni colocar remedios dentro. En clínica se puede irrigar con suavidad, retirar restos si los hubiera y pautar el control del dolor que corresponda.
+
+A partir de la primera semana, muchas personas ya están bastante cómodas. La encía continúa cerrando durante las semanas siguientes. La formación y adaptación del hueso va más despacio: estudios histológicos en humanos han observado una cicatrización ósea cercana a completarse alrededor de las 10 semanas en alveolos inicialmente sanos, y más lenta cuando había periodontitis avanzada. Puedes consultar los datos del [estudio histomorfométrico humano](https://pubmed.ncbi.nlm.nih.gov/19216285/).
+
+## Preguntas frecuentes
+
+### ¿Cuánto tarda en cicatrizar una extracción dental simple?
+
+La encía suele cerrar en 2 a 4 semanas tras una extracción simple. El hueso no termina en ese plazo: continúa reorganizándose durante varias semanas o meses. **Cerrado por fuera** no equivale a hueso completamente maduro.
+
+### ¿Duele el proceso de cicatrización?
+
+Puede molestar durante los primeros días, pero debería mejorar de forma gradual con las medidas pautadas. ¿Duele el alveolo al comer o al cepillarse? Una sensibilidad ligera puede ocurrir. Dolor intenso que aumenta, late o se irradia hacia el oído o la mandíbula debe revisarse.
+
+### ¿Cuánto cuesta tratar una alveolitis?
+
+No hay una cifra responsable sin explorar la zona. Depende de si realmente es alveolitis, de si existe infección, del tratamiento local necesario y de las revisiones. En Debod Dental Clinic se confirma tras la valoración; la primera visita diagnóstica está incluida.
+
+### ¿Cuánto dura el agujero después de una extracción?
+
+Puede seguir apreciándose durante varias semanas, aunque la encía vaya avanzando desde los bordes. No hay que medir la curación solo por el aspecto. La profundidad, la localización y el tipo de diente extraído cambian el ritmo.
+
+### ¿Es urgente si sangro después de una extracción dental?
+
+Un pequeño rezumado puede ser habitual el primer día. Si el sangrado es abundante, no baja al morder una gasa limpia siguiendo las indicaciones o se acompaña de mareo, hay que contactar con el profesional extractor. **Si no cede o es muy intenso**, requiere atención urgente.
+
+### ¿Qué pasa si fumo después de una extracción?
+
+Fumar o vapear puede interferir en la cicatrización y aumentar el riesgo de perder el coágulo. Lo recomendable es evitarlo durante el tiempo indicado por el dentista. Si dejarlo os resulta difícil, comentadlo antes de la extracción para recibir una pauta adaptada.
+
+### ¿Merece la pena conservar el hueso para poner un implante?
+
+A veces sí. Si se prevé colocar un implante, puede valorarse una preservación alveolar con material de injerto y una membrana. No es necesaria para todas las extracciones: se decide según las paredes óseas, la posición del diente, la estética y el plan de rehabilitación. La planificación con TAC 3D ayuda a tomar esta decisión, igual que en la [cirugía guiada de implantes](/tratamientos/cirugia-guiada-de-implantes-dentales-arguelles-madrid/).
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Lleva una lista de la medicación que tomas, incluidos anticoagulantes, antiagregantes y tratamientos para la diabetes.
+- No suspendas ni cambies medicación por tu cuenta antes de una extracción.
+- Cuenta si fumas o vapeas, si has tenido mala cicatrización antes o si padeces alguna enfermedad relevante.
+- Si tienes radiografías recientes, tráelas; pueden orientar, aunque a veces hará falta una prueba nueva.
+
+Después de la extracción, sigue la pauta que te entregue el profesional. Durante las primeras 24 horas suele indicarse dieta fría o templada y blanda, reposo relativo, frío externo intermitente y evitar enjuagues vigorosos, alcohol, pajitas y tabaco. Desde el día siguiente, la higiene cuidadosa ayuda; los enjuagues se usan solo si se han prescrito.
+
+No todos los casos requieren antibiótico. Estos medicamentos se reservan para infecciones diseminadas o situaciones concretas valoradas por el profesional. Tomarlos por prevención sin indicación no protege mejor el alveolo y puede causar efectos no deseados.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Contacta con una clínica dental si el dolor empeora claramente después de los días iniciales, si notas mal olor o sabor persistente, fiebre, pus, inflamación que sigue creciendo tras 48-72 horas, sangrado que no se detiene o dificultad notable para abrir la boca.
+
+Hay señales que no deben esperar. Si aparece inflamación facial o cervical progresiva, dificultad para tragar, respirar o hablar, o sangrado abundante que no cede, llama al **112**. En Madrid, también puedes buscar atención odontológica urgente a través de los recursos sanitarios disponibles.
+
+La alveolitis suele poder tratarse en consulta. Un ensayo sobre extracción de terceros molares encontró que su frecuencia era mayor cuando hubo que seccionar raíces, algo que recuerda por qué el tipo de cirugía influye en la recuperación. La prevención y el seguimiento reducen riesgos, pero no permiten prometer que una complicación no vaya a ocurrir. Consulta el [ensayo clínico sobre alveolitis](https://pubmed.ncbi.nlm.nih.gov/25475768/).
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic abordamos las extracciones y su recuperación desde una odontología honesta: explicamos qué cabe esperar, qué señales vigilar y cuándo hay que revisar. Sin restar importancia a un dolor que cambia de patrón, pero sin alarmar por cada molestia propia de una herida reciente.
+
+La primera visita diagnóstica está incluida. Estamos en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, cerca de Ventura Rodríguez, Plaza de España y Argüelles. Cuando la extracción forma parte de un plan de rehabilitación, podemos estudiar el caso con escáner intraoral y TAC 3D si procede.
+
+Contamos también con Debod Dental Lab, nuestro laboratorio propio digital, que permite coordinar la planificación de prótesis, coronas o restauraciones posteriores cuando el caso lo requiere. Si tras la cicatrización necesitáis valorar una corona o la reposición de una pieza, podéis conocer nuestros [tratamientos de coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) o [coger cita](/contacto/) para una valoración individual.
+
+La pregunta no es solo cuánto tarda en cerrar una extracción, sino si está cicatrizando como debería en vuestro caso. Esa respuesta se obtiene explorando la herida, revisando vuestra salud general y escuchando cómo han evolucionado los síntomas.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -7690,6 +7919,217 @@ Implant treatment benefits from a clear, staged plan. Debod Dental Clinic is loc
 Our planning can combine an intraoral scan and 3D imaging where clinically indicated. Debod Dental Lab, our in-house digital laboratory, supports close coordination when designing temporary and final restorations. For cases where precise implant positioning is suitable, you can also read about [guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/).
 
 Honest dentistry means saying when an implant needs more time. It also means explaining when a faster route may be safe, and when it is not. If you are considering an implant in Madrid, [book an appointment](/en/contact/) for an individual assessment and a written treatment plan that reflects your health, your bite and your goals.`
+},
+  'dentista-especializado-implantes-dentales-cerca-plaza-espana-madrid': {
+  title: 'Dental Implant Specialist Near Plaza de España',
+  categoryLabel: 'Services',
+  metaTitle: 'Dental Implant Specialist Near Plaza de España — Debod Dental Clinic Argüelles',
+  metaDescription: 'Looking for a dental implant specialist near Plaza de España? Explore honest implant planning at Debod Dental Clinic, Argüelles.',
+  excerpt: 'Considering dental implants near Plaza de España? Learn what treatment involves, how planning works and when an implant may be right for you.',
+  faqs: [
+    {
+      question: 'Does a dental implant procedure hurt?',
+      answer: 'Treatment is performed with local anaesthetic, so you should not feel pain during surgery. Some swelling or soreness afterwards is common and your clinician will explain how to manage it.'
+    },
+    {
+      question: 'How long does a dental implant take?',
+      answer: 'It depends on healing, bone quality, the site being treated and whether grafting is needed. A final crown may be fitted after a healing period, while immediate loading is only suitable for selected cases.'
+    },
+    {
+      question: 'How long do dental implants last?',
+      answer: 'Implants can last many years with suitable planning, careful daily cleaning and regular maintenance. Their long-term health also depends on factors such as gum health, smoking and attendance at reviews.'
+    },
+    {
+      question: 'Are dental implants guaranteed?',
+      answer: 'No responsible clinician can guarantee a biological treatment. Your dentist should explain your individual prognosis, the planned components, maintenance needs and how possible complications would be managed.'
+    }
+  ],
+  bodyMarkdown: `## What does dental implant treatment include at Debod Dental Clinic?
+
+At Debod Dental Clinic, near Plaza de España in Argüelles, dental implant treatment begins with understanding the cause of tooth loss and whether an implant is genuinely the best answer. An implant is a small titanium or zirconia fixture placed in the jawbone to support a crown, bridge or full denture.
+
+Treatment can include diagnosis, 3D planning, surgery, a carefully designed final tooth and follow-up maintenance. The aim is not simply to fill a gap. It is to restore chewing, comfort and a natural-looking smile in a way you can keep clean.
+
+A missing tooth can affect more than appearance. You may start chewing on one side, neighbouring teeth can drift, or a removable denture may feel less secure. Still, an implant is not automatically the right choice for every gap. Sometimes a tooth can be retained with root canal or gum treatment; sometimes a bridge or removable option is more appropriate. That is the question worth answering before any treatment starts.
+
+## How much do dental implants cost in Madrid? — Honest prices
+
+The cost of a dental implant in Madrid varies according to the clinical situation. A single replacement tooth is different from a bridge supported by implants or a full-mouth restoration, and the plan may need bone regeneration, a sinus lift, extraction, temporary teeth or periodontal treatment first.
+
+For that reason, a fixed price without an examination would not be honest. The actual treatment plan and costs are confirmed after the included first diagnostic visit, using the appropriate imaging such as an intraoral scan and, when indicated, a **3D CBCT scan**. This scan helps assess bone volume, the maxillary sinus and the position of nerves before surgery.
+
+Ask for a written plan that separates surgical, restorative and maintenance stages, along with the alternatives available. It should also make clear what happens if an unexpected issue appears during treatment. Debod Dental Clinic offers financing for up to 60 months, with 0% interest for the first 12 months and no deposit, subject to the agreed terms.
+
+Why can two implant quotes look very different? The visible tooth is only one part of the work. Diagnosis, surgical planning, the implant components, the design of the crown and maintenance access all influence the outcome. A crown that is difficult to clean can create problems later, even if it initially looks good.
+
+## How do I know whether I am an ideal candidate?
+
+You may be a good candidate if you have a missing or failing tooth, healthy or treatable gums, enough bone or a predictable way to rebuild it, and you are willing to attend reviews. Good implant dentistry starts with the mouth as a whole, rather than treating the empty space in isolation.
+
+It may not be the right time to proceed if there is untreated gum disease, active decay, uncontrolled health conditions or smoking that has not been addressed. Smoking is associated with a higher risk of peri-implantitis, an inflammatory disease around implants that includes bone loss. Previous periodontitis and missed maintenance appointments also raise the risk over time, as shown in long-term clinical research. [Read the 20-year cohort study](https://pubmed.ncbi.nlm.nih.gov/37767616/).
+
+**Is it normal that an implant problem does not hurt?** It can be. Bleeding, redness, swelling, persistent bad taste or bad breath around an implant should be assessed early. Mucositis affects the gums without confirmed bone loss; peri-implantitis includes bone loss and may require more involved treatment. Waiting for mobility or pain is rarely a good plan.
+
+Bone loss does not automatically rule out implants. Some patients need regeneration, an elevation of the sinus or another grafting technique before placement. Others are better served by a bridge or a removable prosthesis. The first visit is where this becomes clear.
+
+## The step-by-step process at Debod
+
+First comes the assessment: medical history, examination of teeth and gums, photographs, scans and X-rays where needed. We assess the bite too. An implant has to work with the way you close your teeth, much like a table leg needs to meet the floor evenly.
+
+Next, the team discusses whether keeping the natural tooth remains possible, then explains each realistic alternative. If an implant is appropriate, digital planning identifies the safest and most restorative-led position. This means planning the final tooth first, then positioning the implant to support it properly.
+
+The surgical stage is carried out under local anaesthetic. In selected cases, [guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/) can transfer the digital plan to the procedure. Whether an implant can be placed immediately after extraction, or receive a temporary tooth early, depends on stability, infection, bone and bite. It is not a standard promise. A randomised study found that immediate loading did not perform as well as delayed loading in the specific partially rehabilitated cases studied, which is why case selection matters. [See the clinical trial](https://pubmed.ncbi.nlm.nih.gov/34436812/).
+
+Healing follows. The implant joins with the bone over time, then the final crown, bridge or denture is made. Debod Dental Lab, the clinic’s in-house digital laboratory, supports the planning and production process. A well-designed restoration should look like your tooth, not like a perfectly square advert tooth, and should allow practical cleaning around it.
+
+The last stage is ongoing care. Daily brushing, the right interdental cleaning tools and tailored professional reviews help protect the gum and bone around an implant. **How long does dental implant treatment take?** It can range from a shorter carefully selected pathway to several months when healing or bone-building is needed. Your timetable should be based on biology, not a sales deadline.
+
+## Questions patients always ask before booking
+
+### Does a dental implant procedure hurt?
+
+Local anaesthetic is used during placement, so you should not feel pain during surgery. Some tenderness, swelling or bruising afterwards can occur, particularly if extraction or grafting is involved. You will receive personalised aftercare advice. If discomfort becomes severe, worsens unexpectedly or is accompanied by fever, contact the clinic promptly.
+
+### What happens if I need bone grafting?
+
+Bone grafting may be recommended when there is not enough bone to position an implant safely and in the right place for the final tooth. It can add healing time, but it is sometimes the safer route. The scan and clinical examination determine whether it is needed; it should never be added as a routine extra without an explanation.
+
+### Is immediate loading worth it?
+
+Immediate loading means attaching a tooth restoration soon after implant placement. It can be useful in selected circumstances, but it is not automatically better or safer. Stability, bite forces, infection status, bone quality and the number of implants all matter. A delayed approach may be the more predictable choice for your case.
+
+### How long do implants last?
+
+No clinician can promise a lifetime result. A prospective study reported implant survival of 94.74% after around 10.7 years, while also finding peri-implantitis in some implants and patients. Survival alone is not the same as a healthy implant, which is why reviews and early checks for bone changes matter. [Read the prospective study](https://pubmed.ncbi.nlm.nih.gov/34076941/).
+
+### Are dental implants guaranteed?
+
+A biological treatment cannot be guaranteed. What you should expect is an honest explanation of your diagnosis, alternatives, expected stages, risks, maintenance and the planned materials. Regular care makes a meaningful difference, but it cannot remove every risk.
+
+## Why choose Debod Dental Clinic in Argüelles?
+
+Debod Dental Clinic is on C. de Ferraz, 24, Argüelles, 28008 Madrid, close to Plaza de España and Ventura Rodríguez Metro station. Patients can access implant planning with digital scans, indicated 3D imaging and support from Debod Dental Lab, the in-house digital laboratory.
+
+The treatment is led within the field of prosthodontics and oral rehabilitation by Dr César Rodríguez. In Spain, “implant specialist” is not an officially recognised dental specialty title, so it is sensible to look beyond marketing language and ask about professional registration, training, experience, the clinical team and the proposed maintenance plan. The Spanish General Council of Dentists provides guidance on practising dentistry in Spain. [Review its information here](https://consejodentistas.es/dentistas/profesion/trabajar-en-espana/).
+
+If you are comparing [dental implants](/en/treatments/dental-implants-arguelles-madrid/) near Plaza de España, bring your questions and any previous X-rays to the included first diagnostic visit. You will receive a clear discussion of whether an implant, a bridge, a removable option or saving the tooth is the sensible next step.
+
+To book, contact Debod Dental Clinic at +34 914 47 62 25, email info@deboddentalclinic.com or [request an appointment](/en/contact/). The clinic is open Monday to Friday, 9:00–20:00.`
+},
+  'cuanto-tarda-cicatrizar-extraccion-dental-madrid': {
+  title: 'How Long Does a Tooth Extraction Take to Heal?',
+  categoryLabel: 'Services',
+  metaTitle: 'Tooth Extraction Healing Time — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn how long a tooth extraction takes to heal, what is normal, and when to seek urgent dental care in Argüelles, Madrid.',
+  excerpt: 'A tooth extraction usually sees the gum close in 2–4 weeks, while the bone continues healing for months. Here is what to expect day by day.',
+  faqs: [
+    {
+      question: 'How long does a tooth extraction take to heal?',
+      answer: 'After a simple extraction, the gum usually closes in around 2–4 weeks. The socket bone continues rebuilding for several months, so a closed-looking gum does not mean healing is fully complete.'
+    },
+    {
+      question: 'Does a tooth extraction hurt while it heals?',
+      answer: 'Some soreness, swelling and tenderness are expected in the first few days and should gradually improve. Pain that becomes stronger after day two or three should be assessed promptly.'
+    },
+    {
+      question: 'How much does treatment after an extraction cost?',
+      answer: 'The cost depends on whether you need a review, treatment for a complication, bone preservation or a replacement tooth. A dentist can confirm the appropriate plan and estimate after examining the socket.'
+    },
+    {
+      question: 'How long does swelling last after a tooth extraction?',
+      answer: 'Swelling commonly reaches its peak at 48–72 hours and then begins to settle. Swelling that continues to worsen, especially with fever or difficulty swallowing, needs urgent assessment.'
+    },
+    {
+      question: 'Is a dry socket urgent?',
+      answer: 'Dry socket is not usually life-threatening, but it needs prompt dental treatment because the pain can be severe and healing may be delayed. Contact the dentist who carried out the extraction if pain increases between days two and five.'
+    },
+    {
+      question: 'When can I have an implant after a tooth extraction?',
+      answer: 'The timing depends on the tooth, the condition of the bone and gums, infection, appearance concerns and the implant plan. In some cases an implant may be placed earlier; in others, healing or bone preservation is recommended first.'
+    }
+  ],
+  bodyMarkdown: `## What is tooth extraction healing? — The direct answer
+
+A tooth extraction heals in stages. After a straightforward extraction, a protective blood clot forms in the socket on the same day, the gum commonly closes over in **around 2–4 weeks**, and the bone below continues remodelling for several months.
+
+At Debod Dental Clinic in Argüelles, Madrid, we explain this distinction clearly: a socket can look healed on the surface while the bone is still changing underneath. That matters if you are planning an implant, a bridge or simply want reassurance that your recovery is on track.
+
+Think of the clot as the temporary cover over a small building site. It protects the area while the body starts repairs. If it stays undisturbed, healing usually moves forward quietly. The part many people do not expect is that the visible gum is only the first layer of that process.
+
+Research in human extraction sockets has found that bone formation continues well beyond the first few weeks, with healing patterns influenced by the health of the socket before extraction. In sockets that had been affected by advanced gum disease, new bone may take longer to replace the earlier healing tissue. [This human histological study](https://pubmed.ncbi.nlm.nih.gov/19216285/) helps explain why there is no single recovery timetable for everyone.
+
+## Why does this matter for your dental health?
+
+Knowing what is normal after an extraction can help you recover more comfortably and recognise a problem early. Mild bleeding on the first day, tenderness and a little swelling are common. Each day should generally feel a little easier, rather than harder.
+
+The blood clot is not something to test, rinse away or inspect repeatedly. It is part of normal healing. Smoking, vaping, using a straw, forceful spitting and vigorous rinsing can disturb it, particularly during the first 24 hours. That may increase the chance of a painful complication called dry socket.
+
+What happens if the clot comes away too early? The socket can become exposed and painful, often between days two and five. This is not simply “slow healing”. Dry socket may cause increasing throbbing pain, an unpleasant taste or smell, and an empty-looking socket. A clinical trial involving molar extractions found dry socket was more common after more difficult procedures requiring root sectioning. [The study is available here](https://pubmed.ncbi.nlm.nih.gov/25475768/).
+
+Healing also affects future tooth replacement. After an extraction, the jawbone naturally changes shape. In an aesthetic area, this can affect the support available for a future implant and crown. If replacement is part of your plan, it is worth discussing [dental implants](/en/treatments/dental-implants-arguelles-madrid/) before the tooth is removed whenever possible.
+
+## Questions patients often ask
+
+### Is it normal for an extraction socket to look white or yellow?
+
+Often, yes. A pale white or yellowish layer can be healing tissue called fibrin, rather than infection or pus. It should not be scraped away. If it appears alongside worsening pain, fever, bad taste, increasing swelling or discharge, arrange a dental review.
+
+### Does a tooth extraction hurt while it heals?
+
+Discomfort is most noticeable after the numbness wears off and during the first two or three days. Your dentist may recommend pain relief suited to your medical history and the procedure. Does tooth extraction healing hurt after a week? It should usually be improving by then. Pain that intensifies instead of settling needs assessment, particularly if it starts after an initially comfortable period.
+
+### How long does swelling last after a tooth extraction?
+
+Swelling often reaches its highest point at **48–72 hours** and then starts to reduce. A difficult extraction, such as a wisdom tooth procedure, can lead to more swelling than a simple extraction. Cold compresses on the outside of the face, used intermittently on the first day, and relative rest can help.
+
+Here is the detail that can prevent unnecessary worry: swelling does not always disappear overnight on day three. It should, however, stop getting worse and gradually ease. This is where the expected pattern matters more than an exact number of days.
+
+### How much does treatment after an extraction cost?
+
+There is no honest single price for care after an extraction because the right treatment depends on the cause. A routine review, dry socket treatment, socket preservation and a future implant are different clinical situations. At Debod Dental Clinic, the first diagnostic visit is included, and the team can explain options and costs after examining the area.
+
+If an implant is planned, a 3D scan may be appropriate to assess the bone safely. In selected cases, socket preservation using graft material and a membrane may be discussed to help maintain the ridge shape. It is not necessary for every extraction. The decision depends on the socket walls, tooth position and the final treatment plan. A multicentre clinical trial reported better horizontal ridge preservation at six months with one graft-and-membrane approach, but treatment must always be tailored to the individual. [Read the trial here](https://pubmed.ncbi.nlm.nih.gov/27617409/).
+
+### How long does it take before I can eat normally?
+
+For the first day, choose cool, soft foods and chew away from the extraction site. Many people return gradually to more normal meals over several days, according to comfort and the complexity of the extraction. Avoid hard, sharp foods that could press into the socket.
+
+Do not use a straw during the first 24 hours. The suction can dislodge the clot. Alcohol and smoking or vaping should also be avoided while the socket begins to heal. If you have diabetes, take anticoagulants or antiplatelet medicines, do not stop or alter prescribed medication without coordinated advice from your dentist and doctor.
+
+### Is a dry socket urgent?
+
+Dry socket needs a prompt appointment, although it is not usually an emergency requiring hospital care. The dentist can gently irrigate the socket, remove debris if needed and place local pain relief. Trying to clean deeply inside the socket at home can make matters worse.
+
+Could it have been prevented? Sometimes the risk can be reduced, but no measure removes it completely. In lower wisdom tooth surgery, a randomised trial found that professionally indicated chlorhexidine gel reduced dry socket rates compared with placebo. [The trial can be read here](https://pubmed.ncbi.nlm.nih.gov/16289676/). This does not mean you should put products into the socket yourself; follow the instructions given for your procedure.
+
+### When can I have an implant after a tooth extraction?
+
+The answer depends on the reason for extraction, infection, gum health, bone volume and where the tooth sits in your smile. Some cases may be suitable for early implant planning, while others benefit from a healing period or preservation treatment first. [Guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/) may use digital planning to place an implant with precision when that approach is clinically appropriate.
+
+## What should you know before your first appointment?
+
+- Keep the written instructions from the extracting dentist and bring a list of your medicines.
+- Note when the pain, swelling or bleeding started and whether it is improving or worsening.
+- Do not remove clots, packing or stitches unless your dentist has told you to do so.
+- If replacement is being considered, ask about the bone and gum plan before the extraction where possible.
+
+At a diagnostic appointment, the team will assess the socket, surrounding gums and your general health rather than guessing from a photograph alone. An intraoral scan or 3D scan may be useful when planning a future replacement. Treatment should fit the condition of your mouth and your goals, not a fixed timetable.
+
+## When is it urgent to see a dentist?
+
+Contact your dentist promptly if pain becomes stronger after the second or third day, bleeding keeps returning despite firm pressure with gauze, or swelling is increasing rather than settling. Fever, pus, a foul taste, worsening difficulty opening the mouth or feeling generally unwell also need assessment.
+
+For severe bleeding that does not stop, rapidly spreading swelling of the face or neck, or any difficulty breathing or swallowing, call **112** in Madrid. Do not wait for a routine appointment in those circumstances.
+
+A small amount of oozing can be normal on the day of extraction. Heavy bleeding is different. Bite firmly on clean gauze as instructed, remain upright and seek professional advice if it does not ease. This is one of the open questions that is best answered by assessing the actual amount and source of bleeding.
+
+## Why choose Debod Dental Clinic?
+
+At Debod Dental Clinic, C. de Ferraz, 24, Argüelles, 28008 Madrid, care starts with a clear diagnosis and an honest discussion of what your extraction site needs. The clinic is close to Ventura Rodríguez station and also convenient from Plaza de España and Argüelles.
+
+When a replacement tooth is part of the plan, digital assessment and the in-house Debod Dental Lab support careful planning from extraction through to the final restoration. That may include an intraoral scan, TAC 3D imaging when indicated, and discussion of a natural-looking [dental crown](/en/treatments/dental-crowns-arguelles-madrid/) for an implant.
+
+The first diagnostic visit is included. You can [book an appointment](/en/contact/) to discuss an extraction recovery concern, a painful socket or a future tooth replacement plan. The aim is simple: identify whether your healing is following its normal course and give you a clear, safe next step.`
 },
   // ← Agent appends new EN overlays here
 }

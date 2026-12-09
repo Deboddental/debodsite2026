@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'cuanto-tarda-cicatrizar-extraccion-dental-madrid': { es_cat: 'servicios', en: 'how-long-does-a-tooth-extraction-take-to-heal', en_cat: 'services' },
+  'dentista-especializado-implantes-dentales-cerca-plaza-espana-madrid': { es_cat: 'servicios', en: 'dental-implant-specialist-near-plaza-de-espana', en_cat: 'services' },
   'cuanto-tarda-cicatrizar-implante-dental-madrid': { es_cat: 'servicios', en: 'how-long-dental-implant-healing-takes', en_cat: 'services' },
   'que-pasa-no-sustituir-diente-perdido-implante-madrid': { es_cat: 'servicios', en: 'what-happens-if-you-dont-replace-a-missing-tooth-with-an-implant', en_cat: 'services' },
   'precio-puente-dental-sobre-implantes-madrid': { es_cat: 'servicios', en: 'dental-implant-bridge-cost-madrid', en_cat: 'services' },
