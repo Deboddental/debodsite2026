@@ -4127,6 +4127,222 @@ Contamos también con Debod Dental Lab, nuestro laboratorio propio digital, que 
 
 La pregunta no es solo cuánto tarda en cerrar una extracción, sino si está cicatrizando como debería en vuestro caso. Esa respuesta se obtiene explorando la herida, revisando vuestra salud general y escuchando cómo han evolucionado los síntomas.`
 },
+  {
+  slug: 'casos-antes-despues-ortodoncia-invisible-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Antes y después de ortodoncia invisible en Madrid',
+  publishDate: '2026-12-11',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Antes y después de ortodoncia invisible — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre qué valorar en casos antes y después de ortodoncia invisible en Madrid: mordida, salud dental, límites y retención.',
+  excerpt: 'No basta con ver dientes alineados. Te contamos qué revisar en un antes y después de ortodoncia invisible y qué esperar del tratamiento.',
+  heroImageUrl: '/Images/blog/webp/ortodoncia-invisible.webp',
+  faqs: [
+    {
+      question: '¿Es normal que duela la ortodoncia invisible?',
+      answer: 'Puede aparecer presión o molestias, sobre todo al empezar y al cambiar de férula. El dolor intenso, persistente o acompañado de inflamación debe revisarlo el profesional.'
+    },
+    {
+      question: '¿Cuánto tarda la ortodoncia invisible?',
+      answer: 'Depende de la complejidad de la mordida, de los movimientos necesarios y del uso diario de las férulas. Tras el estudio se puede plantear una estimación individual.'
+    },
+    {
+      question: '¿Qué pasa si no uso los retenedores después de los alineadores?',
+      answer: 'Los dientes pueden volver a moverse. La retención, fija, removible o combinada según el caso, forma parte del tratamiento y ayuda a mantener el resultado.'
+    },
+    {
+      question: '¿Merece la pena la ortodoncia invisible para todos los casos?',
+      answer: 'No siempre. Puede ser una buena opción en muchos casos, pero algunas maloclusiones complejas requieren brackets, microtornillos, cirugía ortognática o un enfoque combinado.'
+    },
+    {
+      question: '¿Cómo sé si necesito refinamientos con alineadores?',
+      answer: 'Se decide al comparar el movimiento real con los objetivos clínicos. Los refinamientos son fases adicionales de férulas para terminar ajustes que no se han expresado como se esperaba.'
+    }
+  ],
+  bodyMarkdown: `## La perspectiva del equipo de Debod sobre casos antes y después de ortodoncia invisible en Madrid
+
+Cuando alguien busca casos antes y después de ortodoncia invisible en Madrid, suele fijarse primero en los incisivos. Es lógico: son los dientes que vemos al hablar, reír o salir en una foto. En Debod Dental Clinic, en Argüelles, creemos que una comparación honesta va bastante más allá de una sonrisa recta en primer plano.
+
+Un buen resultado debe unir estética, salud y función. Es decir, dientes ordenados, encías sanas, una mordida que cierre de forma estable y un plan de retención para que el cambio se mantenga. A veces la diferencia más valiosa no se aprecia en una fotografía frontal. Está en cómo encajan los molares o en que la persona deja de sobrecargar un diente al morder.
+
+Los alineadores transparentes son férulas removibles que aplican fuerzas programadas para desplazar los dientes poco a poco. Pueden ser adecuados para apiñamientos leves o moderados, espacios entre dientes, recaídas tras una ortodoncia anterior y determinadas alteraciones de mordida. La indicación no se decide por una imagen comercial ni por llevar férulas invisibles. Se decide después de estudiar la boca.
+
+**El antes y después empieza antes de la primera férula.** Hay que revisar caries, inflamación de encías, desgaste dental, hábitos como el bruxismo y la relación entre ambas arcadas. Si existe un problema previo, primero se trata. Colocar alineadores sobre una boca que necesita cuidados es como pintar una pared con humedad: puede parecer bien un tiempo, pero el origen sigue ahí.
+
+¿Es normal que una simulación digital enseñe un resultado muy atractivo? Sí. Pero es una previsión de tratamiento, no una promesa automática. Un estudio prospectivo encontró que, en casos seleccionados, el movimiento alcanzado no coincidía por completo con el planificado; la intrusión, que consiste en introducir un diente ligeramente en el hueso, fue uno de los movimientos menos predecibles. Por eso el seguimiento clínico y los refinamientos tienen sentido. Puedes consultar el estudio en [PubMed](https://pubmed.ncbi.nlm.nih.gov/34625386/).
+
+## Lo que la mayoría de clínicas no te cuenta sobre casos antes y después de ortodoncia invisible
+
+La fotografía final más bonita no basta para valorar una ortodoncia. Una comparación responsable revisa la oclusión, que es la forma en que encajan los dientes al cerrar; el resalte, la distancia horizontal entre incisivos superiores e inferiores; la sobremordida, cuánto cubren los superiores a los inferiores; la línea media y el estado de las encías.
+
+También hay que hablar de los límites. Los alineadores no son una varita mágica. Movimientos como algunas rotaciones, la extrusión —subir un diente hacia la línea de mordida—, ciertos cambios verticales o el control de la raíz pueden requerir recursos adicionales. En función del caso, pueden indicarse pequeños relieves de composite llamados attachments, elásticos, desgaste interproximal selectivo o IPR, refinamientos e incluso una fase con aparatología fija.
+
+**Que algo sea invisible no significa que sea simple.** Un caso con grandes discrepancias entre maxilar y mandíbula, extracciones complejas o necesidad de cirugía ortognática puede necesitar otra estrategia. La mejor opción es la que responde a la biología y a la mordida de esa persona, no la que parece más cómoda en una publicación.
+
+¿Qué pasa si los dientes se ven alineados, pero la mordida no funciona bien? Puede haber contactos prematuros, desgaste, sobrecarga o una mayor probabilidad de que algunos dientes se muevan después. Por eso conviene mirar fotografías estandarizadas, escaneados, registros de mordida y, cuando esté indicado, radiografías. Comparar solo dos selfies es quedarse con una parte pequeña de la historia.
+
+La higiene también forma parte del resultado. Las férulas se retiran para comer y para cepillarse, algo que puede facilitar el cuidado diario si se hace bien. Un ensayo en adolescentes observó menos placa y sangrado de encías con alineadores que con aparatos fijos durante doce meses. No significa que los alineadores protejan por sí solos frente a caries o gingivitis: llevarlos sobre dientes sin limpiar, o beber refrescos azucarados con ellos puestos, sigue siendo mala idea. Aquí puedes ampliar información sobre una [limpieza dental](/tratamientos/examenes-dentales-y-limpiezas-dentales-arguelles-madrid/) y el cuidado de las encías.
+
+## Nuestra experiencia clínica
+
+No publicamos supuestos resultados individuales como si fueran previsibles para todo el mundo. Cada boca responde de forma distinta y un antes y después real exige consentimiento, registros comparables y contexto clínico. Estos ejemplos son **situaciones hipotéticas**, no casos reales de pacientes de Debod Dental Clinic.
+
+Un paciente hipotético de 40 años consulta porque sus incisivos inferiores han vuelto a apiñarse años después de usar ortodoncia. Tras comprobar que las encías están estables y que no hay caries activas, el objetivo puede ser recuperar el orden dental y mejorar contactos concretos de mordida. El resultado deseable no es solo una fila inferior recta: también que el cierre sea cómodo y que haya un retenedor adaptado al riesgo de recaída.
+
+En otro ejemplo hipotético, una paciente presenta espacios entre los incisivos superiores y una ligera desviación de la línea media. Los alineadores pueden formar parte del plan, pero antes se estudia si esos espacios derivan de la posición de los dientes, de la mordida o de otros factores. Si al terminar se plantea mejorar la forma o el color de un diente, debe hacerse conservando proporciones naturales. No buscamos dientes cuadrados ni una sonrisa de anuncio; buscamos que la sonrisa encaje con el rostro y conserve su textura.
+
+Un tercer escenario hipotético es una persona con mucha sobremordida y desgaste en incisivos. Puede que los alineadores sean útiles, pero el plan necesita analizar dónde mordemos, cómo se comportan los molares y si hay bruxismo. En algunos casos, el tratamiento requiere apoyos adicionales. Tras mover los dientes, una restauración como una [corona dental](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) solo se valora cuando la función y el tejido dental lo justifican.
+
+La pregunta “¿Cuánto tarda?” tiene sentido, pero no admite una cifra universal. La duración depende de los movimientos necesarios, de la respuesta biológica, de las revisiones y de llevar las férulas el tiempo pautado. En un ensayo con adultos y casos sin extracciones, los alineadores tuvieron una duración media menor que los aparatos fijos, pero ese dato no permite predecir todos los tratamientos. Puedes revisar la investigación en [PubMed](https://pubmed.ncbi.nlm.nih.gov/35395075/).
+
+## Preguntas frecuentes sobre casos antes y después de ortodoncia invisible
+
+### ¿Duele el cambio de férula?
+
+Puede sentirse presión durante las primeras horas o los primeros días al estrenar una férula. Suele ser una señal de que se está aplicando fuerza, aunque no debe convertirse en dolor intenso mantenido. Un ensayo clínico encontró menos dolor con alineadores en varios momentos iniciales frente a aparatos fijos en pacientes con maloclusión moderada. La experiencia individual cambia, así que si la férula no ajusta, se rompe o provoca una molestia fuerte, hay que consultarlo. El estudio está disponible en [PubMed](https://pubmed.ncbi.nlm.nih.gov/38760747/).
+
+### ¿Es normal que haya attachments en los dientes?
+
+Sí. Son pequeños puntos de composite del color del diente que ayudan a que la férula agarre mejor y ejecute determinados movimientos. No indican que el tratamiento vaya mal. Forman parte de la planificación de muchos casos y se retiran al finalizar cuando corresponde.
+
+### ¿Qué pasa si no llevo los alineadores el tiempo indicado?
+
+El movimiento puede no seguir el ritmo previsto y la siguiente férula puede no ajustar. Esto puede alargar el proceso o hacer necesarios más ajustes. La ortodoncia invisible da libertad para retirar las férulas, pero esa libertad exige constancia. Comer con ellas puestas o beber líquidos calientes tampoco es recomendable.
+
+### ¿Merece la pena corregir una recaída tras brackets?
+
+Muchas recaídas son tratables, pero primero hay que averiguar por qué se han movido los dientes y cómo está la mordida. Si no se planifica la retención final, el riesgo de volver a la misma situación permanece. Los [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) pueden ser una opción en casos seleccionados tras la valoración.
+
+### ¿Cómo sé si necesito ortodoncia invisible o brackets?
+
+No se puede decidir con seguridad sin exploración. La complejidad de los movimientos, la salud periodontal, la colaboración esperable y los objetivos funcionales determinan la indicación. En determinados casos, combinar técnicas ofrece más control que insistir en un único sistema.
+
+## ¿Qué tecnología usamos en Debod para ortodoncia invisible?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, el estudio de ortodoncia se apoya en registros clínicos y planificación digital. El escáner intraoral permite obtener un modelo digital de la boca sin las impresiones convencionales de pasta. Sirve para estudiar posiciones dentales, diseñar férulas y comparar cambios durante el tratamiento.
+
+Cuando la valoración lo indica, el TAC 3D aporta información sobre hueso, raíces y estructuras que no se ven igual en una fotografía o en un escaneado de superficie. No se solicita por rutina ni sustituye a la exploración: se utiliza cuando el beneficio diagnóstico lo justifica.
+
+**La tecnología ayuda a medir; no reemplaza el diagnóstico.** La planificación se revisa con la boca real, la mordida real y la evolución real de cada paciente. El laboratorio propio Debod Dental Lab permite trabajar de forma digital y coordinada en las fases que lo requieren, siempre dentro de un plan clínico individualizado.
+
+El final de un antes y después no es el día en que se retiran los alineadores. Empieza la retención. Puede incluir retenedores removibles nocturnos, fijos o una combinación, según el riesgo de cada caso. Sin ese paso, los dientes pueden desplazarse otra vez, incluso aunque el resultado inicial haya sido muy bueno.
+
+Si estás valorando ortodoncia invisible en Madrid, puedes pedir una [primera visita diagnóstica](/contacto/) en Debod Dental Clinic. Revisaremos qué se puede conseguir en tu caso, qué límites existen y qué alternativas tienen más sentido antes de hablar de un resultado final.`
+},
+  {
+  slug: 'ortodoncia-invisible-planificacion-digital-arguelles-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Ortodoncia invisible digital en Argüelles',
+  publishDate: '2026-12-11',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Ortodoncia invisible digital — Debod Dental Clinic Argüelles',
+  metaDescription: 'Conoce cómo funciona la ortodoncia invisible con planificación digital en Argüelles y qué valorar antes de empezar.',
+  excerpt: 'Te explicamos qué puede corregir la ortodoncia invisible, cómo se planifica digitalmente y por qué el diagnóstico marca la diferencia.',
+  heroImageUrl: '/Images/blog/webp/ortodoncia-invisible.webp',
+  faqs: [
+    {
+      question: '¿Duele la ortodoncia invisible?',
+      answer: 'Puede producir presión o sensibilidad temporal al cambiar de alineador. Algunos estudios observan menos dolor inicial que con aparatos fijos, aunque cada persona lo percibe de forma distinta.'
+    },
+    {
+      question: '¿Cuánto tarda un tratamiento con alineadores invisibles?',
+      answer: 'Depende de la mordida, los movimientos necesarios, la respuesta biológica y el uso indicado de los alineadores. La duración se estima tras el estudio diagnóstico y puede requerir refinamientos.'
+    },
+    {
+      question: '¿Es normal que el alineador no ajuste del todo?',
+      answer: 'No conviene ignorarlo. Puede indicar que el diente no está siguiendo el movimiento previsto. Hay que contactar con la clínica para revisar el ajuste y decidir el siguiente paso.'
+    },
+    {
+      question: '¿Puedo comer con los alineadores puestos?',
+      answer: 'Lo habitual es retirarlos para comer y para beber cualquier cosa que no sea agua. Así se protege el material y se facilita una higiene adecuada.'
+    },
+    {
+      question: '¿Merece la pena la ortodoncia invisible?',
+      answer: 'Puede merecer la pena si el caso está bien indicado y encaja con tus hábitos. Ofrece removibilidad e higiene más sencilla, pero exige constancia y supervisión clínica.'
+    }
+  ],
+  bodyMarkdown: `## La perspectiva del equipo de Debod sobre ortodoncia invisible con planificación digital en Argüelles
+
+En Debod Dental Clinic entendemos la ortodoncia invisible como un tratamiento médico planificado, no como una sucesión de férulas transparentes. En Argüelles, Madrid, muchas personas llegan buscando una alternativa discreta a los brackets. Tiene sentido. Pero antes de hablar de estética o de una simulación en pantalla, hay que saber qué está ocurriendo en la boca.
+
+Los alineadores invisibles son férulas transparentes y removibles que aplican fuerzas suaves y controladas para mover los dientes de forma progresiva. Pueden utilizarse para tratar apiñamiento, espacios entre dientes, recaídas tras una ortodoncia anterior, mordida cruzada, sobremordida o resalte aumentado. No todos los casos se resuelven del mismo modo. A veces sí encajan muy bien; otras, conviene valorar brackets, un enfoque mixto o tratamientos previos.
+
+La planificación digital nos permite estudiar el tratamiento con mucha más precisión que una impresión convencional. Se realiza un escáner intraoral, se toman fotografías y se revisa la mordida. Cuando está indicado, incorporamos pruebas radiológicas para valorar raíces, hueso y otras estructuras que no se ven a simple vista. Es parecido a preparar una ruta antes de iniciar un viaje: ayuda a anticipar curvas, pero no convierte el trayecto en automático.
+
+¿Es normal que una simulación parezca perfecta desde el primer día? Sí, porque está diseñada para mostrar una propuesta visual. Lo que no conviene es confundir esa propuesta con una promesa cerrada. Los dientes responden a una biología real, con ritmos propios. La revisión presencial permite comprobar que cada movimiento se está produciendo como esperamos y ajustar el plan cuando haga falta.
+
+Antes de empezar, revisamos caries, encías, mordida, articulación mandibular y expectativas. Si hay inflamación gingival o enfermedad periodontal activa, primero hay que estabilizarla. Mover dientes sobre una base inflamada es como recolocar muebles sobre un suelo que se está reparando: no es el momento.
+
+## Lo que la mayoría de clínicas no te cuenta sobre ortodoncia invisible con planificación digital en Argüelles
+
+La parte visible del tratamiento son los alineadores. La parte que determina la seguridad y el resultado es el diagnóstico. Los movimientos dentales no tienen todos la misma previsibilidad. Inclinar ligeramente un diente suele ser más controlable que girar determinados caninos, premolares o incisivos laterales. La intrusión, es decir, introducir un diente un poco en el hueso para nivelarlo, también tiene límites clínicos.
+
+Un estudio prospectivo sobre alineadores señala que ciertos movimientos, como las rotaciones, pueden ser menos predecibles y que el tratamiento debe contemplar ajustes posteriores cuando sean necesarios. Puedes consultar sus hallazgos en este [estudio prospectivo sobre precisión de alineadores](https://pubmed.ncbi.nlm.nih.gov/35399128/). Por eso una secuencia digital bien diseñada incluye revisiones, comprobación del ajuste y la posibilidad de fases de refinamiento. No es un fallo. Es parte razonable de tratar una boca real.
+
+También hay elementos que el paciente puede no percibir al inicio: pequeños relieves de composite llamados ataches, elásticos, reducción interproximal o IPR y, en algunos casos, otras técnicas auxiliares. El IPR consiste en reducir mínimamente el esmalte entre dientes seleccionados para ganar espacio cuando está indicado. No se hace por rutina ni a ojo. Se decide dentro del plan y con límites controlados.
+
+¿Qué pasa si no se llevan los alineadores el tiempo pautado? El diente puede quedarse atrás y el siguiente alineador dejar de adaptar correctamente. A esto se le suele llamar pérdida de seguimiento o falta de ajuste. No es cuestión de apretar más fuerte la férula ni de pasar al siguiente juego por cuenta propia. Hay que revisarlo.
+
+La removibilidad es una ventaja práctica. Podéis retirarlos para comer, cepillaros y usar limpieza interdental. Aun así, obliga a constancia. Las férulas no compensan una higiene deficiente ni protegen de la caries si se colocan sobre dientes con placa. Para cuidar las encías durante el proceso, una [limpieza dental profesional](/tratamientos/examenes-dentales-y-limpiezas-dentales-arguelles-madrid/) puede formar parte de la preparación o del mantenimiento, según la valoración.
+
+La evidencia disponible indica que, en casos seleccionados leves o moderados, los alineadores pueden ser una alternativa eficaz a los aparatos fijos. En discrepancias esqueléticas marcadas, extracciones complejas o correcciones verticales amplias, la decisión requiere un análisis más cuidadoso. Esta [revisión de revisiones científicas](https://pubmed.ncbi.nlm.nih.gov/34993617/) explica por qué no conviene aplicar la misma solución a todas las mordidas.
+
+## Nuestra experiencia clínica
+
+No compartimos casos reales ni resultados individuales sin un contexto clínico completo, porque cada boca tiene sus propias condiciones. Sí podemos explicar situaciones hipotéticas parecidas a las que se valoran habitualmente en consulta para entender cómo cambia el enfoque.
+
+Imaginemos a una paciente hipotética de 40 años con un incisivo inferior ligeramente adelantado tras haber llevado ortodoncia de adolescente. Su preocupación principal es estética, pero la exploración detecta acumulación de placa entre los dientes inferiores y leve inflamación de encías. El primer paso no sería escanear y entregar alineadores. Sería mejorar la higiene, estabilizar las encías y revisar la mordida. Una vez sana la base, podría estudiarse un tratamiento con alineadores y retención posterior para reducir el riesgo de recaída.
+
+Pensemos ahora en un paciente hipotético de 29 años con apiñamiento superior y dificultad para pasar el hilo dental. La planificación digital puede mostrar si existe espacio suficiente o si harían falta ataches, IPR o expansión limitada. El objetivo no debería ser crear una sonrisa artificial, con dientes excesivamente cuadrados o de aspecto uniforme. Debe respetar la forma natural de cada diente, la sonrisa y la función de la mordida.
+
+En un tercer ejemplo didáctico, una persona hipotética quiere alinear los dientes antes de colocarse carillas. Aquí conviene frenar y estudiar el orden correcto. Si hay caries, encías inflamadas o una mala mordida que puede desgastar las restauraciones, primero se trata eso. Las encías deberían estar sanas, con un aspecto rosa coral, antes de plantear estética. En algunos casos, alinear primero permite ser más conservadores después con las [carillas de porcelana](/tratamientos/carillas-de-porcelana-arguelles-madrid-espana/).
+
+Estos ejemplos no sustituyen una valoración. Sirven para mostrar por qué dos sonrisas aparentemente similares pueden necesitar planes distintos. La primera visita diagnóstica incluida en Debod Dental Clinic permite analizarlo sin convertir una fotografía o una simulación comercial en un diagnóstico definitivo.
+
+## Preguntas frecuentes sobre ortodoncia invisible con planificación digital en Argüelles
+
+### ¿Cuánto tarda la ortodoncia invisible?
+
+No hay una cifra única responsable. La duración depende de la complejidad de la mordida, del tipo de movimiento, de si se requieren refinamientos y de la constancia al llevar los alineadores según la pauta indicada. Tras el escáner y el estudio completo se puede ofrecer una estimación razonada, que puede ajustarse durante el tratamiento.
+
+### ¿Duele el cambio de alineador?
+
+Puede haber presión, sensibilidad o una molestia ligera los primeros días tras un cambio. Un ensayo clínico aleatorizado encontró menor dolor temprano con alineadores frente a aparatos fijos en varios momentos iniciales, aunque la experiencia cambia de una persona a otra. Puedes leer el [ensayo sobre dolor y alineadores](https://pubmed.ncbi.nlm.nih.gov/38760747/). Un dolor intenso, inflamación marcada o movilidad inusual no se debe normalizar: hay que consultarlo.
+
+### ¿Es normal que tenga que usar elásticos o ataches?
+
+Sí, si el plan lo requiere. Los ataches son pequeños puntos de composite del color del diente que ayudan al alineador a agarrarse y dirigir ciertos movimientos. Los elásticos pueden colaborar en la corrección de la mordida. Son herramientas clínicas, no señales de que el tratamiento vaya mal.
+
+### ¿Qué pasa si pierdo un alineador?
+
+Contacta con la clínica antes de decidir qué hacer. Según el momento del tratamiento y el ajuste del siguiente alineador, se puede indicar volver al anterior, usar el siguiente o solicitar un recambio. La decisión debe ser individual para evitar perder el control del movimiento.
+
+### ¿Merece la pena frente a los brackets?
+
+Puede merecer la pena para quien valora retirar el aparato al comer y cepillarse, y puede cumplir con el uso indicado. Un estudio prospectivo observó menos limitaciones alimentarias iniciales con alineadores que con aparatos fijos. Eso no significa que sean mejores para toda persona ni para toda mordida. La alternativa adecuada se decide después del diagnóstico.
+
+### ¿Cómo sé si necesito retenedores al terminar?
+
+Porque los dientes tienden a moverse con el tiempo. La retención forma parte del tratamiento, no es un extra decorativo del final. Puede hacerse con férulas, retenedores fijos o una combinación, según la posición dental, la mordida y las necesidades de cada paciente.
+
+## ¿Qué tecnología usamos en Debod para ortodoncia invisible con planificación digital en Argüelles?
+
+La tecnología nos ayuda a ver y planificar; el criterio clínico decide cómo utilizarla. En Debod Dental Clinic empleamos escáner intraoral para registrar las arcadas sin pastas de impresión convencionales. Este registro digital permite estudiar contactos, apiñamiento y cambios entre revisiones con detalle.
+
+Cuando está indicado, el TAC 3D aporta información sobre hueso, raíces y estructuras anatómicas que no se aprecian en una exploración visual. No se solicita de forma automática. Se indica cuando puede aportar una respuesta clínica útil y justificar su uso.
+
+La planificación digital integra el escáner, fotografías, exploración y pruebas complementarias necesarias. Revisamos el seguimiento de cada alineador, la salud de encías y la forma en que encajan los dientes. Si se necesita una fase adicional, se realiza un nuevo escáner y se ajusta la secuencia. Esa es la diferencia entre recibir férulas y tener un tratamiento supervisado.
+
+Debod Dental Lab, nuestro laboratorio digital propio, facilita la coordinación interna cuando el caso necesita elementos complementarios o retención. La precisión técnica es valiosa, pero no sustituye la revisión clínica ni el compromiso del paciente con su higiene y sus revisiones.
+
+Si estás buscando [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) en Argüelles o Madrid, conviene acudir con preguntas concretas: qué movimientos serán más exigentes en tu caso, qué incluye el plan, cómo se revisará la mordida y qué retención se prevé al final. El precio depende del diagnóstico y del alcance real del tratamiento; debe confirmarse tras la valoración, no basarse solo en una oferta anunciada.
+
+Estamos en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, cerca de Ventura Rodríguez. Puedes [coger cita](/contacto/) para una primera visita diagnóstica incluida y valorar si la ortodoncia invisible es una opción adecuada para tu sonrisa y tu mordida.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -8130,6 +8346,208 @@ At Debod Dental Clinic, C. de Ferraz, 24, Argüelles, 28008 Madrid, care starts 
 When a replacement tooth is part of the plan, digital assessment and the in-house Debod Dental Lab support careful planning from extraction through to the final restoration. That may include an intraoral scan, TAC 3D imaging when indicated, and discussion of a natural-looking [dental crown](/en/treatments/dental-crowns-arguelles-madrid/) for an implant.
 
 The first diagnostic visit is included. You can [book an appointment](/en/contact/) to discuss an extraction recovery concern, a painful socket or a future tooth replacement plan. The aim is simple: identify whether your healing is following its normal course and give you a clear, safe next step.`
+},
+  'casos-antes-despues-ortodoncia-invisible-madrid': {
+  title: 'Invisible Orthodontics Before and After in Madrid',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Invisible Orthodontics Before and After — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn what to assess in invisible orthodontics before-and-after cases in Madrid, from bite function to long-term retention.',
+  excerpt: 'A straighter smile is only part of a successful result. Discover what a trustworthy invisible orthodontics before-and-after assessment should include.',
+  faqs: [
+    {
+      question: 'Is it normal for clear aligners to feel tight?',
+      answer: 'Yes. A feeling of pressure is common when a new aligner is fitted, particularly during the first days. Severe or persistent pain, a damaged aligner, or an aligner that does not fit should be checked by your dentist.'
+    },
+    {
+      question: 'How long does invisible orthodontic treatment take?',
+      answer: 'Treatment time depends on the bite, the movements needed, the health of the teeth and gums, and how consistently the aligners are worn. A proper assessment is needed before giving an individual estimate.'
+    },
+    {
+      question: 'What happens if I do not wear my retainers after treatment?',
+      answer: 'Teeth can move again after orthodontic treatment. Retainers, either removable, fixed, or both, help maintain the final position and should be worn as prescribed.'
+    },
+    {
+      question: 'Do clear aligners hurt?',
+      answer: 'Clear aligners can cause temporary pressure or tenderness, especially when changing to a new set. Research suggests they may cause less short-term pain than fixed braces in some cases, but each patient’s experience is different.'
+    },
+    {
+      question: 'Are clear aligners worth it for every orthodontic case?',
+      answer: 'No. Clear aligners can be suitable for many cases, but some complex bite, root-control, skeletal, extraction, or vertical problems may need braces, temporary anchorage devices, surgery, or a combined approach.'
+    }
+  ],
+  bodyMarkdown: `## The Debod team’s perspective on invisible orthodontics before-and-after cases
+
+At Debod Dental Clinic in Argüelles, Madrid, we believe a before-and-after photograph should tell a truthful clinical story, not simply show straighter front teeth. Clear aligners are removable transparent trays that guide teeth through planned stages. They can be an excellent option for suitable patients, but the best result is one that looks natural, feels comfortable and allows the teeth to work together properly.
+
+A beautiful smile matters. So does the bite behind it. When people search for invisible orthodontics before-and-after cases in Madrid, they often focus on whether crowding has disappeared or a gap has closed. We look further: gum health, the way upper and lower teeth meet, the position of the dental midlines, root health and how likely the result is to stay stable.
+
+There is one detail that photographs often hide: **two similar-looking smiles can have very different bites**. That is why a consultation should include more than a quick scan and a simulated image. An individual diagnosis comes first.
+
+Clear aligners may help with mild to moderate crowding, spaces, relapse after previous orthodontics and some bite discrepancies. They are not automatically the right answer for every mouth. Cases involving major skeletal discrepancies, complex extractions, demanding vertical changes or extensive root movement may need fixed braces, temporary anchorage devices, jaw surgery or a carefully planned combination.
+
+## What most clinics do not tell you about invisible orthodontics before-and-after cases
+
+The digital preview is useful, but it is not a promise. It is a treatment plan based on the information available at the start. Teeth do not move like pieces on a screen. They are supported by bone, surrounded by gums and influenced by bite forces, habits and how consistently aligners are worn.
+
+A prospective clinical study found that the amount of movement achieved did not always match the movement initially predicted by aligner software. Some movements were more predictable than others, while intrusion — moving a tooth upwards into the gum — was less predictable. You can read the study on [PubMed](https://pubmed.ncbi.nlm.nih.gov/34625386/). This is one reason why a plan may include small tooth-coloured attachments, interproximal reduction, elastics or refinement aligners.
+
+Interproximal reduction means creating a very small amount of space between selected teeth. It is not “filing teeth down” without thought. When clinically appropriate, it can help teeth align more safely and avoid pushing them too far outside the supporting bone. It must be planned and explained before treatment begins.
+
+What happens if an aligner stops fitting? It may mean that a tooth is not tracking as expected, that the aligner has not been worn enough, or that a refinement is needed. This is not necessarily a failure. It is part of why professional monitoring matters. Trying to force an aligner into place without a review is not a sensible shortcut.
+
+Before-and-after images should also show healthy gums. Aligners can be removed for brushing and eating, which may make daily hygiene easier than with fixed braces for some people. A 12-month trial in adolescents found lower plaque and gum inflammation measures in the aligner group, but aligners themselves do not prevent gum disease or decay. [The published trial](https://pubmed.ncbi.nlm.nih.gov/25929710/) still supports the same practical message: remove aligners to clean your teeth, clean the trays, and avoid sugary drinks while wearing them.
+
+## Our clinical experience
+
+We do not present hypothetical examples as real patient cases. Every person’s anatomy, bite and response to treatment are different. The following scenarios illustrate the type of assessment that may be needed before discussing an invisible orthodontics result.
+
+In a **hypothetical 40-year-old patient** with mild lower-front crowding after previous braces, the first question would not be “Can we straighten these teeth quickly?” It would be whether the gums are healthy, whether there is enough room for movement, and whether the bite is stable. A scan, photographs and bite assessment may show that clear aligners are an appropriate option, followed by retainers to reduce the chance of relapse.
+
+In a **hypothetical patient with spaces between upper front teeth**, closing the spaces can look attractive in a simulation. Yet the clinical discussion should include why the spaces appeared. Gum disease, tongue pressure, missing teeth, tooth shape and bite relationships can all affect the plan. In some situations, orthodontics may be combined with restorative work such as [porcelain veneers](/en/treatments/porcelain-veneers-arguelles-madrid/) or [dental crowns](/en/treatments/dental-crowns-arguelles-madrid/), but only after the teeth, gums and bite have been properly assessed.
+
+A **hypothetical adult with a deep bite** may have front teeth that look crowded and worn. Aligning them without managing the bite could leave the underlying problem untreated. Some cases can be planned with aligners and auxiliaries; others may need braces or a different approach. The real before-and-after success is not only that the teeth are straighter. It is that the plan respects function, gum health and long-term stability.
+
+Is it normal to want a fast answer? Of course. Still, a clear and honest treatment proposal is worth more than a rushed promise. At Debod Dental Clinic, a first diagnostic visit gives patients the opportunity to understand what their own records show before committing to treatment.
+
+## Frequently asked questions about invisible orthodontics before-and-after cases
+
+### Is it normal for clear aligners to feel tight?
+
+Yes. Pressure is common with a new aligner because it is applying controlled force to teeth. It usually settles as you adapt. Severe pain, swelling, unusual tooth mobility, sores that do not improve, or an aligner that does not fit should be reviewed promptly.
+
+### How long does invisible orthodontic treatment take?
+
+There is no honest universal answer. How long it takes depends on the complexity of the bite, the movements planned, whether refinements are needed and how reliably aligners are worn. One randomised trial in selected adult non-extraction cases found a shorter average treatment time with aligners than fixed appliances, but that result cannot be applied to every orthodontic case. [Read the trial here](https://pubmed.ncbi.nlm.nih.gov/35395075/).
+
+### Do clear aligners hurt?
+
+They can cause temporary tenderness, especially when a new tray is fitted. Research has found less short-term pain with aligners than fixed braces in some groups, although discomfort varies between individuals. [This 2024 randomised trial](https://pubmed.ncbi.nlm.nih.gov/38760747/) offers useful context. Persistent or intense pain deserves a clinical review.
+
+### What happens if I do not wear my retainers?
+
+Teeth can move after any orthodontic treatment. Retention is not an optional finishing touch; it is the stage that helps preserve the result. Depending on the case, a clinician may recommend a removable night retainer, a fixed retainer behind the teeth, or both.
+
+### Are clear aligners worth it for every case?
+
+No. They can be worthwhile when they match the diagnosis and the patient can wear them as prescribed. The choice should not be based only on invisibility or price. Ask how your bite will be assessed, what attachments or elastics may be needed, whether refinements are included, and what retention plan is proposed.
+
+## What technology do we use at Debod for invisible orthodontics?
+
+Digital planning can make treatment easier to understand, but it works best when it is grounded in a careful clinical examination. At Debod Dental Clinic, records may include an intraoral scanner, photographs and radiographs when clinically justified. A scan creates a detailed digital model without traditional putty impressions, helping us assess tooth position and explain a proposed sequence of movement.
+
+When more detailed three-dimensional information is needed, a **3D CBCT scan** may be considered. It is not required for every patient. Its use should be justified by the clinical question, such as assessing roots, bone or complex anatomical relationships. More imaging is not automatically better imaging.
+
+Our in-house Debod Dental Lab supports digital workflows where relevant, including close communication between clinical planning and laboratory work. This is particularly helpful where orthodontics may connect with restorative treatment, although every decision should be based on the individual case rather than a standard package.
+
+For patients considering [Invisalign clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) in Madrid, the most useful next step is a proper diagnostic appointment. Bring previous orthodontic records if you have them, ask to see the planned bite changes as well as the front teeth, and ask what will happen if teeth do not move exactly as predicted.
+
+A trustworthy before-and-after result should finish with a healthy smile, a stable bite and a realistic retention plan. That is the standard worth looking for in Argüelles, Madrid, or anywhere else.`
+},
+  'ortodoncia-invisible-planificacion-digital-arguelles-madrid': {
+  title: 'Invisible Orthodontics in Argüelles: Digital Planning',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Invisible Orthodontics in Argüelles — Debod Dental Clinic',
+  metaDescription: 'Learn how digital planning for invisible orthodontics works in Argüelles, Madrid, and what a proper diagnosis should include.',
+  excerpt: 'Clear aligners can be discreet and practical, but the digital preview is only the start. Learn what thoughtful orthodontic planning involves.',
+  faqs: [
+    {
+      question: 'Is it normal for clear aligners to feel tight at first?',
+      answer: 'Yes. Mild pressure or temporary sensitivity can happen when starting a new aligner. Severe pain, swelling, unusual mobility or an aligner that does not fit properly should be assessed promptly.'
+    },
+    {
+      question: 'How long does invisible orthodontic treatment take?',
+      answer: 'Treatment time depends on the bite, the tooth movements required, wear time and how teeth respond. A digital simulation helps plan the sequence, but refinements may be needed before treatment is complete.'
+    },
+    {
+      question: 'Does invisible orthodontics hurt?',
+      answer: 'Clear aligners may cause short-lived pressure or sensitivity, particularly with a new stage. Research has found lower early pain scores for aligners than fixed braces in some patients, but individual experience varies.'
+    },
+    {
+      question: 'What happens if I do not wear my aligners as instructed?',
+      answer: 'The teeth may not follow the planned movement, so the aligner may stop fitting correctly. This can extend treatment and may require a new scan and refinement stage.'
+    },
+    {
+      question: 'Is invisible orthodontics worth it for a complex bite?',
+      answer: 'It can be suitable for selected cases, but it is not automatically the best option for every complex bite. Some movements are less predictable with aligners, so alternatives such as fixed braces or a combined approach may be discussed after assessment.'
+    }
+  ],
+  bodyMarkdown: `## The Debod team’s perspective on invisible orthodontics with digital planning
+
+At Debod Dental Clinic in Argüelles, Madrid, we see digital planning as a way to make orthodontics clearer, not as a shortcut or a promise of a perfect result. Invisible orthodontics uses a series of transparent, removable aligners to guide teeth gradually. The plan begins with a diagnosis, then uses digital information to decide whether aligners are suitable for the person sitting in front of us.
+
+A smile simulation can be exciting. It lets you see a possible route from where your teeth are today to where they may finish. Yet it is best understood like a route planner: useful, detailed and adaptable, but not a guarantee that every journey will unfold exactly as first drawn.
+
+**The first diagnostic visit is included** at Debod Dental Clinic. Before discussing a definitive treatment plan, we assess the teeth, gums, bite and expectations. If there are active cavities, gum inflammation or periodontal disease, these need attention first. Moving teeth through unhealthy gums is not good orthodontics.
+
+Invisible orthodontics can help selected patients with crowding, gaps, crossbites, increased overjet, deep bites or relapse after previous braces. It may also be considered when teeth have shifted gradually over the years. How do you know if you need treatment? A proper examination is more useful than judging a photograph or a generic online preview.
+
+The next part matters more than many people realise. A digital plan can show each proposed stage, but teeth are living tissues, not pieces on a screen. That is why reviews, hygiene checks and adjustments remain part of responsible care.
+
+## What most clinics do not tell you about invisible orthodontics with digital planning
+
+The aligners themselves do not diagnose a bite. The diagnosis comes first.
+
+Digital planning normally combines an intraoral scan of both arches, clinical photographs and an examination. Where indicated, radiographs or a 3D scan help us look beyond the visible surfaces: roots, bone support and the relationship between the teeth and jaws. At Debod, this information is used to consider the safest and most realistic way to move teeth.
+
+The software proposes sequential movements. The orthodontist must decide whether those movements make biological and mechanical sense. This is where terms such as attachments, elastic bands and interproximal reduction may arise. Attachments are small tooth-coloured composite shapes that give an aligner something to grip. Interproximal reduction, often called IPR, means creating a very small amount of space between selected teeth when appropriate. Neither should be added casually; each has a purpose within the plan.
+
+What happens if an aligner no longer sits fully on a tooth? It may mean the teeth are not tracking the planned movement. It is not a reason to force the aligner down and hope for the best. The treating clinician should review it, because a small mismatch can become a larger delay if ignored.
+
+Some movements are more predictable than others. A prospective study found that tipping movements tend to be more predictable, while rotations, especially in canines, premolars and lateral incisors, can be less so. Small vertical movements may be achievable, but more demanding movements often need close monitoring and refinement. This is why an honest plan allows for adjustments rather than selling a simulation as a finished result. [Read the prospective study](https://pubmed.ncbi.nlm.nih.gov/35399128/).
+
+Clear aligners are removable, which can make brushing and interdental cleaning easier. They also need to be removed for meals and drinks other than water, then cleaned as instructed. Wearing them inconsistently can mean the next aligner does not fit as intended. Simple in theory. Less simple during a busy week, which is why we discuss the daily commitment before starting.
+
+## Our clinical experience
+
+Every orthodontic plan at Debod Dental Clinic is individual. The following are **hypothetical educational examples, not real patient cases**, designed to explain why planning can differ.
+
+Imagine a 40-year-old with mild lower-front crowding after braces as a teenager. Their gums are healthy and their bite is stable. Digital records may show that a limited aligner plan, with carefully planned space creation and retainers afterwards, could be considered. The key point is not the age. It is whether the teeth, gums and bite support the plan.
+
+Consider a patient with visible upper-front spacing and bleeding gums. Although the spaces may look like the main concern, the gum inflammation comes first. A professional cleaning and periodontal assessment may be needed before any tooth movement. Does invisible orthodontics hurt? Some people feel temporary pressure when changing to a new aligner, but treatment should not be pushed through active inflammation.
+
+A third hypothetical example is someone with a pronounced bite discrepancy and worn front teeth. Aligners may form part of the solution, or a different orthodontic approach may be more predictable. The final plan might also involve restorative care after tooth positions are stabilised. The lesson is simple: straight-looking front teeth do not always mean the bite has been properly addressed.
+
+For mild and moderate selected cases, aligners can be an effective alternative to fixed braces. Evidence is more limited for marked skeletal discrepancies, complex extractions, demanding root movements or major vertical corrections. A review of reviews discusses these limits and the need for case selection. [See the evidence review](https://pubmed.ncbi.nlm.nih.gov/34993617/).
+
+## Questions patients often ask about invisible orthodontics with digital planning
+
+### Is it normal for clear aligners to feel tight at first?
+
+Yes. Pressure or mild sensitivity can occur, particularly when moving to a new aligner. It should settle rather than escalate. Intense pain, swelling, a damaged aligner or unusual tooth mobility should be checked promptly.
+
+### How long does invisible orthodontic treatment take?
+
+It depends on the starting bite, the movements planned, how consistently the aligners are worn and how the teeth respond. Some cases also require refinement aligners after the initial series. A time estimate can be discussed after assessment, but no responsible clinician should guarantee it before reviewing the records.
+
+### Does invisible orthodontics hurt less than fixed braces?
+
+Experiences vary. In a randomised clinical trial, people using aligners reported lower pain during the early hours and first few days than people using fixed braces. That does not mean aligners are sensation-free, and it does not determine which option is best for every bite. [Read the clinical trial](https://pubmed.ncbi.nlm.nih.gov/38760747/).
+
+### Is it worth choosing aligners because they are removable?
+
+For many patients, removability is a genuine benefit. It can make meals and cleaning more straightforward. It also creates responsibility: the aligners need to be worn according to the individual instructions. If that feels unrealistic, another option may be more suitable.
+
+### What happens after treatment ends?
+
+Retention is part of orthodontic treatment, not an optional extra. Teeth can drift after braces or aligners, even years later. Depending on the case, this may involve removable retainers, a fixed retainer or both. We explain the retention plan before treatment begins, not as an afterthought.
+
+### Can I have aligners if I have gum disease?
+
+Active gum disease should be stabilised before orthodontic movement. Healthy gums are usually coral pink, firm and not prone to bleeding. If you notice bleeding, swelling or persistent bad breath, arrange an assessment and consider a [dental examination and cleaning](/en/treatments/dental-exams-and-cleanings-arguelles-madrid/) first.
+
+## What technology do we use at Debod for invisible orthodontics with digital planning?
+
+Digital tools should improve the quality of decisions, not replace clinical judgement. At Debod Dental Clinic, an intraoral scanner can capture a detailed digital model without traditional impression material. This helps us assess alignment, plan movements and compare progress at review appointments.
+
+When the clinical situation calls for it, 3D imaging can help evaluate roots, bone and anatomical structures that cannot be judged from a surface scan alone. Not every patient needs the same imaging. The right records are selected according to the clinical question, with radiation exposure kept justified and proportionate.
+
+Digital planning lets us discuss proposed movements in a clear, visual way. It may show where attachments, elastics or space creation could be needed, and it helps us identify areas likely to require closer supervision. The screen is a planning aid. The mouth remains the reality we monitor.
+
+Our in-house digital laboratory, Debod Dental Lab, supports this workflow. It helps connect digital records, treatment planning and retainers with the clinical team. It does not change the need for careful diagnosis, regular reviews or a good retention plan.
+
+If you are looking for [Invisalign clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) in Argüelles or elsewhere in Madrid, ask to understand the diagnosis behind the proposal. Ask which movements may be less predictable, whether refinements and retention are included, and what alternatives may suit your bite. Fixed braces, a combined approach or restorative care can sometimes be the more sensible route.
+
+Debod Dental Clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, near Ventura Rodríguez station. To discuss whether digitally planned invisible orthodontics is appropriate for you, [book an appointment](/en/contact/) for an in-person diagnostic assessment.`
 },
   // ← Agent appends new EN overlays here
 }

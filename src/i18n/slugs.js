@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'ortodoncia-invisible-planificacion-digital-arguelles-madrid': { es_cat: 'salud-dental', en: 'invisible-orthodontics-digital-planning-arguelles', en_cat: 'dental-health' },
+  'casos-antes-despues-ortodoncia-invisible-madrid': { es_cat: 'salud-dental', en: 'invisible-orthodontics-before-and-after-madrid', en_cat: 'dental-health' },
   'cuanto-tarda-cicatrizar-extraccion-dental-madrid': { es_cat: 'servicios', en: 'how-long-does-a-tooth-extraction-take-to-heal', en_cat: 'services' },
   'dentista-especializado-implantes-dentales-cerca-plaza-espana-madrid': { es_cat: 'servicios', en: 'dental-implant-specialist-near-plaza-de-espana', en_cat: 'services' },
   'cuanto-tarda-cicatrizar-implante-dental-madrid': { es_cat: 'servicios', en: 'how-long-dental-implant-healing-takes', en_cat: 'services' },
