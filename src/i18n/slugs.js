@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'ortodoncia-invisible-con-implantes-dentales-madrid': { es_cat: 'servicios', en: 'invisible-orthodontics-with-dental-implants', en_cat: 'services' },
+  'financiar-implantes-dentales-cuotas-mensuales-madrid': { es_cat: 'servicios', en: 'dental-implant-finance-monthly-payments-madrid', en_cat: 'services' },
   'ortodoncia-invisible-planificacion-digital-arguelles-madrid': { es_cat: 'salud-dental', en: 'invisible-orthodontics-digital-planning-arguelles', en_cat: 'dental-health' },
   'casos-antes-despues-ortodoncia-invisible-madrid': { es_cat: 'salud-dental', en: 'invisible-orthodontics-before-and-after-madrid', en_cat: 'dental-health' },
   'cuanto-tarda-cicatrizar-extraccion-dental-madrid': { es_cat: 'servicios', en: 'how-long-does-a-tooth-extraction-take-to-heal', en_cat: 'services' },

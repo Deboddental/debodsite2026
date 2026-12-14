@@ -4343,6 +4343,248 @@ Si estás buscando [alineadores invisibles](/tratamientos/invisalign-alineadores
 
 Estamos en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, cerca de Ventura Rodríguez. Puedes [coger cita](/contacto/) para una primera visita diagnóstica incluida y valorar si la ortodoncia invisible es una opción adecuada para tu sonrisa y tu mordida.`
 },
+  {
+  slug: 'financiar-implantes-dentales-cuotas-mensuales-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: 'Financiar implantes dentales en cuotas en Madrid',
+  publishDate: '2026-12-14',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Financiar implantes dentales — Debod Dental Clinic Argüelles',
+  metaDescription: '¿Se pueden financiar implantes dentales en cuotas mensuales? Conoce las condiciones, costes y proceso en Madrid.',
+  excerpt: 'Descubre cómo financiar implantes dentales en cuotas, qué revisar antes de firmar y cuándo este tratamiento puede ser adecuado para ti.',
+  heroImageUrl: '/Images/blog/webp/implante-dental.webp',
+  faqs: [
+    {
+      question: '¿Se pueden financiar los implantes dentales en cuotas mensuales?',
+      answer: 'Sí. En Debod Dental Clinic ofrecemos financiación sin entrada de hasta 60 meses y 0% de interés durante los primeros 12 meses, siempre sujeta a aprobación.'
+    },
+    {
+      question: '¿Qué debo revisar antes de financiar un implante dental?',
+      answer: 'Pide el importe total financiado, número de cuotas, TIN, TAE, posibles comisiones, seguros, coste final y condiciones de amortización anticipada.'
+    },
+    {
+      question: '¿Duele la colocación de un implante dental?',
+      answer: 'La cirugía se realiza con anestesia local. Es habitual tener molestias, inflamación o algún hematoma temporal después, que se controlan con las pautas indicadas.'
+    },
+    {
+      question: '¿Cuánto tarda un tratamiento con implantes dentales?',
+      answer: 'Depende de la calidad ósea, la salud de las encías y de si hacen falta tratamientos previos. Algunos casos permiten una solución provisional rápida; otros requieren cicatrización antes de la prótesis final.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué incluye financiar implantes dentales en Debod Dental Clinic?
+
+Sí, es posible financiar los implantes dentales en cuotas mensuales. En Debod Dental Clinic, en Argüelles, estudiamos contigo una forma de pago acorde al presupuesto confirmado tras la valoración clínica, con financiación sin entrada de hasta 60 meses y **0% de interés durante los primeros 12 meses**, sujeta a aprobación.
+
+Un implante dental no es solo el tornillo que se coloca en el hueso. Es la base que sustituye la raíz de un diente perdido y, cuando cicatriza correctamente, sostiene una corona, un puente o una prótesis. Por eso un presupuesto bien explicado debe indicar qué fases incluye: diagnóstico, cirugía, pieza protésica, laboratorio, revisiones y mantenimiento. Ahí suele estar la diferencia entre comparar cuotas y comparar tratamientos de verdad.
+
+La primera pregunta no debería ser solo “¿cuánto pago al mes?”. También: “¿qué estoy pagando exactamente?”. Parece un matiz, pero puede evitar sorpresas cuando el tratamiento necesita una extracción, tratar las encías o regenerar hueso antes de colocar el implante.
+
+## ¿Cuánto cuesta financiar implantes dentales en Madrid? — Precios honestos
+
+El coste de un tratamiento con implantes en Madrid depende de cada boca. No sería honesto dar una cifra cerrada sin comprobar el hueso disponible, el estado de las encías, la mordida y el número de dientes que hay que reponer. Un implante unitario no tiene la misma planificación que un puente sobre implantes o una rehabilitación completa.
+
+En la primera visita diagnóstica incluida revisamos el caso y, cuando hace falta, completamos el estudio con **escáner intraoral y TAC 3D**. El TAC permite observar el hueso en tres dimensiones; como mirar el plano de una casa antes de decidir dónde abrir una puerta. Con esos datos entregamos un presupuesto desglosado y explicamos las fases antes de empezar.
+
+La financiación puede llegar hasta 60 meses, con 0% de interés los primeros 12 meses y sin entrada. Conviene revisar siempre el contrato: importe total financiado, número de cuotas, TIN, TAE, comisión de apertura si la hubiera, seguros asociados, coste total y condiciones para amortizar antes. Que una campaña diga “sin intereses” no implica automáticamente que la TAE sea 0% si hay otros gastos.
+
+También recomendamos que el crédito conste expresamente como vinculado al tratamiento dental. La Comunidad de Madrid aconseja pedir presupuesto y factura desglosados, conservar la historia clínica y conocer las condiciones de financiación antes de firmar. Puedes consultar sus recomendaciones sobre [derechos en clínicas dentales](https://www.comunidad.madrid/consumo/clinicas-dentales-derechos-consumidores).
+
+¿Merece la pena financiar? Puede ser una opción razonable si te permite abordar un tratamiento indicado sin improvisar, siempre que entiendas el coste total y que las cuotas encajen en tu economía. No debe ser el motivo para elegir una carga inmediata o una solución más compleja que no necesitas. Ese punto merece detenerse un momento.
+
+## ¿Cómo saber si soy candidato ideal?
+
+Un implante puede ser una buena opción cuando falta un diente por caries, fractura, traumatismo o enfermedad periodontal, y existe una base ósea y gingival que permita planificarlo con seguridad. También puede ayudar a estabilizar prótesis removibles o a rehabilitar varias ausencias dentales.
+
+Ser candidato no significa tener una boca “perfecta”. Significa que hay un plan realista. Antes valoramos cuatro aspectos:
+
+- La salud de las encías y la presencia de enfermedad periodontal.
+- La cantidad y calidad del hueso mediante exploración y, si procede, TAC 3D.
+- La mordida y posibles hábitos como el bruxismo, es decir, apretar o rechinar los dientes.
+- El estado general de salud, medicación, tabaco e higiene diaria.
+
+¿Qué pasa si hay encías inflamadas? Primero hay que tratarlas. Colocar un implante sobre una infección activa sería como poner suelo nuevo sobre una tubería que pierde agua: el problema sigue debajo. Una higiene deficiente, la periodontitis no controlada, una diabetes mal controlada o el tabaco pueden cambiar el pronóstico y exigir una planificación distinta.
+
+El tabaquismo se ha asociado con un mayor riesgo de fracaso temprano de los implantes en estudios de seguimiento [publicados en PubMed](https://pubmed.ncbi.nlm.nih.gov/39393606/). No es una sentencia automática, pero sí una conversación que conviene tener con claridad. Reducir o abandonar el tabaco forma parte del cuidado del tratamiento.
+
+Tampoco todos los dientes que molestan deben extraerse. A veces puede conservarse con endodoncia, restauración o una [corona dental](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/). La valoración sirve precisamente para comparar alternativas, no para empujar hacia un único camino.
+
+## El proceso paso a paso en Debod
+
+El tratamiento empieza con una conversación clínica y una exploración. Revisamos tus antecedentes médicos, las encías, la mordida y la zona que falta. Después realizamos radiografías y, cuando está indicado, TAC 3D y escáner intraoral para diseñar el plan con precisión.
+
+Con el diagnóstico listo, explicamos si hace falta una fase previa. Puede ser una limpieza periodontal, una extracción, regeneración ósea o simplemente esperar a que una zona cicatrice. Cada fase se presupuesta y se comenta antes. Aquí se cierra una duda frecuente: financiar no significa adelantar pagos por servicios que aún no están previstos en tu plan.
+
+La cirugía consiste en colocar el implante de titanio en el hueso bajo anestesia local. ¿Duele el implante dental? Durante el procedimiento no deberías sentir dolor; después pueden aparecer inflamación, sensibilidad o hematoma transitorios. Te damos pautas de medicación, higiene y alimentación. Si aparece sangrado persistente, supuración, movilidad o dolor que empeora, hay que contactar con la clínica cuanto antes.
+
+La fase siguiente es la osteointegración, el proceso por el que el hueso se adapta al implante. Su duración varía. En algunos casos seleccionados puede colocarse una prótesis provisional el mismo día o poco después, pero la carga inmediata exige estabilidad suficiente, hueso adecuado y control de la mordida. No se indica solo porque parezca más rápida.
+
+Finalmente diseñamos la corona, puente o prótesis. Debod Dental Lab, nuestro laboratorio propio digital, trabaja coordinado con la planificación clínica para ajustar forma, color y función. La meta no es un diente cuadrado, blanco de anuncio o ajeno a tu sonrisa. Es una restauración que parezca tuya y funcione al morder.
+
+Los implantes pueden tener una supervivencia alta a largo plazo, pero supervivencia no equivale a ausencia de problemas. Una revisión de estudios estimó cifras cercanas al 95% entre 10 y 25 años, con variación entre investigaciones, y recordó la relevancia de la inflamación alrededor del implante [en esta revisión clínica](https://pubmed.ncbi.nlm.nih.gov/42867085/). La parte que más condiciona el resultado llega después de la cirugía: higiene y revisiones.
+
+## Preguntas que siempre nos hacen antes de pedir cita
+
+### ¿Duele el implante dental?
+
+La cirugía se realiza con anestesia local. Tras ella, lo habitual es notar molestias controlables, inflamación o hematoma durante unos días. Cada persona responde de manera diferente y las instrucciones tras la intervención se adaptan al caso.
+
+### ¿Cuánto tarda todo el tratamiento?
+
+Puede ir desde semanas hasta varios meses. Depende de si hay que tratar encías, extraer un diente, regenerar hueso o esperar a que el implante se integre. Una prótesis provisional rápida no siempre equivale a tener la restauración definitiva lista.
+
+### ¿Cuánto dura un implante dental?
+
+No hay una duración idéntica para todos. Influyen la higiene, el tabaco, la mordida, el bruxismo, las revisiones y la salud de las encías. Piensa en él como en un buen coche: necesita revisiones y mantenimiento para seguir funcionando bien.
+
+### ¿Qué garantía tiene el tratamiento?
+
+Pregunta qué cubre la garantía del producto y qué cubre la garantía clínica, porque no son lo mismo. La Comunidad de Madrid indica que las prótesis y otros productos sanitarios tienen tres años de garantía. Guarda presupuesto, consentimiento, facturas y documentación de trazabilidad.
+
+### ¿Es normal que sangre o se inflame después?
+
+Una ligera inflamación o un pequeño sangrado inicial puede entrar dentro de lo esperable tras una cirugía. Si el sangrado no cede, aparece pus, fiebre, movilidad o dolor persistente, no esperes a la siguiente revisión: pide valoración.
+
+### ¿Qué pasa si no tengo suficiente hueso?
+
+No implica automáticamente que no puedas recibir implantes. En algunos casos se estudian injertos óseos, elevación de seno u otras alternativas. En otros, la opción más sensata puede ser distinta. El TAC 3D ayuda a decidirlo sin adivinar.
+
+## ¿Por qué elegir Debod Dental Clinic en Argüelles?
+
+En Debod Dental Clinic apostamos por una odontología honesta: diagnóstico claro, presupuesto desglosado y decisiones que se toman contigo. La primera visita diagnóstica está incluida para que puedas entender qué necesitas antes de valorar las cuotas.
+
+Contamos con planificación digital mediante escáner intraoral y TAC 3D cuando está indicado, y con Debod Dental Lab, nuestro laboratorio propio. Esa coordinación permite seguir de cerca el diseño de la prótesis y no perder de vista algo que a veces se olvida: recuperar función, comodidad y una sonrisa natural.
+
+Nuestro equipo trabaja desde C. de Ferraz, 24, Argüelles, 28008 Madrid, cerca de Ventura Rodríguez, Plaza de España y Argüelles. Si estás comparando opciones, trae tus pruebas o presupuestos. Revisaremos contigo si los conceptos son equivalentes y qué alternativa encaja mejor con tu caso, desde [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/) convencionales hasta [cirugía guiada de implantes](/tratamientos/cirugia-guiada-de-implantes-dentales-arguelles-madrid/).
+
+Puedes coger tu primera visita diagnóstica escribiendo a info@deboddentalclinic.com, llamando al +34 914 47 62 25 o desde [pedir cita](/contacto/). Abrimos de lunes a viernes, de 9:00 a 20:00.`
+},
+  {
+  slug: 'ortodoncia-invisible-con-implantes-dentales-madrid',
+  category: 'servicios',
+  categoryLabel: 'Servicios',
+  title: 'Ortodoncia invisible con implantes dentales',
+  publishDate: '2026-12-14',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Ortodoncia invisible con implantes — Debod Dental Clinic Argüelles',
+  metaDescription: '¿Se puede llevar ortodoncia invisible con implantes dentales? Te explicamos qué se mueve, qué se revisa y cuándo es viable.',
+  excerpt: 'Si tienes un implante y quieres alinear tus dientes, descubre qué puede mover la ortodoncia invisible, qué límites tiene y cómo se planifica.',
+  heroImageUrl: '/Images/blog/webp/ortodoncia-invisible.webp',
+  faqs: [
+    {
+      question: '¿Se puede llevar ortodoncia invisible si tengo implantes dentales?',
+      answer: 'Sí, en muchos casos. Los alineadores mueven dientes naturales alrededor del implante, pero no desplazan el implante ya integrado en el hueso. Hace falta un plan conjunto que revise la posición del implante, la corona, la encía y la mordida.'
+    },
+    {
+      question: '¿Duele la ortodoncia invisible si tengo un implante?',
+      answer: 'Puede haber presión o sensibilidad en los dientes que se están moviendo, sobre todo al cambiar de alineador. El implante no debería doler por el movimiento ortodóncico; si hay dolor, sangrado o inflamación alrededor de él, debe revisarlo un dentista.'
+    },
+    {
+      question: '¿Cuánto cuesta la ortodoncia invisible con implantes?',
+      answer: 'Depende de los movimientos necesarios, del número de alineadores, de si hay que modificar una corona y de la salud de encías y hueso. El presupuesto se confirma tras la valoración clínica, el escáner intraoral y las pruebas radiológicas indicadas.'
+    },
+    {
+      question: '¿Cuánto dura un tratamiento de alineadores con implantes?',
+      answer: 'No hay una duración única. Depende de la complejidad de la mordida y de la respuesta de los dientes naturales. El implante no se mueve, así que los objetivos se diseñan alrededor de su posición desde el principio.'
+    },
+    {
+      question: '¿Es urgente revisar un implante antes de empezar ortodoncia invisible?',
+      answer: 'Sí conviene revisarlo antes de empezar. Si existe sangrado, supuración, dolor, hinchazón, movilidad de la corona o un tornillo flojo, la prioridad es tratar esa situación y estabilizar la salud periimplantaria.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es la ortodoncia invisible con implantes dentales? — La respuesta directa
+
+Sí, normalmente **se puede llevar ortodoncia invisible aunque ya tengas implantes dentales**. Los alineadores pueden mover los dientes naturales que rodean al implante, pero no mueven el implante ni su raíz artificial, porque está unido al hueso.
+
+En Debod Dental Clinic en Argüelles, Madrid, este tipo de caso se estudia como un trabajo coordinado: ortodoncia, encía, hueso, mordida y corona sobre implante. No basta con que los dientes parezcan rectos en una fotografía. Hay que decidir hacia dónde pueden moverse sin comprometer el resultado protésico.
+
+La imagen más sencilla es pensar en una estantería fija entre varios libros. El implante sería la estantería; los dientes naturales, los libros que sí pueden recolocarse a ambos lados. Esa diferencia cambia el plan entero. Y plantea una pregunta que conviene resolver antes de empezar: ¿qué ocurre si el implante está en una posición que no encaja con la sonrisa que buscas?
+
+## ¿Por qué importa esto para tu salud dental?
+
+Un implante osteointegrado está firmemente unido al hueso. Los dientes naturales, en cambio, tienen alrededor de su raíz un tejido que permite el movimiento ortodóncico controlado. Por eso un alineador no puede “enderezar” un implante ya colocado, aunque sí puede mejorar cómo encajan y se ven los dientes que hay a su alrededor.
+
+Esto importa porque, tras perder un diente, los dientes vecinos pueden inclinarse, moverse hacia el hueco o salir más de la cuenta. Con los años, también pueden aparecer pequeños cambios junto a una corona implantaria: contactos que se abren, zonas donde se atasca comida o una mordida menos equilibrada. Un seguimiento de pacientes con coronas sobre implantes observó desplazamientos horizontales en incisivos vecinos en una parte relevante de los casos. Puedes consultar el estudio publicado en [PubMed](https://pubmed.ncbi.nlm.nih.gov/28626865/).
+
+La ortodoncia invisible bien indicada puede recuperar espacio, mejorar el paralelismo de las raíces y facilitar la higiene. No es una promesa automática. Algunos movimientos, sobre todo los de raíces, molares o discrepancias amplias, pueden requerir aparatos fijos, técnicas combinadas o anclajes temporales.
+
+¿Es normal que una corona sobre implante parezca no encajar igual que antes? Puede ocurrir, pero no conviene normalizarlo sin revisarlo. A veces el problema está en el movimiento de dientes cercanos; otras, en la corona, en la mordida o en la salud de la encía.
+
+## Preguntas frecuentes
+
+### ¿Se puede mover un implante dental con Invisalign o alineadores invisibles?
+
+No. Un implante correctamente integrado no se desplaza con alineadores porque no tiene ligamento periodontal, el tejido que permite que un diente natural se mueva de forma controlada. Los alineadores trabajan sobre los dientes naturales.
+
+Eso no significa que el implante impida el tratamiento. Significa que el tratamiento debe construirse alrededor de él. En algunos casos seleccionados, incluso puede servir como punto de apoyo, siempre con fuerzas ligeras y una planificación cuidadosa. Series clínicas publicadas han descrito mantenimiento de la integración y función de implantes usados como anclaje, aunque la evidencia disponible no equivale a una garantía individual para cada paciente. Puedes revisar una de estas series en [PubMed](https://pubmed.ncbi.nlm.nih.gov/16774594/).
+
+### ¿Duele la ortodoncia invisible si tengo un implante?
+
+Lo habitual es notar presión en los dientes que se están moviendo, especialmente los primeros días con cada juego de alineadores. Esa sensación suele ser transitoria. El implante no debería sentirse “en movimiento”.
+
+¿Qué pasa si notas dolor localizado en el implante? No conviene seguir como si nada. Dolor, sangrado al cepillarte, inflamación, supuración, movilidad de la corona o sensación de que algo se ha aflojado requieren una revisión prioritaria. Antes de mover dientes, hay que controlar cualquier mucositis o periimplantitis; son inflamaciones de la encía y de los tejidos que rodean el implante. La guía de la Federación Europea de Periodoncia explica la necesidad de diagnosticar y tratar estas situaciones de forma específica. Está disponible en [PubMed](https://pubmed.ncbi.nlm.nih.gov/37271498/).
+
+### ¿Cuánto cuesta la ortodoncia invisible si ya tengo implantes?
+
+No hay un precio único y sería poco honesto darlo sin verte. El coste depende de cuántos dientes hay que mover, de la duración prevista, del número de refinamientos, de si la corona implantaria necesita ajustarse o renovarse y de las pruebas necesarias para planificar con seguridad.
+
+La primera visita diagnóstica está incluida en Debod Dental Clinic. Tras explorar la boca, valorar la mordida y realizar las pruebas que estén indicadas, se puede explicar el plan y el presupuesto sin sorpresas. Si el caso necesita una revisión tridimensional del hueso o de la posición del implante, puede estar indicado un TAC 3D.
+
+La pregunta de fondo no es solo “¿merece la pena?”. Es si el movimiento previsto mejorará realmente la función, la higiene y la estética sin pedirle al implante algo que no puede hacer.
+
+### ¿Cuánto tarda la ortodoncia invisible con un implante dental?
+
+Depende del caso. Un tratamiento para cerrar pequeños espacios o corregir leves inclinaciones no tiene la misma duración que uno que debe reorganizar la mordida, recuperar espacio protésico o coordinar varias arcadas.
+
+Los alineadores deben llevarse el tiempo pautado por el ortodoncista; en tratamientos de este tipo se suele indicar un uso muy alto durante el día y la noche, retirándolos para comer y para la higiene. La cooperación del paciente influye mucho. Si se llevan menos horas de las previstas, el diente puede no seguir el movimiento programado y el calendario se alarga.
+
+Un estudio prospectivo en pacientes con ausencias dentales mostró que los alineadores pueden abrir espacio para futuros implantes. Ese dato no significa que un implante ya colocado pueda moverse; sirve para entender por qué, cuando falta un diente, suele ser preferible alinear y preparar el espacio antes de colocar el implante. Puedes consultar la cohorte clínica en [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13028069/).
+
+### ¿Es urgente ver a un dentista si mi corona sobre implante se mueve?
+
+Sí. Si lo que se mueve es la corona o notas que el tornillo se ha aflojado, debe revisarse cuanto antes. No siempre significa que el implante haya perdido integración, pero no se puede saber sin exploración.
+
+La urgencia aumenta si hay dolor, hinchazón, supuración, fiebre, mal sabor persistente o movilidad del propio implante. En ese momento no se inicia ortodoncia invisible. Primero se diagnostica la causa y se estabiliza la situación.
+
+### ¿Puedo hacer ortodoncia invisible si el implante está mal colocado?
+
+Depende de qué se considere mal colocado y de cuánto afecte a la estética y a la mordida. Los alineadores pueden compensar algunos desajustes moviendo dientes naturales, pero no corrigen la inclinación ni la posición tridimensional del implante.
+
+A veces es posible rediseñar la corona para mejorar el aspecto y los contactos. En otros casos, la posición limita el resultado y hay que valorar alternativas más complejas. Un ejemplo hipotético: si un implante está muy hacia fuera y los dientes vecinos se alinean hacia dentro, intentar “camuflarlo” puede dejar una encía difícil de limpiar o una mordida forzada. La decisión se toma tras estudiar el conjunto, no solo el diente que se ve al sonreír.
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Lleva información sobre el implante si la conservas: fecha, zona tratada y cualquier informe o radiografía anterior.
+- Indica si aprietas los dientes, rechinas por la noche o has notado cambios al morder.
+- Cuenta si sangran las encías, se queda comida junto a la corona o has tenido aflojamientos.
+- No empieces alineadores adquiridos por internet ni aceptes un plan basado solo en un escaneo remoto.
+
+La planificación empieza con una exploración clínica, fotografías, escáner intraoral y el estudio radiológico que corresponda. Se evalúan encías, sangrado, hueso, ajuste de la corona, contactos, movilidad de los dientes naturales y la manera en que cierras la boca. La AEMPS y el Consejo General de Dentistas recuerdan que la ortodoncia requiere diagnóstico, prescripción y seguimiento por un dentista colegiado; puedes leer la recomendación oficial del [Consejo General de Dentistas](https://consejodentistas.es/la-aemps-refrenda-las-recomendaciones-del-consejo-general-de-dentistas-sobre-los-tratamientos-de-ortodoncia/).
+
+Aquí aparece una diferencia que suele pasar desapercibida. Un escaneo enseña la superficie de los dientes, pero no responde por sí solo cómo está el hueso alrededor de un implante o si las raíces tienen espacio para moverse. Eso se comprueba antes, no después de que aparezca un problema.
+
+Si la corona necesita revisarse, el trabajo conjunto con [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) permite definir qué posición final de los dientes se busca y cómo debe encajar la restauración. Cuando se está valorando reponer un diente ausente, conocer las opciones de [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/) ayuda a decidir el orden correcto de los tratamientos.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Pide revisión sin demoras si aparece dolor intenso en la zona del implante, hinchazón que aumenta, pus o supuración, fiebre, sangrado persistente, movilidad de la corona, sensación de implante flojo o dificultad repentina para morder.
+
+También conviene coger cita pronto si se abre un hueco al lado de la corona, se acumula comida cada día, la encía cambia de color o notas mal sabor frecuente. No siempre es una urgencia hospitalaria, pero sí son señales que merecen diagnóstico. La salud de la encía es la base antes de cualquier tratamiento estético u ortodóncico.
+
+Si el problema es una pieza ausente pendiente de reponer, el orden puede cambiar el resultado. Alinear primero puede facilitar que el futuro implante quede en una posición más favorable; en otros casos, el implante existente marca el límite del movimiento. La respuesta llega tras ver radiografías, mordida y espacio real disponible.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, 28008 Madrid, se estudia la ortodoncia invisible con implantes desde la función y la salud, no desde una simulación bonita sin contexto. La primera visita diagnóstica está incluida y permite resolver dudas antes de comprometerse con un tratamiento.
+
+La planificación digital con escáner intraoral y, cuando está indicado, TAC 3D ayuda a ver la relación entre dientes, raíces, hueso e implante. Debod Dental Lab, el laboratorio propio de la clínica, facilita la coordinación cuando hay que valorar ajustes o una nueva corona para que el resultado se vea natural y muerda bien.
+
+El Dr. Víctor Guerrero, especialista en Ortodoncia y Ortopedia Dentofacial, coordina los objetivos de alineación y mordida. Cuando el caso afecta a una corona o a la rehabilitación sobre implante, se valora también la parte protésica. Esa coordinación evita perseguir dientes rectos a costa de una mordida incómoda.
+
+Si estás pensando en [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) y ya tienes uno o varios implantes, puedes [pedir cita](/contacto/) para una valoración. La cuestión no es si el implante se moverá —no lo hará—, sino si los dientes naturales pueden moverse de una manera sana, estable y útil para tu caso.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -8548,6 +8790,213 @@ Our in-house digital laboratory, Debod Dental Lab, supports this workflow. It he
 If you are looking for [Invisalign clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) in Argüelles or elsewhere in Madrid, ask to understand the diagnosis behind the proposal. Ask which movements may be less predictable, whether refinements and retention are included, and what alternatives may suit your bite. Fixed braces, a combined approach or restorative care can sometimes be the more sensible route.
 
 Debod Dental Clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, near Ventura Rodríguez station. To discuss whether digitally planned invisible orthodontics is appropriate for you, [book an appointment](/en/contact/) for an in-person diagnostic assessment.`
+},
+  'financiar-implantes-dentales-cuotas-mensuales-madrid': {
+  title: 'Dental Implant Finance in Monthly Payments',
+  categoryLabel: 'Services',
+  metaTitle: 'Dental Implant Finance — Debod Dental Clinic Argüelles',
+  metaDescription: 'Can dental implants be paid in monthly instalments? Learn about clear implant finance options at Debod Dental Clinic in Madrid.',
+  excerpt: 'Dental implants can often be paid in monthly instalments. Here is what to check before financing your treatment in Madrid.',
+  faqs: [
+    {
+      question: 'Can I finance dental implants in monthly payments?',
+      answer: 'Yes. At Debod Dental Clinic, dental implant treatment can be financed in monthly instalments, subject to approval. The exact plan is confirmed with your personalised treatment estimate.'
+    },
+    {
+      question: 'Does 0% interest mean there are no extra costs?',
+      answer: 'Not always. Before signing, ask for the total amount financed, number of payments, TIN, APR, opening fees, insurance and the total amount repayable. A 0% interest offer may still include fees.'
+    },
+    {
+      question: 'How long does dental implant treatment take?',
+      answer: 'It depends on your bone, gum health, whether an extraction or graft is needed, and the type of restoration. Some cases can use an immediate temporary tooth, while others need a healing period before the final crown.'
+    },
+    {
+      question: 'Are dental implant results guaranteed?',
+      answer: 'No treatment can be guaranteed in exactly the same way for every person. Implant manufacturers may offer product warranties, while clinical outcomes depend on diagnosis, healing, gum health, hygiene, smoking and regular reviews.'
+    }
+  ],
+  bodyMarkdown: `## What does dental implant treatment include at Debod Dental Clinic?
+
+Yes, dental implants can be financed in monthly payments. At **Debod Dental Clinic**, in Argüelles, Madrid, we first establish whether an implant is the right clinical solution, then provide a clear treatment plan and estimate before discussing payment options.
+
+An implant replaces the root of a missing tooth. It is usually a small titanium fixture placed in the jawbone, followed by a crown, bridge or denture once the area is ready. The plan may also include gum treatment, an extraction, a bone graft, a temporary tooth or follow-up appointments. That is why a proper diagnosis comes before any discussion of monthly payments.
+
+A monthly instalment can make treatment easier to organise, but it should never decide the treatment itself. The first question is always: what does your mouth need to be healthy and comfortable long term? There is one detail many patients only discover after comparing estimates: not every implant quote covers the same stages.
+
+## How much do dental implants cost in Madrid? — Honest prices
+
+The cost of dental implant treatment in Madrid varies because no two mouths are identical. A straightforward single implant may involve fewer appointments than a case requiring extraction, treatment for gum disease, bone regeneration or a larger fixed restoration. It would not be honest to give you one fixed figure before examining you.
+
+At Debod Dental Clinic, the **first diagnostic appointment is included**. We assess the tooth or teeth involved, your gums, bite and medical history, using an intraoral scanner and, where indicated, a 3D CT scan. This lets us explain what is included in your personalised estimate: surgery, implant components, temporary restoration where appropriate, final crown or prosthesis, laboratory work, reviews and maintenance.
+
+Finance is available for up to **60 months**, with 0% interest for the first 12 months and no deposit, subject to approval and the terms of the finance agreement. Before choosing any instalment plan, ask for the total amount financed, number of payments, interest rate, APR, any opening fee, insurance and the total repayable amount. “Interest-free” does not automatically mean there are no other charges.
+
+If finance is arranged through a clinic, it is sensible to ask whether it is a credit agreement linked specifically to your dental treatment. Keep a copy of your estimate, consent form, finance contract and invoices. It may sound administrative, but it is the same common-sense approach as checking every item before accepting a building quote.
+
+## How do I know whether I am an ideal candidate?
+
+Dental implants may suit people who have lost a tooth through decay, fracture, gum disease, trauma or another cause, and who want a fixed replacement rather than a removable option. Healthy or treatable gums, enough bone or the possibility of rebuilding it, and a stable bite all help the planning.
+
+An implant is not automatically the best choice simply because a tooth is missing. Sometimes a tooth can be restored with root canal treatment and a [dental crown](/en/treatments/dental-crowns-arguelles-madrid/). In other situations, a bridge or removable denture may be more appropriate. **The best option is the one that protects your health and remaining teeth**, not necessarily the quickest or most expensive route.
+
+What happens if gums are bleeding or there is untreated periodontitis? These conditions need attention first. Active infection and poor plaque control can compromise healing around an implant. Smoking, poorly controlled diabetes, heavy tooth grinding and previous radiotherapy to the jaws can also affect risk and planning. None automatically rules treatment out, but each needs an honest conversation.
+
+Is it normal to want a tooth replaced immediately? Of course. In selected cases, an immediate temporary tooth may be possible. It depends on implant stability, bone quality, the position of the tooth and bite forces. It should not be chosen purely because it is faster or because a monthly payment appears more convenient.
+
+## The process step by step at Debod
+
+The first step is a diagnostic visit. We listen to what is bothering you, examine your teeth and gums, and discuss your health history. Digital records help us plan safely rather than guess.
+
+Next comes imaging and planning. An intraoral scanner creates a detailed digital model of your teeth, while a 3D CT scan may be used to assess bone volume and nearby structures. This is particularly useful for [guided implant surgery](/en/treatments/guided-implant-surgery-arguelles-madrid/), where a digital plan can help position the implant precisely.
+
+The treatment stage may involve an extraction, gum treatment, bone graft, implant placement or a temporary restoration. Healing times differ. The implant needs to integrate with the bone, rather like a fence post becoming stable in firm ground. Some cases need several months before the final tooth; others follow a different timetable.
+
+Once the implant and surrounding tissues are ready, the final crown, bridge or denture is designed. Our in-house digital laboratory, **Debod Dental Lab**, works alongside the clinical team to support careful planning and natural-looking restorations. The aim is not a square, artificial “advert” tooth. It is a restoration that fits your smile, bite and facial features.
+
+The final stage is maintenance. Regular reviews and daily cleaning around the implant matter as much as the surgery. Research has found high long-term implant survival rates, but survival is not the same as healthy gums around an implant. Inflammation around implants can occur, particularly where plaque accumulates or risk factors are uncontrolled. You can read a recent review of long-term implant outcomes on [PubMed](https://pubmed.ncbi.nlm.nih.gov/42867085/).
+
+## Questions patients always ask before booking an appointment
+
+### Does dental implant treatment hurt?
+
+Implant placement is carried out with local anaesthetic, so you should not feel pain during the procedure. Afterwards, soreness, swelling or bruising can occur and is usually temporary. Your clinician will give tailored aftercare advice. Persistent pain, increasing swelling, pus, unusual bleeding or a loose implant need prompt review.
+
+### How long does dental implant treatment take?
+
+It can take from a few months to longer, depending on healing and whether preparatory treatment is needed. A temporary tooth may sometimes be fitted on the day of surgery or shortly afterwards, but this is not suitable for every case. The final restoration is placed when the tissues and implant are ready.
+
+### Is it worth financing dental implants?
+
+For many people, spreading payments makes a carefully planned treatment more manageable. It is worth it only when you understand both the dental plan and the finance agreement. Compare like-for-like written estimates and do not be pressured into paying for stages that have not yet been clinically planned.
+
+### Will the result last forever?
+
+No dental treatment is immune to wear, illness or changes in the mouth. With good planning, daily cleaning and regular reviews, implants can provide a long-lasting solution. Smoking is associated with a higher risk of early implant failure, which is one reason a stop-smoking plan may be discussed before treatment. A published meta-analysis is available on [PubMed](https://pubmed.ncbi.nlm.nih.gov/39393606/).
+
+### Is there a guarantee for my implant?
+
+Ask separately about the warranty for the implant product, the crown or prosthesis, and the clinical care provided. These are not always the same. In Madrid, patients should receive a detailed estimate and invoice, and should ask exactly what any guarantee covers, how long it applies and what maintenance is expected.
+
+## Why choose Debod Dental Clinic in Argüelles?
+
+Choosing implant treatment is not only about choosing a monthly instalment. It is about choosing a team that explains the diagnosis clearly and gives you time to decide. Debod Dental Clinic is located at C. de Ferraz, 24, Argüelles, 28008 Madrid, close to Ventura Rodríguez Metro station.
+
+Our approach combines digital planning, 3D imaging when clinically indicated, and the support of **Debod Dental Lab**, our in-house digital laboratory. Treatment is planned by qualified specialists, with a focus on preserving healthy tissue and avoiding unnecessary procedures.
+
+You will receive a diagnostic-first approach, a written explanation of the proposed treatment and a chance to ask practical questions about timing, maintenance and finance. If you are considering [dental implants](/en/treatments/dental-implants-arguelles-madrid/) in Madrid, book your included first diagnostic visit through our [contact page](/en/contact/).`
+},
+  'ortodoncia-invisible-con-implantes-dentales-madrid': {
+  title: 'Can You Have Invisible Braces with Dental Implants?',
+  categoryLabel: 'Services',
+  metaTitle: 'Invisible Braces with Dental Implants — Debod Dental Clinic Argüelles',
+  metaDescription: 'Can you have invisible braces with dental implants? Learn what can move, what cannot, and how treatment is planned in Madrid.',
+  excerpt: 'An implant does not move like a natural tooth, but invisible braces may still be possible. Here is how a safe, personalised plan works.',
+  faqs: [
+    {
+      question: 'Can I have invisible braces if I already have dental implants?',
+      answer: 'Often, yes. Clear aligners can move the natural teeth around an implant, while the implant itself remains fixed. Suitability depends on implant position, gum health, bite and treatment goals.'
+    },
+    {
+      question: 'Do invisible braces move a dental implant?',
+      answer: 'No. A well-integrated implant is attached directly to the jawbone and does not have the ligament that allows a natural tooth to move with orthodontic force.'
+    },
+    {
+      question: 'Does invisible orthodontic treatment hurt with an implant?',
+      answer: 'Pressure or tenderness in moving natural teeth is common when changing aligners. The implant should not hurt. Pain, swelling, bleeding or looseness around an implant needs prompt dental assessment.'
+    },
+    {
+      question: 'How much do invisible braces cost if I have implants?',
+      answer: 'The cost depends on the complexity of the tooth movements, the condition and position of the implant crown, diagnostic records and any restorative work needed. A personalised estimate follows a clinical assessment.'
+    },
+    {
+      question: 'How long do invisible braces take when I have an implant?',
+      answer: 'Treatment time varies with the movements required and how consistently aligners are worn. Your dentist can give a realistic estimate after assessing the teeth, bite, gums and implant.'
+    },
+    {
+      question: 'Is it urgent to see a dentist if my implant crown feels different?',
+      answer: 'Arrange a review promptly if you notice pain, bleeding, swelling, discharge, a loose crown or a change in your bite. These signs should be assessed before orthodontic treatment begins or continues.'
+    }
+  ],
+  bodyMarkdown: `## What is invisible orthodontics with dental implants? — The direct answer
+
+**Yes, it is often possible to have invisible braces when you already have dental implants.** Clear aligners can move your natural teeth around the implant, but they cannot move the implant itself. At Debod Dental Clinic in Argüelles, Madrid, this is planned carefully so that orthodontics, the implant crown and your bite work together.
+
+An implant is different from a natural tooth. A natural tooth sits in the jawbone with a tiny cushioning structure around its root, which allows orthodontic forces to move it gradually. An implant is integrated directly with the bone. Think of it as a firmly fixed post: the surrounding natural teeth can change position, but the post stays where it is.
+
+That fixed position is not automatically a problem. In some cases, it can even provide a stable reference point while neighbouring teeth are aligned. The detail that matters is whether the existing implant is in a position that works with the final smile and bite. That is the question a proper assessment answers before the first aligner is made.
+
+## Why does this matter for your dental health?
+
+When a tooth is lost, the teeth beside it may slowly tip into the gap, while the tooth above or below can move out of place. This can reduce the room available for a replacement tooth and make cleaning more difficult. If an implant has already been placed, natural teeth can still continue to drift over time, changing how they contact the implant crown.
+
+**A straight-looking smile is only one part of the plan.** The aim is also to protect the gums, make cleaning manageable and distribute biting forces sensibly. If teeth are pushed against an implant crown without planning, you may end up with an awkward contact point, food trapping or a bite that feels uneven.
+
+Research and clinical follow-up show that implants remain fixed while adjacent natural teeth and the bite can change. Studies have also reported the use of implants as carefully planned orthodontic anchorage in selected adults, with maintained function and integration. The evidence specifically focused on clear aligners in people who already have implants is still limited, so treatment should not be based on a generic online simulation. It needs an individual clinical plan. [A long-term clinical report](https://pubmed.ncbi.nlm.nih.gov/16336911/) and [a clinical series on implant anchorage](https://pubmed.ncbi.nlm.nih.gov/16774594/) help explain why this distinction matters.
+
+There is another useful point. If a tooth is missing but an implant has not yet been placed, it is often preferable to straighten the teeth and create the correct space first. This allows the implant to be positioned for the final tooth arrangement, rather than asking orthodontics to work around a poorly placed implant later. A prospective study found that aligners and fixed braces can create space for future implants, but this does not mean an aligner can move an implant that is already integrated. [Read the clinical cohort here](https://pmc.ncbi.nlm.nih.gov/articles/PMC13028069/).
+
+## How is treatment planned around an implant?
+
+The starting point is not the aligner. It is the diagnosis. The dentist assesses the gums around both teeth and implant, the implant crown, the bone support where indicated, the roots of nearby teeth and the way the upper and lower teeth meet.
+
+**Healthy gums come before tooth movement.** Bleeding, swelling, discharge, pain or bone loss around an implant may indicate inflammation that must be treated first. The same applies to active decay and untreated gum disease. Orthodontics is not a shortcut around these problems.
+
+At Debod Dental Clinic, planning may include an intraoral scan and, when clinically indicated, three-dimensional imaging. These records help the team see whether a tooth root can move safely beside the implant and whether the crown shape or contact points need attention. The final plan may involve aligner attachments on natural teeth, small amounts of enamel reshaping between selected teeth, elastic bands or refinement aligners. Not every movement is suitable for aligners alone.
+
+Here is the open question many people do not expect: what happens if the implant is not in the ideal position? The answer is straightforward, if sometimes disappointing. **Clear aligners cannot straighten an implant.** Depending on the situation, the team may be able to improve the appearance and function by adjusting or replacing the crown, or may discuss more complex surgical alternatives. Those decisions require a joint orthodontic and restorative assessment, not a promise made from photographs.
+
+For patients whose implant position is suitable, [Invisalign clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) can offer a discreet, removable way to improve natural tooth alignment. Being able to remove the aligners for meals and brushing is particularly helpful around an implant crown, where plaque control matters.
+
+## Questions people often ask
+
+### Is it normal for my natural teeth to move after I have had an implant?
+
+Yes, small changes in natural teeth can occur over the years, even though the implant stays fixed. You may notice a new gap, a changed contact point or food catching between a natural tooth and the implant crown. It is worth booking a review rather than assuming it is cosmetic only. The cause may be tooth movement, bite changes, crown shape or gum changes.
+
+### What happens if my implant crown no longer meets the neighbouring tooth properly?
+
+A small open contact can allow food to pack between the teeth and irritate the gums. The solution depends on why it has happened. Sometimes the crown can be adjusted or remade; in other cases, orthodontic movement of nearby natural teeth may be considered. The implant itself remains still, so the treatment must be designed around it.
+
+### Does invisible orthodontics hurt when I have an implant?
+
+**Clear aligners may cause temporary pressure in the natural teeth that are moving, especially after changing to a new set.** The implant should not become painful because orthodontic treatment is not intended to move it. Persistent pain, swelling, bleeding, discharge or a loose feeling around an implant is not something to wait out; arrange a dental review promptly.
+
+### How much does invisible orthodontics cost if I have an implant?
+
+There is no honest single price for this combination of treatments. Cost depends on the number and difficulty of movements, the number of aligners and refinements needed, the condition of the implant crown and whether restorative treatment is required. After the diagnostic assessment, you can receive a clear plan and estimate based on your own mouth rather than a standard package.
+
+### How long does invisible orthodontic treatment take with an implant?
+
+Treatment length depends on what needs moving. Simple alignment may take less time than correcting a bite, creating space or improving root positions. Aligners also need to be worn for the prescribed daily time, commonly close to 22 hours, to track properly. The implant does not slow treatment by itself, but the need to plan safely around it can affect the sequence.
+
+### Is it urgent if my implant bleeds or feels loose?
+
+**Yes, arrange a prompt appointment.** Bleeding, swelling, pus, pain, a loose crown or a change in bite can signal a problem around the gums, implant components or crown. Orthodontic treatment should be paused or delayed until the cause has been assessed and stabilised. Guidance from the European Federation of Periodontology supports checking and managing peri-implant inflammation before elective treatment. [See the clinical guidance](https://pubmed.ncbi.nlm.nih.gov/37271498/).
+
+## What should you know before your first visit?
+
+- Bring any previous implant records, X-rays or information about the implant system if you have them.
+- Tell the dentist if you clench or grind your teeth, have noticed bleeding gums or feel that your bite has changed.
+- Do not start mail-order aligners or rely on an app-only scan when you have an implant.
+- Keep cleaning carefully around the implant crown, including between the teeth where advised.
+
+A first assessment is the time to be specific about your goals. Perhaps you want to close a gap, improve crowding, prepare for a new crown or simply make the bite feel more comfortable. Each goal can need a different sequence. The Spanish dental authorities advise that orthodontic treatment should be prescribed, diagnosed and monitored by a registered dentist, rather than sold as an unsupervised product. [Read the official recommendation](https://consejodentistas.es/la-aemps-refrenda-las-recomendaciones-del-consejo-general-de-dentistas-sobre-los-tratamientos-de-ortodoncia/).
+
+If the implant crown is old, stained, chipped or poorly shaped, the plan may include reviewing it after orthodontics. A crown that was made for a previous tooth position may no longer sit naturally once the neighbouring teeth have moved. That does not always mean replacement is needed, but it should be considered early rather than treated as an afterthought. You can learn more about [dental crowns](/en/treatments/dental-crowns-arguelles-madrid/) and how they are planned alongside tooth alignment.
+
+## When is it urgent to see a dentist?
+
+Seek an urgent dental review if you have significant swelling, facial swelling, severe or increasing pain, pus or discharge, fever, persistent bleeding around the implant, a crown that is loose, or a sudden bite change. A knocked or fractured tooth, trauma to the implant area, or difficulty opening your mouth also deserves prompt advice.
+
+Less dramatic signs still matter. Recurrent food trapping, gum tenderness, bad taste, bleeding when brushing or a crown that feels high when biting should be checked soon. Early assessment is usually simpler than waiting until the gums or bite have deteriorated.
+
+## Why choose Debod Dental Clinic?
+
+At Debod Dental Clinic in Argüelles, Madrid, invisible orthodontics with implants is approached as a shared planning question, not a one-size-fits-all aligner case. The clinical team assesses the health of the implant and gums, the position of the natural teeth and the final bite before recommending treatment.
+
+**Debod Dental Lab, the clinic’s in-house digital laboratory, supports coordinated planning** when an implant crown or other restoration needs to be considered alongside orthodontic treatment. Digital scans and clinically indicated 3D imaging help turn that plan into something precise and understandable.
+
+Your first diagnostic visit is included. The clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, close to Ventura Rodríguez metro station. To discuss whether clear aligners are suitable with your implant, [book an appointment](/en/contact/) with the team.`
 },
   // ← Agent appends new EN overlays here
 }
