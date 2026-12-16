@@ -4585,6 +4585,233 @@ El Dr. Víctor Guerrero, especialista en Ortodoncia y Ortopedia Dentofacial, coo
 
 Si estás pensando en [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) y ya tienes uno o varios implantes, puedes [pedir cita](/contacto/) para una valoración. La cuestión no es si el implante se moverá —no lo hará—, sino si los dientes naturales pueden moverse de una manera sana, estable y útil para tu caso.`
 },
+  {
+  slug: 'ortodoncia-planificacion-digital-arguelles-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Ortodoncia con planificación digital en Argüelles',
+  publishDate: '2026-12-16',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Ortodoncia digital — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre cómo se planifica una ortodoncia digital en Argüelles: diagnóstico, límites de la simulación y seguimiento clínico.',
+  excerpt: 'Te contamos cómo funciona la planificación digital en ortodoncia, qué puede prever y por qué el seguimiento profesional marca la diferencia.',
+  heroImageUrl: '/Images/blog/webp/ortodoncia-invisible.webp',
+  faqs: [
+    {
+      question: '¿Duele la ortodoncia con planificación digital?',
+      answer: 'Puede aparecer presión o molestias transitorias al iniciar una fase o cambiar de alineador. El dolor intenso, persistente o acompañado de sangrado debe valorarlo el ortodoncista.'
+    },
+    {
+      question: '¿Cuánto tarda un tratamiento de ortodoncia digital?',
+      answer: 'Depende de la mordida, los movimientos necesarios, la respuesta biológica y la colaboración del paciente. La simulación inicial orienta, pero no sustituye los controles ni garantiza una duración exacta.'
+    },
+    {
+      question: '¿Los alineadores sirven para todos los casos?',
+      answer: 'No necesariamente. Pueden ser una opción en muchos casos, pero algunos movimientos o discrepancias esqueléticas requieren otra mecánica, brackets, dispositivos auxiliares o tratamiento combinado.'
+    },
+    {
+      question: '¿Puedo comprar alineadores por internet sin acudir a consulta?',
+      answer: 'No es aconsejable. La AEMPS indica que la ortodoncia requiere diagnóstico previo, prescripción y seguimiento profesional durante todo el tratamiento.'
+    },
+    {
+      question: '¿Qué pasa si el alineador deja de ajustar?',
+      answer: 'No conviene pasar al siguiente por cuenta propia. Hay que contactar con la clínica para revisar la causa y decidir si procede mantenerlo, ajustar la pauta o realizar un refinamiento.'
+    }
+  ],
+  bodyMarkdown: `## La perspectiva del equipo de Debod sobre la ortodoncia con planificación digital en Argüelles
+
+En Debod Dental Clinic entendemos la ortodoncia digital como una forma de diagnosticar y planificar con más información, no como una promesa automática de resultado. En Argüelles, Madrid, recibimos a personas que llegan con una imagen de una sonrisa simulada en el móvil y una pregunta muy razonable: ¿puede quedar exactamente así?
+
+La respuesta honesta es que la simulación ayuda muchísimo, pero no adivina el comportamiento de cada diente. Es parecida a la ruta de un navegador: permite anticipar el recorrido, los desvíos y el destino deseado, aunque en el camino pueden aparecer circunstancias que obliguen a reajustar. Hueso, encías, raíces, mordida y colaboración del paciente forman parte de esa realidad.
+
+La planificación digital combina fotografías, exploración clínica, radiografías y un escáner intraoral que crea un modelo tridimensional de la boca. Con esos registros se estudian el espacio disponible, la posición de los dientes y los movimientos que pueden ser seguros. Cuando el caso lo justifica, puede incorporarse un TAC 3D; no se realiza de rutina, porque debe aportar información que cambie una decisión clínica.
+
+La primera visita diagnóstica incluida permite valorar si existe apiñamiento, separación entre dientes, mordida cruzada, sobremordida o problemas de encaje. También comprobamos antes la salud de encías y dientes. Una ortodoncia no debería empezar con caries activas o enfermedad periodontal sin tratar. Ordenar dientes sobre una base inflamada sería como alisar el suelo antes de reparar una humedad.
+
+¿Merece la pena una planificación digital? Sí, cuando se usa para explicar alternativas, anticipar límites y controlar la evolución. No para convertir la ortodoncia en un producto de venta rápida.
+
+## Lo que la mayoría de clínicas no te cuenta sobre la ortodoncia con planificación digital
+
+El set-up digital, la simulación de movimientos dentales, no es el tratamiento. Es una herramienta para tomar decisiones. Un estudio clínico publicado en 2020 observó que ver esta planificación modificó completamente el plan en el 9,2 % de los casos y parcialmente en otro 14,4 %. Es decir, el análisis digital llevó a revisar decisiones en cerca de una cuarta parte de los casos estudiados. Puedes consultar el trabajo original en [PubMed](https://pubmed.ncbi.nlm.nih.gov/32241361/).
+
+Eso tiene una lectura práctica: ver el plan en pantalla no significa que se haya terminado de pensar. Significa que empieza una conversación más precisa sobre lo que conviene hacer. A veces habrá que crear espacio mediante una reducción interproximal muy controlada, que consiste en desgastar mínimamente zonas concretas entre dientes. En otros casos puede ser necesario usar elásticos, ataches en los alineadores o mini-tornillos de anclaje. Son apoyos temporales que ayudan a dirigir ciertos movimientos.
+
+¿Es normal que el resultado real no copie al milímetro la simulación? Sí. Los dientes no se desplazan con la exactitud de una animación. La evidencia describe diferencias, sobre todo en movimientos complejos como algunas rotaciones, intrusiones, extrusiones o desplazamientos amplios hacia atrás. Un estudio clínico de 2024 halló una distalización real menor que la prevista virtualmente incluso con el uso de elásticos de Clase II. Puedes leerlo [aquí](https://pmc.ncbi.nlm.nih.gov/articles/PMC11051260/).
+
+Por eso el seguimiento no es un trámite. En cada revisión se compara el avance con el objetivo y se decide si conviene continuar, cambiar la secuencia o planificar un refinamiento. Los refinamientos son fases adicionales de alineadores para ajustar lo que la boca ha expresado de otra manera. No indican necesariamente que algo haya ido mal; forman parte de una atención clínica cuidadosa.
+
+En tratamientos con alineadores, la Sociedad Española de Ortodoncia recomienda habitualmente llevarlos entre 20 y 22 horas al día, con tiempos de recambio que pueden variar según el caso. Las revisiones suelen espaciarse unas semanas, pero la pauta siempre debe individualizarse. El [protocolo de SEdO](https://www.sedo.es/wp-content/uploads/2024/05/2020-Protocolo-Ortodoncia-Plastica_v1.pdf) explica estas consideraciones.
+
+## Nuestra experiencia clínica
+
+No usamos relatos de pacientes como si fueran una garantía para otros. Cada boca tiene su propia biología, sus prioridades y sus límites. Sí podemos explicar situaciones habituales de forma didáctica e hipotética para entender cómo se plantea una ortodoncia digital.
+
+Imaginemos a una persona de 40 años con apiñamiento leve inferior y dificultad para pasar el cepillo entre los incisivos. El escáner permite medir el espacio, estudiar la mordida y valorar si unos [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) son apropiados. El objetivo no sería únicamente alinear por estética: también facilitar una higiene más cómoda. Tras el estudio, podría proponerse crear un espacio mínimo entre determinadas piezas o plantear otra alternativa. No se decide solo mirando una fotografía.
+
+Pensemos ahora en una paciente hipotética con dientes superiores adelantados y una mordida que no encaja bien. La simulación puede mostrar el objetivo, pero el plan ha de evaluar raíces, encías, perfil facial y necesidad de apoyos como elásticos. ¿Qué pasa si solo se eligen férulas porque son discretas? Puede que sean adecuadas, o puede que unos brackets u otra mecánica den más control. La elección debe responder al diagnóstico, no a la publicidad.
+
+Un tercer ejemplo: una persona que quiere mejorar la sonrisa antes de valorar [carillas de porcelana](/tratamientos/carillas-de-porcelana-arguelles-madrid-espana/). Si hay una mala mordida o dientes en posiciones desfavorables, la ortodoncia puede permitir conservar más esmalte antes de pensar en una restauración estética. Las encías han de estar sanas, de color rosa coral, y no deben existir caries activas. Una sonrisa natural conserva matices, textura y forma; no necesita dientes cuadrados ni un aspecto de anuncio.
+
+La planificación digital permite compartir estas decisiones de manera visual. Aun así, la recomendación definitiva llega después de explorar y estudiar todos los registros. Si quieres saber cómo sé si necesito ortodoncia, una valoración presencial es el punto de partida sensato.
+
+## Preguntas frecuentes sobre ortodoncia con planificación digital
+
+### ¿Duele el tratamiento de ortodoncia digital?
+
+Puede haber presión, especialmente al empezar una fase nueva o al cambiar de alineador. Una revisión sistemática de 2023 encontró que los alineadores se asociaron con mejor calidad de vida oral en varios momentos tempranos y con menos dolor solo durante los días 3 y 4 iniciales frente a brackets; al acabar el tratamiento, esa diferencia en calidad de vida no fue clara. No demuestra que un sistema sea mejor para todas las bocas. Puedes consultar la [revisión en PubMed](https://pubmed.ncbi.nlm.nih.gov/38001455/).
+
+### ¿Cuánto tarda una ortodoncia con planificación digital?
+
+No existe un tiempo responsable sin diagnóstico. Influyen la complejidad de la mordida, la respuesta de los tejidos, el tipo de aparato, la higiene, el uso de elásticos y, con alineadores, las horas reales de uso. La planificación inicial orienta, pero pueden ser necesarios ajustes durante el proceso.
+
+### ¿Es normal que un alineador apriete más que otro?
+
+Sí, puede ocurrir porque cada férula propone cambios distintos. Lo que no debe normalizarse es un dolor intenso mantenido, una llaga extensa, movilidad marcada, sangrado o un alineador que no asienta. En esa situación, no avances por tu cuenta: contacta con el profesional que lleva tu caso.
+
+### ¿Qué pasa si no llevo los alineadores las horas pautadas?
+
+Los dientes pueden no seguir la secuencia prevista y la férula siguiente puede dejar de ajustar. Esto puede alargar el tratamiento o requerir nuevos registros y refinamientos. Quitarlos para comer y mantener una higiene cuidadosa suele ser parte de la pauta, salvo indicación clínica diferente.
+
+### ¿Merece la pena usar TAC 3D en ortodoncia?
+
+Solo cuando aporta una respuesta relevante para el diagnóstico o la seguridad del plan. No es una prueba automática para todos los pacientes. La radiación debe estar justificada y ajustada a la información que se necesita.
+
+### ¿Puedo hacer ortodoncia si tengo implantes o coronas?
+
+En muchos casos sí, pero los implantes no se mueven como los dientes naturales. Hay que estudiar cómo afecta la mordida, el estado de las restauraciones y el objetivo del tratamiento. Si procede rehabilitar alguna pieza, puede coordinarse con opciones como las [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/).
+
+La AEMPS recuerda que los alineadores requieren diagnóstico, prescripción y seguimiento profesional, y desaconseja adquirirlos por internet sin ese control. Consulta su [nota informativa](https://www.aemps.gob.es/informa/notasInformativas/productosSanitarios/2022/PS-25-2022-ortodoncia.pdf).
+
+## ¿Qué tecnología usamos en Debod para ortodoncia con planificación digital?
+
+En Debod Dental Clinic utilizamos el escáner intraoral para obtener registros digitales de la boca sin las pastas de impresión tradicionales en muchos casos. Este modelo permite estudiar medidas, preparar la planificación y explicar con claridad qué se busca mover y por qué.
+
+Las fotografías y radiografías completan esa información. Cuando la situación clínica lo requiere, el TAC 3D aporta una visión tridimensional de hueso, raíces y estructuras anatómicas. No sustituye la exploración ni se indica de forma automática: se solicita cuando la información adicional puede cambiar el enfoque del caso.
+
+La planificación se revisa durante todo el tratamiento. La pantalla ayuda, pero el criterio clínico se mantiene delante. Observamos cómo ajustan los aparatos, cómo responde la mordida y cómo están los tejidos. Si el caso requiere restauraciones o coordinación con otras áreas, el trabajo digital de Debod Dental Lab facilita comunicar el plan entre profesionales.
+
+El final de la ortodoncia tampoco es el final del cuidado. La retención, fija o removible según el caso, ayuda a mantener los cambios alcanzados. Los dientes tienen memoria; pretender que permanezcan inmóviles sin retención sería como dejar una puerta sin pestillo en un día de viento.
+
+Si buscas una valoración de ortodoncia con planificación digital cerca de Ventura Rodríguez, Plaza de España o Argüelles, puedes [pedir cita](/contacto/) en Debod Dental Clinic. La consulta sirve para revisar tu caso, explicar alternativas y resolver dudas con datos, no con promesas.`
+},
+  {
+  slug: 'senales-reemplazar-corona-dental-madrid',
+  category: 'odontologia-estetica',
+  categoryLabel: 'Odontología Estética',
+  title: 'Señales para reemplazar una corona dental',
+  publishDate: '2026-12-16',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-cesar-rodriguez',
+  metaTitle: 'Reemplazar una corona dental — Debod Dental Clinic Argüelles',
+  metaDescription: 'Descubre qué señales indican que debes reemplazar una corona dental y cuándo pedir revisión en Argüelles, Madrid.',
+  excerpt: 'Dolor, movilidad, mal olor o una encía inflamada pueden avisar de un problema bajo tu corona. Te explicamos cuándo revisarla.',
+  heroImageUrl: '/Images/blog/webp/corona-zirconio.webp',
+  faqs: [
+    {
+      question: '¿Duele cambiar una corona dental?',
+      answer: 'El procedimiento se realiza con anestesia local cuando hace falta y no debería doler. Si existe infección, caries o inflamación, primero se diagnostica y trata la causa.'
+    },
+    {
+      question: '¿Cuánto cuesta reemplazar una corona dental?',
+      answer: 'Depende del estado del diente, del material elegido y de si antes hay que tratar caries, encía o realizar una endodoncia. El presupuesto se confirma tras la valoración clínica.'
+    },
+    {
+      question: '¿Cuánto dura una corona dental?',
+      answer: 'No tiene una fecha de caducidad fija. Puede durar muchos años si ajusta bien, la encía está sana, se controla el bruxismo y se mantienen revisiones e higiene adecuadas.'
+    },
+    {
+      question: '¿Es urgente una corona dental floja?',
+      answer: 'Debe revisarse pronto. A veces puede recementarse, pero una corona que se mueve también puede ocultar caries, pérdida de ajuste o una fractura del diente.'
+    },
+    {
+      question: '¿Qué pasa si sigo usando una corona rota?',
+      answer: 'Puede empeorar la fractura, desajustar la mordida, acumular comida o permitir que entren bacterias bajo la corona. Evita masticar por ese lado y pide cita.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es reemplazar una corona dental? — La respuesta directa
+
+Reemplazar una corona dental consiste en retirar una restauración que ya no protege o sella correctamente el diente y colocar otra después de estudiar la causa del problema. No toda corona antigua debe cambiarse: la decisión depende de su ajuste, de la salud del diente y de la encía, no solo de los años que lleve puesta.
+
+En Debod Dental Clinic en Argüelles, Madrid, revisamos la corona, el borde donde se une al diente, la mordida y las radiografías antes de proponer un tratamiento. A veces basta con pulir, reparar o recementar. Otras, mantenerla puede permitir que un problema pequeño crezca sin dar muchas pistas.
+
+Una corona se parece a la funda de un abrigo: si queda bien ajustada, protege; si se abre por el borde, el agua entra aunque por fuera parezca estar en buen estado. Ese borde es precisamente una de las zonas que más conviene vigilar.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Una corona cubre un diente debilitado por una caries grande, una fractura, una endodoncia o un desgaste importante. Su trabajo no es únicamente estético. Debe repartir las fuerzas de la mordida y evitar que bacterias y restos de comida entren en la unión entre corona y diente.
+
+La señal más frecuente de que algo no va bien es la filtración. Puede aparecer una zona oscura junto al borde, comida que se queda atrapada, mal sabor, mal olor o una caries secundaria. Esta caries se forma alrededor o debajo de una restauración existente. No siempre duele al principio, por eso una revisión llega a tiempo antes de que el daño alcance una parte más profunda del diente.
+
+**¿Es normal que una corona huela mal?** No debería ocurrir de forma mantenida. A veces hay comida retenida o inflamación de encía; otras veces hay un borde abierto o caries. La exploración y las radiografías permiten distinguirlo. Cambiar una corona sin retirar antes la caries o controlar el problema de encía no solucionaría la causa.
+
+También hay que valorar cómo encajan los dientes al cerrar. Una corona demasiado alta puede concentrar la fuerza como una pata de mesa que apoya antes que las demás. Puede generar dolor al morder, desgaste o sobrecarga. Si apretáis o rechináis los dientes, una férula nocturna y ajustes precisos pueden ayudar a proteger tanto la corona como el diente.
+
+La evidencia clínica muestra que las coronas cerámicas y de zirconia pueden mantenerse en función durante años, aunque su comportamiento varía según el material, el diente tratado y la mordida. En estudios publicados se describen como incidencias de revisión o fracaso la fractura, el descementado y la caries recurrente, no simplemente el paso del tiempo. Puedes consultar, por ejemplo, [este seguimiento clínico de coronas de zirconia](https://pubmed.ncbi.nlm.nih.gov/25304166/) y [esta evaluación de coronas unitarias cerámicas](https://pubmed.ncbi.nlm.nih.gov/24331848/).
+
+## Preguntas frecuentes
+
+### ¿Cómo sé si necesito reemplazar una corona dental?
+
+Hay motivos claros para revisarla: se mueve, se ha caído, tiene un desconchón amplio, el borde se ve abierto, cambia de color cerca de la encía o provoca dolor al morder. La encía que sangra, se inflama o se retrae junto a una corona también merece atención. No significa automáticamente que haya que cambiarla, pero sí que hay que localizar el origen.
+
+La decisión clínica se basa en la exploración, el sondaje de encías, la revisión de la mordida y radiografías cuando proceda. El protocolo clínico del Consejo General de Dentistas desaconseja sustituir restauraciones sin una indicación clínica y contempla como razones de recambio la caries recurrente, la fractura completa, la movilidad o una filtración que no pueda corregirse. [Consulta el protocolo](https://www.dentistasjaen.com/wp-content/uploads/2022/02/4.-DOC.-1-Protocolos-clinicos.pdf#page=85).
+
+### ¿Duele reemplazar una corona dental?
+
+El tratamiento se planifica para que sea cómodo. Si hay que retirar la corona o limpiar caries, se emplea anestesia local. Puede haber sensibilidad temporal después, sobre todo si el diente estaba muy afectado o si se ha realizado un tratamiento previo.
+
+**¿Duele el dolor bajo una corona?** El dolor no es un diagnóstico en sí mismo. Puede deberse a una sobrecarga al morder, a una fisura, a inflamación del nervio o a una infección en la raíz. Si la causa es una infección, habrá que tratarla antes de colocar una corona definitiva. Tapar el síntoma sin resolverlo sería como pintar una pared con humedad.
+
+### ¿Cuánto cuesta reemplazar una corona dental?
+
+No existe un precio único y responsable para todos los casos. Depende de si la corona puede retirarse con facilidad, de la cantidad de diente sano que quede, del material indicado y de si se necesita tratar caries, encía o una endodoncia antes de restaurar.
+
+En la primera visita diagnóstica incluida se revisa el caso y se explica el plan. Si procede, el escáner intraoral permite registrar la boca sin las molestias de los moldes tradicionales. Cuando hace falta conocer la raíz, el hueso o una posible fisura, se puede valorar un TAC 3D. El presupuesto se confirma tras ese diagnóstico, sin convertir una sospecha en una decisión apresurada.
+
+### ¿Cuánto dura una corona dental?
+
+Una corona no tiene una duración idéntica para todas las personas. Influyen el material, el diente que cubre, la higiene, la dieta, la mordida y el bruxismo. Una corona posterior recibe más fuerza que una anterior, y una persona que aprieta por la noche puede desgastarla o aflojarla antes.
+
+**¿Merece la pena conservar una corona que funciona?** Sí. Si está bien sellada, es cómoda, la encía está sana y no hay caries ni fracturas, conservarla evita retirar más tejido dental. Las revisiones sirven para detectar cambios antes de que sea necesario intervenir.
+
+### ¿Es urgente una corona dental floja o descementada?
+
+Conviene coger cita pronto, aunque no siempre sea una urgencia hospitalaria. Una corona floja puede haberse despegado sin daño en el diente y ser recementable. Si se ha soltado varias veces, hay que descartar que haya perdido retención, que exista caries o que el diente esté fracturado.
+
+No uses pegamentos domésticos. Pueden irritar tejidos, impedir un ajuste correcto y complicar la limpieza posterior. Guarda la corona si se ha caído, evita masticar por ese lado y llévala a la consulta. Si no se puede conservar el diente, se estudian alternativas como los [implantes dentales](/tratamientos/implantes-dentales-arguelles-madrid-espana/) tras una valoración individual.
+
+### ¿Qué pasa si hay una línea negra o metal visible en la encía?
+
+Puede ser el borde de una corona antigua con estructura metálica, una retracción de encía o una sombra causada por el material. Si no hay caries ni inflamación, puede tratarse de una cuestión estética electiva. Si coincide con sangrado, mal olor, un borde abierto o sensibilidad, se debe descartar filtración.
+
+Una nueva corona debe integrarse con la forma y el color de los dientes vecinos. No buscamos dientes cuadrados ni un blanco artificial. En restauraciones estéticas, el objetivo es que la textura, la translucidez y la proporción parezcan naturales, y que la encía esté sana antes de decidir cualquier cambio.
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Anota cuándo empezó el dolor, la movilidad o la sensibilidad y si aparece al frío, al calor o al morder.
+- Lleva la corona si se ha caído; no la pegues en casa.
+- Indica si aprietas los dientes, rechinas por la noche o utilizas férula.
+- Sigue cepillando con suavidad y limpia entre los dientes, salvo que la zona cause dolor intenso.
+
+Una corona rota no debe tratarse por intuición. En Debod Dental Clinic valoramos si el defecto es pequeño y reparable, si el problema es el cemento, si hay caries bajo el borde o si el diente necesita otro tratamiento antes de una nueva restauración. El trabajo coordinado con Debod Dental Lab permite planificar la restauración de forma digital y comprobar que la función y la estética vayan de la mano. Puedes conocer más sobre [coronas dentales](/tratamientos/tratamientos-coronas-dentales-en-arguelles-madrid/) y sus indicaciones.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+Pide atención prioritaria si tienes dolor intenso que no cede, hinchazón de cara o encía, pus, fiebre, un “granito” persistente en la encía, dificultad para abrir la boca o para tragar. Estos signos pueden relacionarse con una infección y requieren valoración rápida.
+
+También conviene acudir sin demoras si la corona se ha partido y deja un borde cortante, si el diente duele mucho al morder o si notas que se mueve. Una corona floja sin dolor puede esperar poco tiempo con cuidado, pero no debería dejarse semanas. Si se acompaña de inflamación, dolor o malestar general, acelera la consulta.
+
+En Madrid, la atención pública de salud bucodental contempla dolor, infección y traumatismos, entre otras situaciones asistenciales. La cobertura de coronas en adultos no es general y puede depender de circunstancias concretas; la [Comunidad de Madrid explica sus prestaciones](https://www.comunidad.madrid/salud/atencion-salud-bucodental). Para una restauración concreta, el diagnóstico odontológico seguirá siendo necesario.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, 28008 Madrid, España, planteamos la revisión de una corona desde la odontología honesta: conservar cuando es seguro y reemplazar cuando existe una razón clínica real. La primera visita diagnóstica está incluida para valorar el caso antes de decidir.
+
+La planificación digital con escáner intraoral y, cuando está indicado, TAC 3D ayuda a estudiar el diente que queda bajo la corona y a diseñar una restauración precisa. Debod Dental Lab, nuestro laboratorio propio digital, facilita el control del proceso restaurador junto con la planificación clínica.
+
+Si una corona está floja, rota, duele o te preocupa el aspecto de la encía, puedes [pedir cita](/contacto/) para una valoración. Estamos cerca de Ventura Rodríguez, Plaza de España y Argüelles, de lunes a viernes, de 9:00 a 20:00.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -8997,6 +9224,221 @@ At Debod Dental Clinic in Argüelles, Madrid, invisible orthodontics with implan
 **Debod Dental Lab, the clinic’s in-house digital laboratory, supports coordinated planning** when an implant crown or other restoration needs to be considered alongside orthodontic treatment. Digital scans and clinically indicated 3D imaging help turn that plan into something precise and understandable.
 
 Your first diagnostic visit is included. The clinic is at C. de Ferraz, 24, Argüelles, 28008 Madrid, close to Ventura Rodríguez metro station. To discuss whether clear aligners are suitable with your implant, [book an appointment](/en/contact/) with the team.`
+},
+  'ortodoncia-planificacion-digital-arguelles-madrid': {
+  title: 'Digital Orthodontic Treatment in Argüelles',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Digital Orthodontics — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn how digital orthodontic planning in Argüelles supports safer, personalised treatment decisions.',
+  excerpt: 'A clear guide to digital orthodontic planning: what the scan shows, where simulations help, and why clinical follow-up still matters.',
+  faqs: [
+    {
+      question: 'Is digital orthodontic planning accurate?',
+      answer: 'It provides highly detailed records and helps the orthodontist assess possible tooth movements, but it is not a guarantee. Teeth, gums, bone and patient cooperation can respond differently from the virtual simulation.'
+    },
+    {
+      question: 'Does digital orthodontic treatment hurt?',
+      answer: 'Some pressure or tenderness is common when teeth begin to move, whether treatment uses aligners or braces. It is usually temporary. Persistent pain, significant swelling or an appliance that no longer fits should be reviewed by the orthodontic team.'
+    },
+    {
+      question: 'How long does digitally planned orthodontic treatment take?',
+      answer: 'Treatment time depends on the bite, the movements required, gum and bone health, the chosen appliance and attendance at reviews. A personalised estimate can only be given after a full diagnostic assessment.'
+    },
+    {
+      question: 'Are clear aligners suitable for every orthodontic case?',
+      answer: 'No. Clear aligners can be effective for many cases, but some movements or more complex bite discrepancies may be better treated with braces, temporary anchorage devices, combined treatment or, occasionally, jaw surgery.'
+    },
+    {
+      question: 'What happens if my aligner stops fitting properly?',
+      answer: 'Do not move on to the next aligner without advice. Contact your orthodontic clinic so the fit and tooth movement can be checked; an adjustment, extra aligner or revised plan may be needed.'
+    }
+  ],
+  bodyMarkdown: `## The Debod team’s perspective on digital orthodontic treatment in Argüelles
+
+At Debod Dental Clinic, in Argüelles, Madrid, we see digital planning as a way to make orthodontic decisions clearer for patients and more measured for clinicians. It is not a shortcut, and it is not a promise that a computer image will happen exactly as shown. It is a detailed map before the journey starts.
+
+Digital orthodontics can combine an intraoral 3D scan, photographs, X-rays and a virtual treatment set-up. Together, these records help assess crowding, gaps, bite relationships and the room available to move teeth. The aim is to decide whether clear aligners, fixed braces or another approach is appropriate for the individual mouth.
+
+**A healthy bite matters as much as straighter-looking teeth.** Before discussing appliances, we assess the gums, teeth and bite. Active decay, bleeding gums or untreated gum disease should be addressed first. Moving teeth in an unhealthy environment is rather like redecorating a room while there is still a leak in the ceiling.
+
+Many people ask, “Is it normal that a digital preview looks perfect?” It can look very persuasive. Yet it remains a planning tool. Biological responses vary: teeth may not move at the predicted speed, and some movements are more demanding than others. The useful question is not whether software can draw a neat smile, but whether the proposed plan respects the patient’s anatomy and long-term oral health.
+
+A first diagnostic appointment allows the orthodontist to explain the options, the likely limits and what follow-up may involve. If you are considering [clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/), this assessment is where suitability is properly established.
+
+## What most clinics do not tell you about digital orthodontic treatment
+
+A virtual simulation does not replace orthodontic judgement. It helps reveal choices that may otherwise be harder to see: whether space needs to be created between teeth, whether attachments may help aligners grip more effectively, whether elastics are needed, or whether a different appliance would offer better control.
+
+Research has found that reviewing a digital set-up can lead clinicians to change or partly modify the original plan in a meaningful proportion of cases. That is a strength, not a problem. Planning is there to identify decisions before treatment begins, rather than discovering them late in the process. A clinical study on digital orthodontic set-ups reported complete or partial treatment-plan changes after review in around one quarter of assessed cases. [Read the study](https://pubmed.ncbi.nlm.nih.gov/32241361/).
+
+There is another detail worth knowing. **Not every planned movement is achieved exactly as displayed.** With aligners, movements such as large back-tooth movement, rotations, lifting a tooth, lowering a tooth or changing its angle can be less predictable. Reviews and refinements are therefore part of responsible care, not a sign that treatment has failed. A 2024 clinical study found that actual back-tooth movement was lower than the digitally planned movement in the cases assessed. [Read the study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11051260/).
+
+What happens if the simulation and the mouth do not match perfectly? The orthodontist compares progress with the original records and adjusts the plan where clinically appropriate. This is why direct-to-consumer aligners are not an equivalent substitute for supervised treatment. In Spain, the AEMPS advises that orthodontic aligners require diagnosis, prescription and professional follow-up throughout treatment. [Read the AEMPS guidance](https://www.aemps.gob.es/informa/notasInformativas/productosSanitarios/2022/PS-25-2022-ortodoncia.pdf).
+
+Digital planning can make conversations easier. You can see why one tooth needs space, why a bite may require more than cosmetic alignment, or why braces may be recommended instead of aligners. It should never be used to pressure someone into treatment.
+
+## Our clinical experience
+
+Every orthodontic assessment begins with the person, not the software. The following are hypothetical teaching examples, rather than real patient cases, showing how digital planning may guide discussion.
+
+A hypothetical 40-year-old patient may have mild lower-front crowding and healthy gums. The scan can measure the lack of space and show whether carefully planned movement, small amounts of enamel reshaping between teeth, or another option could be considered. The final choice would depend on bite function, X-rays and the patient’s priorities.
+
+A hypothetical university student in Argüelles may be mainly concerned about one front tooth sitting behind the others. The digital records could reveal that the visible issue is linked to a deeper bite. Treating only the front tooth may not be the safest plan. In that situation, the conversation should include the bite, not just the photo.
+
+A hypothetical adult with gaps following previous dental work may need orthodontics coordinated with restorative care. Tooth positions can be planned so there is the right space for a future [dental crown](/en/treatments/dental-crowns-arguelles-madrid/) or replacement tooth. It is a team decision: the aim is to avoid moving teeth into a position that makes later restoration more difficult.
+
+Does digital orthodontic planning make treatment more comfortable? Some patients prefer aligners because they are removable and less visible. A systematic review found better oral-health-related quality of life with aligners at several early stages, while differences at the end of treatment were similar to braces. Early discomfort can still happen, particularly in the first few days. [Read the review](https://pubmed.ncbi.nlm.nih.gov/38001455/).
+
+## Questions patients often ask about digital orthodontic treatment
+
+### Is it normal for my teeth to feel tender after starting?
+
+Yes, mild pressure or tenderness can occur as teeth begin to move. It should usually settle. Pain that persists, pronounced mobility, swelling, extensive sores or bleeding gums deserve a call to the clinic.
+
+### How long does digitally planned orthodontic treatment take?
+
+There is no honest single answer before an examination. Timing depends on the bite, the complexity of tooth movements, oral health, the appliance selected and how consistently it is worn or cared for. Clear aligners are commonly worn for 20 to 22 hours a day, but the change interval and review schedule are tailored to the case. The Spanish Orthodontic Society describes review intervals that are often around 30 to 45 days, adjusted when needed. [Read the SEdO protocol](https://www.sedo.es/wp-content/uploads/2024/05/2020-Protocolo-Ortodoncia-Plastica_v1.pdf).
+
+### Does digital orthodontic treatment hurt?
+
+Digital planning itself does not hurt. The scan is generally straightforward and avoids conventional impression material. Orthodontic movement may cause temporary pressure with either aligners or braces. The right response is professional advice, rather than changing trays or elastics independently.
+
+### Is it worth choosing clear aligners instead of braces?
+
+It may be, if they suit the diagnosis and your daily routine. Aligners require consistent wear and careful cleaning. Braces can offer greater control in certain movements. The best appliance is the one that can safely achieve the agreed goals, not simply the least visible one.
+
+### What happens if I do not wear aligners enough?
+
+Teeth may not track as planned, meaning the aligner no longer fits closely. That can extend treatment or require a revised set of aligners. Wear time is part of treatment, not an optional extra.
+
+### How do I know if I need orthodontic treatment?
+
+Crowding, gaps, difficulty cleaning, uneven wear, biting trauma or concern about appearance are reasons to seek advice. A slight irregularity that is stable and easy to clean does not automatically mean treatment is medically necessary. A diagnostic appointment gives you a clear, individual answer.
+
+## What technology do we use at Debod for digital orthodontic treatment?
+
+At Debod Dental Clinic, digital planning begins with records selected for the clinical question. An intraoral scanner creates a detailed digital model of the teeth and bite without traditional moulds. Photographs and appropriate X-rays help complete the picture.
+
+**A 3D scan is requested when it can change a clinical decision, not as a routine extra.** A cone-beam CT scan can provide three-dimensional information in selected cases, such as where root position, impacted teeth or skeletal anatomy needs closer assessment. It is not necessary for every orthodontic patient.
+
+The digital set-up lets the team review the sequence of proposed tooth movements, estimate space requirements and explain alternatives in plain language. It also provides a reference point for progress reviews. If aligner treatment is selected, the plan can include attachments, small tooth-shaping measures, elastics or additional aligners where clinically indicated.
+
+Our in-house digital laboratory, Debod Dental Lab, supports coordinated digital workflows where appropriate. Yet technology is only useful when paired with careful examination and regular follow-up. Healthy gums, realistic goals and retention after treatment remain just as relevant as the scan.
+
+After active orthodontics, retainers help maintain the new positions. Teeth can drift throughout life, so retention needs to be discussed before treatment begins rather than treated as an afterthought. For people who need broader care, you can explore [all treatments](/en/treatments/) available at our Argüelles clinic.
+
+If you are weighing up orthodontic treatment in Madrid, arrange a diagnostic visit before committing to a plan. Bring your questions. Ask what the simulation can show, what it cannot predict, how progress will be monitored and what happens if refinements are needed. That is the basis for a calm, informed decision.`
+},
+  'senales-reemplazar-corona-dental-madrid': {
+  title: 'Signs a Dental Crown Needs Replacing',
+  categoryLabel: 'Cosmetic Dentistry',
+  metaTitle: 'Signs a Dental Crown Needs Replacing — Debod Dental Clinic Argüelles',
+  metaDescription: 'Learn which signs may mean a dental crown needs replacing, from looseness and pain to decay at the edge.',
+  excerpt: 'A crown should not be replaced simply because it is old. Learn the signs that need prompt assessment and which issues may be repairable.',
+  faqs: [
+    {
+      question: 'Does it hurt when a dental crown needs replacing?',
+      answer: 'Not always. A loose, chipped or poorly fitting crown may cause no pain, while new sensitivity, pain on biting, spontaneous toothache or swelling can point to decay, a crack or infection beneath it. These symptoms need prompt dental assessment.'
+    },
+    {
+      question: 'How much does it cost to replace a dental crown?',
+      answer: 'The cost depends on the tooth, the crown material and whether treatment is needed first for decay, gum disease, a crack or the nerve of the tooth. A dentist can confirm a personalised plan after examining the crown and taking any necessary X-rays or scans.'
+    },
+    {
+      question: 'How long does a dental crown last?',
+      answer: 'A crown can remain functional for many years, but there is no fixed expiry date. Its lifespan depends on the material, bite forces, oral hygiene, gum health and habits such as teeth grinding. It should be reviewed when symptoms or visible changes appear.'
+    },
+    {
+      question: 'Is a loose dental crown urgent?',
+      answer: 'A loose crown should be checked promptly. Sometimes it can be re-cemented if the crown, tooth and fit are sound. Repeated loosening, decay, a fracture or an open edge may mean that further treatment or a replacement is needed.'
+    },
+    {
+      question: 'What happens if I leave a broken crown untreated?',
+      answer: 'A broken or open crown can trap food and bacteria, allowing decay or gum inflammation to develop around or beneath it. If pain, swelling, pus, fever or difficulty opening your mouth occurs, seek urgent dental care.'
+    }
+  ],
+  bodyMarkdown: `## What are the signs a dental crown needs replacing? — The direct answer
+
+A dental crown may need replacing when it is cracked, repeatedly loose, worn through, no longer seals the tooth properly, or when decay, infection or gum problems develop around it. At Debod Dental Clinic in Argüelles, Madrid, we assess the crown and the tooth underneath before deciding whether replacement is really necessary.
+
+A crown is a protective cover made to restore a weakened tooth. Think of it like a well-fitted lid: if its edge lifts, breaks or stops closing tightly, what lies underneath is no longer as protected. **Age alone is not a reason to replace a crown.** A healthy, comfortable crown that fits well should be preserved where possible.
+
+## Why does this matter for your dental health?
+
+The concern is rarely the crown material by itself. It is what may be happening at the join between the crown and your natural tooth. Bacteria can enter through an open or damaged edge and cause decay that is hidden from view at first.
+
+You may notice a dark line, food catching in one place, an unpleasant taste or breath that does not improve after brushing. These can be signs of secondary decay, meaning decay that develops around the edge of an existing restoration. It is confirmed through an examination and suitable X-rays, not by appearance alone.
+
+A crown that feels high when you bite, has a broad chip, or moves slightly is another reason to book an assessment. A small rough area can sometimes be polished or repaired. **A fracture that affects the bite or seal usually needs more than a cosmetic fix.** This distinction protects healthy tooth structure and avoids unnecessary treatment.
+
+Here is the part many people do not expect: pain under a crown does not automatically mean the crown is the only problem. New sensitivity, pain on biting, a spontaneous ache, a pimple-like bump on the gum, swelling or discharge may be linked to inflammation of the tooth nerve, infection at the root, a tooth crack or gum disease. Replacing the crown without treating the cause would not solve it.
+
+## Questions people often ask before replacing a crown
+
+### Is it normal for a crown to feel loose?
+
+No. A crown should feel like part of the tooth and should not move when you eat or brush. If it has come loose once, it may be possible to re-cement it, provided that the crown is intact, the fit is accurate and there is no decay or damage underneath.
+
+If it keeps loosening, the reason needs investigating. It may be a loss of retention, a change in the tooth underneath, a crack or an issue with the bite. Avoid chewing on that side and do not use household glue. Bring the crown with you if it has come off.
+
+### What happens if there is decay under a dental crown?
+
+Decay under a crown often begins at the margin, where crown and tooth meet. It can weaken the remaining tooth quietly, much like damp spreading behind a wall before it becomes obvious on the surface. The dentist may need to remove the crown to clear the decay and determine whether the tooth can still be restored.
+
+If the tooth is restorable, treatment may involve rebuilding it and making a new [dental crown](/en/treatments/dental-crowns-arguelles-madrid/). If the nerve is affected, root canal treatment may be required first. If too little sound tooth remains, other options are considered carefully; one may be an [implant treatment](/en/treatments/dental-implants-arguelles-madrid/) after the tooth has been assessed as non-restorable.
+
+### Does it hurt when a crown needs replacing?
+
+Not necessarily. Some crowns need attention because of a visible chip, an open edge or a colour change, without discomfort. Yet **new pain is never something to ignore**, especially pain when biting, persistent sensitivity to hot or cold, throbbing, or a swelling on the gum.
+
+These symptoms need a diagnosis before a treatment decision. The examination may include checking the bite, gum measurements, tests of the tooth nerve where appropriate and dental X-rays. That tells us whether the issue comes from the crown, the tooth, the root or the supporting gum and bone.
+
+### How long does a dental crown last?
+
+There is no universal timetable. Crowns can function well for many years, and studies of modern ceramic and zirconia crowns report high long-term survival rates. Their performance still varies with the material, the tooth being restored, chewing forces, oral hygiene and individual habits such as grinding. Research on zirconia crowns, for example, has reported good seven-year outcomes, while also recording complications including decay, chipping and de-cementation in a small proportion of cases ([Tartaglia et al.](https://pubmed.ncbi.nlm.nih.gov/25304166/)).
+
+So, how do you know if you need a replacement rather than waiting for a number of years to pass? Look for changes: looseness, cracks, a new gap at the edge, discomfort, recurrent gum bleeding or food catching. Regular examinations are more useful than treating a crown as if it has an expiry date.
+
+### How much does it cost to replace a dental crown?
+
+The cost depends on the individual situation: which tooth is involved, the chosen material, the condition of the remaining tooth and whether decay, gum treatment, root canal treatment or bite management is needed first. **A reliable estimate follows a proper diagnosis, not a guess from a photograph.**
+
+At Debod Dental Clinic, the first diagnostic visit is included. We explain what has been found, what can be repaired, and what would require replacement before confirming a plan. This is particularly valuable when a crown looks acceptable from the outside but needs a closer look underneath.
+
+### Is a chipped crown always a reason to replace it?
+
+No. A minor surface roughness or small porcelain chip may sometimes be polished or repaired, depending on where it is and whether the crown still protects the tooth. A larger fracture, wear that exposes the inner layer, a sharp edge that injures the tongue, or damage that changes your bite is more likely to require replacement.
+
+Aesthetic concerns can also be a valid reason to discuss a new crown: visible metal, a colour that no longer suits surrounding teeth, or gum recession that reveals the crown edge. Treatment remains elective if function and health are stable. The goal is a natural-looking result, with texture and shape that suit your smile, rather than teeth that look unnaturally square or identical.
+
+### Is it urgent to see a dentist if my crown feels painful or my gum is swollen?
+
+Yes, arrange a prompt appointment. Contact urgent dental care if you have severe pain, facial swelling, pus, fever or difficulty opening your mouth. These signs can indicate an infection and should not wait for a routine cosmetic appointment.
+
+Bleeding gums, a persistent sore area, gum recession near the crown, tooth mobility or a bad taste also deserve assessment. They may relate to plaque retention, excess cement, an over-contoured crown, gum disease or bone loss. The crown may be part of the solution, but first the underlying problem has to be identified.
+
+## What should you know before your first visit?
+
+- Note when the symptoms started and whether they are linked to biting, hot drinks, cold drinks or waking at night.
+- If the crown has come off, keep it clean in a small container and bring it to the appointment.
+- Avoid sticky foods and chew on the other side if the crown is loose, cracked or missing.
+- Tell the dentist if you clench or grind your teeth, or if your bite has recently changed.
+
+Bring any relevant dental records if you have them, although they are not essential. At the visit, the team will assess the crown, your gums and bite, and may use X-rays or digital imaging when clinically indicated. An intraoral scan can help plan a precise new restoration; where a more detailed view is needed, a 3D scan may be considered. The aim is always to preserve as much healthy tooth as possible.
+
+## When is it urgent to see a dentist?
+
+Seek urgent advice for severe or escalating toothache, swelling of the face or gums, pus, fever, a spreading bad taste, trauma, or difficulty swallowing, breathing or opening your mouth. Do not attempt to stick a crown back with DIY adhesive: these products can damage the tooth and make later treatment harder.
+
+A crown that has simply fallen out without pain is not usually an emergency, but it should still be reviewed promptly to protect the prepared tooth from fracture, sensitivity and decay. Covering it temporarily at home is not a substitute for an examination.
+
+## Why choose Debod Dental Clinic?
+
+At Debod Dental Clinic in Argüelles, Madrid, crown decisions are based on what is clinically necessary, not on an arbitrary replacement date. We check the seal, tooth structure, gums and bite, then explain the options in clear language before treatment begins.
+
+Our in-house Debod Dental Lab supports digital planning and close collaboration when a new crown is the right choice. This helps us focus on fit, function and a natural appearance. You can also explore [all available treatments](/en/treatments/) or [book an appointment](/en/contact/) for a first diagnostic visit.
+
+If your crown feels different, do not assume it is too late or that replacement is inevitable. A timely assessment may show that a repair or re-cementation is enough. Where a new crown is needed, the treatment plan should address the cause first, so the restoration has the best possible conditions to do its job.`
 },
   // ← Agent appends new EN overlays here
 }

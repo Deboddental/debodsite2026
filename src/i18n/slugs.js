@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'senales-reemplazar-corona-dental-madrid': { es_cat: 'odontologia-estetica', en: 'signs-dental-crown-needs-replacement', en_cat: 'cosmetic-dentistry' },
+  'ortodoncia-planificacion-digital-arguelles-madrid': { es_cat: 'salud-dental', en: 'digital-orthodontic-treatment-arguelles', en_cat: 'dental-health' },
   'ortodoncia-invisible-con-implantes-dentales-madrid': { es_cat: 'servicios', en: 'invisible-orthodontics-with-dental-implants', en_cat: 'services' },
   'financiar-implantes-dentales-cuotas-mensuales-madrid': { es_cat: 'servicios', en: 'dental-implant-finance-monthly-payments-madrid', en_cat: 'services' },
   'ortodoncia-invisible-planificacion-digital-arguelles-madrid': { es_cat: 'salud-dental', en: 'invisible-orthodontics-digital-planning-arguelles', en_cat: 'dental-health' },
