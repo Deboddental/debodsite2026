@@ -51,6 +51,8 @@ export const blogCategoryEn = {
 
 // Blog posts — ES slug → { es_cat, en (slug), en_cat }.
 export const blogSlugEn = {
+  'dentista-para-ninos-en-arguelles-que-esperar-madrid': { es_cat: 'salud-dental', en: 'children-dentist-arguelles-what-to-expect', en_cat: 'dental-health' },
+  'pedir-cita-ortodoncia-invisible-arguelles-madrid': { es_cat: 'salud-dental', en: 'book-invisible-orthodontics-appointment-arguelles-madrid', en_cat: 'dental-health' },
   'senales-reemplazar-corona-dental-madrid': { es_cat: 'odontologia-estetica', en: 'signs-dental-crown-needs-replacement', en_cat: 'cosmetic-dentistry' },
   'ortodoncia-planificacion-digital-arguelles-madrid': { es_cat: 'salud-dental', en: 'digital-orthodontic-treatment-arguelles', en_cat: 'dental-health' },
   'ortodoncia-invisible-con-implantes-dentales-madrid': { es_cat: 'servicios', en: 'invisible-orthodontics-with-dental-implants', en_cat: 'services' },

@@ -4812,6 +4812,246 @@ La planificación digital con escáner intraoral y, cuando está indicado, TAC 3
 
 Si una corona está floja, rota, duele o te preocupa el aspecto de la encía, puedes [pedir cita](/contacto/) para una valoración. Estamos cerca de Ventura Rodríguez, Plaza de España y Argüelles, de lunes a viernes, de 9:00 a 20:00.`
 },
+  {
+  slug: 'pedir-cita-ortodoncia-invisible-arguelles-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Pedir cita para ortodoncia invisible en Argüelles',
+  publishDate: '2026-12-18',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Ortodoncia invisible en Argüelles — Debod Dental Clinic',
+  metaDescription: 'Pide cita para ortodoncia invisible en Argüelles, Madrid. Conoce el estudio, el proceso, el precio y si los alineadores son para ti.',
+  excerpt: 'Te contamos qué revisar antes de pedir cita para ortodoncia invisible en Argüelles, cómo es el estudio y qué preguntas hacer antes de decidir.',
+  heroImageUrl: '/Images/blog/webp/ortodoncia-invisible.webp',
+  faqs: [
+    {
+      question: '¿Duele la ortodoncia invisible?',
+      answer: 'Puede haber presión o sensibilidad al estrenar cada juego de alineadores. Suele ser temporal; los estudios disponibles indican menos dolor inicial que con aparatos fijos en algunos casos, pero no garantiza ausencia de molestias.'
+    },
+    {
+      question: '¿Cuánto tarda un tratamiento con alineadores?',
+      answer: 'Depende de la posición dental, la mordida, los objetivos y la constancia de uso. Tras el estudio diagnóstico se puede ofrecer una estimación individual y explicar si harán falta refinamientos.'
+    },
+    {
+      question: '¿Puedo comer con los alineadores puestos?',
+      answer: 'No. Deben retirarse para comer y beber salvo agua. Después conviene cepillarse los dientes antes de volver a colocarlos para reducir el riesgo de caries y acumulación de placa.'
+    },
+    {
+      question: '¿El resultado de la ortodoncia invisible dura para siempre?',
+      answer: 'Los dientes pueden tender a moverse con el tiempo. La retención con férula y/o retenedor fijo forma parte del tratamiento y ayuda a mantener el resultado.'
+    },
+    {
+      question: '¿Todos los casos pueden tratarse con ortodoncia invisible?',
+      answer: 'No siempre. Algunos casos complejos pueden necesitar auxiliares, un tratamiento híbrido, brackets u otra alternativa. La indicación se decide después de explorar la boca y estudiar la mordida.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué incluye la ortodoncia invisible en Debod Dental Clinic?
+
+Pedir cita para ortodoncia invisible no debería ser reservar una simulación rápida y salir con una decisión tomada. En **Debod Dental Clinic**, en Argüelles, la primera visita diagnóstica está incluida y se orienta a entender qué ocurre en vuestra boca: dientes, encías, mordida y objetivos estéticos y funcionales.
+
+El estudio puede incluir exploración clínica, fotografías y escáner intraoral; las radiografías o el TAC 3D se indican cuando están clínicamente justificados. Con esa información se valora si los [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) son una opción razonable o si conviene otra vía. Y hay una pregunta que cambia todo: no basta con que los dientes parezcan torcidos; hay que saber por qué se han movido así.
+
+## ¿Cuánto cuesta la ortodoncia invisible en Madrid? — Precios honestos
+
+El precio de la ortodoncia invisible en Madrid varía según la complejidad, el número de alineadores, los movimientos necesarios, los posibles refinamientos y el plan de retención. Dar una cifra cerrada sin estudiar la mordida sería poco serio. **El presupuesto real se confirma tras la primera visita diagnóstica**, cuando se haya definido un plan que tenga sentido para vuestro caso.
+
+Conviene pedir que el presupuesto detalle qué incluye: estudio, férulas, pequeños relieves de composite que ayudan a dirigir algunos movimientos, revisiones, refinamientos y retenedores. Si se necesitan elásticos, reducción interproximal —un pulido milimétrico entre dientes cuando procede— u otros apoyos, también deben explicarse antes de empezar.
+
+La clínica ofrece financiación de hasta 60 meses, sin entrada, y 0 % de interés durante los primeros 12 meses. La forma de pago se puede revisar con calma después del diagnóstico. La decisión clínica va antes que la financiación. Siempre.
+
+## ¿Cómo saber si soy candidato ideal?
+
+Los alineadores transparentes desplazan los dientes poco a poco mediante férulas removibles que se cambian de forma secuencial. Suelen funcionar de manera predecible en apiñamientos y maloclusiones leves o moderadas, especialmente cuando no hacen falta extracciones complejas. Una revisión de ensayos clínicos encontró resultados finales similares a los aparatos fijos en maloclusiones simples tratadas sin extracciones, aunque la evidencia para casos complejos sigue siendo limitada. Podéis consultar el estudio en [PubMed](https://pubmed.ncbi.nlm.nih.gov/39947778/).
+
+**¿Cómo sé si necesito ortodoncia invisible o brackets?** No se decide mirando una foto frontal. Hay que valorar:
+
+- La posición de los dientes y de las raíces.
+- Cómo encajan las arcadas al morder.
+- El estado de las encías y la presencia de caries.
+- La capacidad real de llevar los alineadores el tiempo indicado.
+
+No es buena idea empezar con encías inflamadas, caries activas o una enfermedad periodontal sin tratar. Primero se estabiliza la salud oral. Tampoco todos los problemas de mordida se resuelven solo con férulas: dientes incluidos, grandes movimientos de raíz, discrepancias óseas o extracciones complejas pueden requerir brackets, auxiliares, microtornillos, un enfoque combinado o la valoración de otro especialista.
+
+Aquí está el detalle que muchas personas no esperan: los alineadores se quitan. Esa ventaja exige compromiso. Si no se llevan con la regularidad pautada, el movimiento puede no expresarse como estaba previsto.
+
+## El proceso paso a paso en Debod
+
+La cita comienza con una conversación clínica. Se revisan antecedentes médicos, medicación, tratamientos pendientes, bruxismo, hábitos y expectativas. También se exploran los dientes, las encías, la articulación mandibular y la mordida. Si conserváis radiografías o informes previos, podéis traerlos.
+
+Después se realiza el registro digital que proceda. El escáner intraoral evita las impresiones tradicionales en muchos casos y permite estudiar la situación con precisión. Si hacen falta pruebas de imagen, se justifican según el diagnóstico; no se solicitan por rutina.
+
+Con los datos reunidos, se plantea el tratamiento y las alternativas. Puede ser ortodoncia invisible, brackets u otra opción. **La planificación no es una promesa de resultado idéntico en todos los casos**, sino una guía clínica que se revisa durante el proceso. La respuesta biológica de cada persona y el uso correcto de los alineadores cuentan.
+
+Una vez aprobado el plan, el trabajo digital se coordina con Debod Dental Lab, el laboratorio propio de la clínica. Durante el tratamiento se programan revisiones para comprobar el ajuste de las férulas, la higiene, la evolución de los movimientos y cualquier necesidad de ajuste. Si aparece una incidencia, se valora en consulta.
+
+Al terminar llega la retención. Puede consistir en una férula removible, un retenedor fijo o ambos. Es como sujetar un libro recién colocado en una estantería: si lo soltáis demasiado pronto, puede desplazarse. Sin retención existe riesgo de recidiva, es decir, de que los dientes vuelvan a moverse.
+
+## Preguntas que siempre nos hacen antes de pedir cita
+
+### ¿Duele el tratamiento con ortodoncia invisible?
+
+Al colocar un alineador nuevo es habitual notar presión o sensibilidad durante los primeros días. No debería confundirse con dolor intenso o persistente: si ocurre, hay que contactar con la clínica. Un ensayo clínico observó menos dolor temprano con alineadores que con aparatología fija en personas con casos concretos de Clase I, aunque eso no significa que todos los pacientes tengan la misma experiencia. Podéis leer el [texto completo del ensayo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11102135/).
+
+### ¿Cuánto tarda la ortodoncia invisible?
+
+No hay una duración válida para todo el mundo. Depende del punto de partida, los movimientos necesarios, la respuesta de los dientes y el cumplimiento. Algunas fases requieren refinamientos, que son alineadores adicionales para rematar detalles. Tras el estudio se ofrece una previsión; durante las revisiones se confirma si la evolución va conforme al plan.
+
+### ¿Es normal que me cueste hablar al principio?
+
+Sí, puede ocurrir una ligera adaptación al hablar durante los primeros días. La lengua necesita acostumbrarse a una superficie nueva, igual que sucede al estrenar una férula de descarga. En la mayoría de casos mejora con el uso continuado. Si persiste o el alineador roza, se revisa.
+
+### ¿Qué pasa si no uso los alineadores las horas indicadas?
+
+El tratamiento puede retrasarse o los dientes pueden no seguir el movimiento previsto. No se trata de llevarlos “cuando viene bien”: las férulas son removibles para comer y cepillarse, pero requieren constancia. Si se pierde un alineador o se deja de usar varios días, lo adecuado es avisar antes de improvisar con el siguiente.
+
+### ¿Merece la pena frente a los brackets?
+
+Depende de vuestro caso y de vuestras prioridades. Los alineadores permiten retirarlos para comer y cepillarse, y algunos estudios han observado menores índices de placa e inflamación gingival durante el tratamiento; eso no sustituye una higiene cuidadosa ni evita por sí solo las caries o la enfermedad de encías. Los brackets siguen siendo una alternativa muy útil en determinadas mecánicas. En la visita se explican las opciones con sus límites.
+
+### ¿Hay garantía de que los dientes no se moverán otra vez?
+
+Ningún tratamiento puede prometer que los dientes permanezcan inmóviles sin retención. La férula y/o el retenedor fijo forman parte del plan para mantener el resultado. También influye el desgaste dental, el bruxismo, los cambios con la edad y el cuidado de la salud periodontal. Si tenéis dudas sobre la retención, preguntadlo antes de empezar, no al final.
+
+## ¿Por qué elegir Debod Dental Clinic en Argüelles?
+
+Elegir una clínica para ortodoncia invisible en Madrid es elegir quién va a diagnosticar vuestra mordida y acompañar el tratamiento. En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, la atención se basa en explicar el diagnóstico de forma comprensible, presentar alternativas y confirmar el presupuesto antes de iniciar nada.
+
+La clínica cuenta con planificación digital, escáner intraoral y el apoyo de **Debod Dental Lab**, su laboratorio propio. El tratamiento de ortodoncia se aborda con el criterio del Dr. Víctor Guerrero, especialista en Ortodoncia y Ortopedia Dentofacial. Si antes de alinear hace falta tratar una caries, revisar las encías o resolver otra necesidad dental, se planifica en el orden adecuado.
+
+Estamos a pocos minutos del metro Ventura Rodríguez, con Plaza de España y Argüelles también cerca. Podéis [pedir cita](/contacto/) para una valoración diagnóstica de ortodoncia con alineadores, de lunes a viernes de 9:00 a 20:00, llamando al +34 914 47 62 25 o escribiendo a info@deboddentalclinic.com. La primera visita diagnóstica está incluida.
+
+Antes de decidir, buscad respuestas claras: qué diagnóstico tenéis, qué alternativa recomiendan, qué riesgos existen y qué incluye la retención. Esa conversación es el principio de un tratamiento bien elegido.`
+},
+  {
+  slug: 'dentista-para-ninos-en-arguelles-que-esperar-madrid',
+  category: 'salud-dental',
+  categoryLabel: 'Salud Dental',
+  title: 'Dentista para niños en Argüelles: qué esperar',
+  publishDate: '2026-12-18',
+  author: 'Equipo Debod Dental',
+  authorSlug: 'dr-victor-guerrero',
+  metaTitle: 'Dentista para niños en Argüelles — Debod Dental Clinic',
+  metaDescription: 'Descubre qué esperar del dentista para niños en Argüelles: primera visita, caries, urgencias y consejos para preparar a tu hijo.',
+  excerpt: 'Te contamos cómo suele ser la primera visita al dentista infantil, qué revisamos y cuándo conviene acudir sin esperar.',
+  heroImageUrl: '/Images/blog/webp/diagnostico-dental.webp',
+  faqs: [
+    {
+      question: '¿Cuándo debe ir un niño al dentista por primera vez?',
+      answer: 'Lo recomendable es acudir cuando erupciona el primer diente y, como límite, antes de cumplir 12 meses. Así se revisan dientes, encías, hábitos y riesgo de caries desde el principio.'
+    },
+    {
+      question: '¿Duele la primera visita al dentista infantil?',
+      answer: 'Habitualmente no. La primera consulta suele centrarse en conocer al niño, explorar su boca de forma gradual y explicar a la familia cómo prevenir problemas.'
+    },
+    {
+      question: '¿Cuánto cuesta llevar a un niño al dentista?',
+      answer: 'Depende de si necesita pruebas o tratamiento. En Debod Dental Clinic la primera visita diagnóstica está incluida; tras valorar al niño, se explica el plan y el presupuesto antes de tratar.'
+    },
+    {
+      question: '¿Cuánto dura una revisión dental infantil?',
+      answer: 'Varía según la edad, la adaptación del niño y lo que haya que revisar. La primera visita se hace a su ritmo para que la experiencia sea tranquila y útil.'
+    },
+    {
+      question: '¿Es urgente llevar al niño al dentista si le duele una muela?',
+      answer: 'Sí, conviene pedir valoración cuanto antes. Si hay dolor intenso, hinchazón facial, fiebre, un golpe con un diente desplazado o pérdida de un diente permanente, requiere atención urgente.'
+    }
+  ],
+  bodyMarkdown: `## ¿Qué es un dentista para niños en Argüelles? — La respuesta directa
+
+Un dentista para niños atiende la salud de la boca desde la salida del primer diente hasta la adolescencia, con revisiones adaptadas a cada etapa. En Debod Dental Clinic en Argüelles, Madrid, la primera visita busca sobre todo prevenir: conocer al niño, revisar dientes, encías, mordida y hábitos antes de que un problema pequeño se convierta en dolor.
+
+Lo ideal es acudir al aparecer el primer diente y, como límite, antes de los 12 meses. No hace falta esperar a que haya una caries visible o una muela duela. La consulta temprana permite orientar sobre cepillado, flúor, alimentación y hábitos como el chupete o chuparse el dedo. Y hay un detalle que suele tranquilizar a muchas familias: las radiografías no se hacen automáticamente por la edad; se indican solo cuando la exploración y el riesgo del niño lo justifican.
+
+## ¿Por qué importa esto para tu salud dental?
+
+Los dientes de leche no están “de paso” sin más. Ayudan a masticar, hablar, sonreír y guardar espacio para los dientes permanentes. Cuando una caries avanza, puede causar dolor, infección y dificultades para comer o dormir. Detectarla al inicio cambia mucho el tipo de tratamiento que puede necesitarse.
+
+La caries aparece por la interacción repetida entre bacterias de la boca, azúcares y tiempo. Dicho de forma sencilla: no cuenta solo cuánto azúcar toma un niño, sino cuántas veces al día lo toma. Ir picando galletas, zumos, bebidas azucaradas o golosinas mantiene la boca expuesta durante más tiempo. Una mancha blanca mate cerca de la encía puede ser una señal temprana; todavía no siempre hay agujero ni dolor.
+
+También revisamos cómo salen los dientes, si la mordida se está desarrollando de forma esperable, si hay inflamación de encías, desgaste por rechinar o efectos de un traumatismo. **La prevención no consiste en buscar problemas, sino en llegar antes que ellos.** La frecuencia de revisiones suele ser semestral, aunque se ajusta al riesgo individual.
+
+Puede que tu hijo tenga los dientes aparentemente bien y aun así convenga revisarlo. Ahí está uno de los motivos de una consulta infantil bien planteada: detectar los cambios que no se ven en casa y dar a la familia pautas realistas, sin asustar.
+
+## Preguntas frecuentes
+
+### ¿Es normal que mi hijo tenga miedo al dentista?
+
+Sí, especialmente si es pequeño o nunca ha estado en una clínica. La primera visita debe ser progresiva: conocer el espacio, sentarse si le apetece, escuchar y ver los instrumentos con palabras adaptadas a su edad. Se suele aplicar una secuencia sencilla de explicar, mostrar y hacer, para que el niño sepa qué va a ocurrir.
+
+En casa ayuda hablar de la cita con normalidad. Evitad frases como “no te va a doler” o utilizar al dentista como amenaza, porque pueden crear preocupación antes de entrar. Dejad que el equipo guíe la conversación durante la visita.
+
+### ¿Duele la primera visita al dentista infantil?
+
+Normalmente no. La exploración inicial revisa dientes, encías, lengua, mordida y desarrollo facial. También se pregunta por alimentación, cepillado, medicamentos, alergias, antecedentes médicos, traumatismos y hábitos orales.
+
+Si encontramos una zona sensible o una caries, explicaremos qué opciones existen antes de hacer nada. **Un niño que se siente escuchado suele colaborar mejor**, y eso permite avanzar paso a paso.
+
+### ¿Cuánto cuesta llevar a un niño al dentista?
+
+El coste depende de lo que necesite cada niño. Una revisión preventiva no es lo mismo que tratar una caries profunda, colocar un sellador o atender una urgencia. En Debod Dental Clinic la primera visita diagnóstica está incluida; después de la valoración, la familia recibe una explicación clara del plan y del presupuesto antes de iniciar un tratamiento.
+
+En la Comunidad de Madrid, el PADI atiende a menores de 6 a 16 años para determinadas prestaciones preventivas y tratamientos en dientes permanentes. Se solicita cita en el centro de salud y no hace falta volante de pediatría. Podéis consultar las condiciones vigentes en la [información de salud bucodental de la Comunidad de Madrid](https://www.comunidad.madrid/salud/atencion-salud-bucodental).
+
+### ¿Cuánto dura una revisión dental infantil?
+
+No hay un reloj idéntico para todos. Una revisión puede ser breve si el niño se adapta con facilidad y no hay hallazgos, o requerir algo más de tiempo si es su primer contacto, tiene ansiedad o hace falta conversar con calma sobre hábitos y prevención.
+
+Traed, si los tenéis, tarjeta sanitaria o seguro, lista de medicamentos y alergias, informes médicos y radiografías previas. Anotad también si usa biberón o lactancia nocturna, toma azúcar entre comidas, se chupa el dedo, usa chupete, rechina los dientes o ha sufrido un golpe. Son datos pequeños que orientan mucho.
+
+### ¿Qué pasa si mi hijo tiene una mancha blanca o marrón en un diente?
+
+Conviene pedir cita sin esperar a que duela. Una mancha blanca mate cerca de la encía puede indicar una lesión inicial de caries; una zona marrón, negra o con cavidad puede requerir otro tipo de tratamiento. La valoración determina si basta con mejorar higiene, dieta, flúor profesional y controles, o si hay que reparar el diente.
+
+Hay alternativas conservadoras según la profundidad de la lesión. En caries iniciales se busca reforzar el esmalte, la capa externa y dura del diente, y vigilar la evolución. En caries cavitadas puede ser necesaria una restauración adhesiva, parecida a reconstruir una pequeña parte perdida. El fluoruro diamino de plata puede frenar algunas lesiones, pero oscurece la zona afectada y requiere seguimiento; no sustituye automáticamente una restauración.
+
+La investigación respalda la prevención con flúor en niños de riesgo alto. Un ensayo clínico observó menos lesiones nuevas tras combinar barniz de flúor y cepillado con dentífrico fluorado durante 12 meses. Podéis consultar el estudio en [PubMed](https://pubmed.ncbi.nlm.nih.gov/33706305/).
+
+### ¿Merece la pena poner selladores a los niños?
+
+Puede merecer la pena cuando el riesgo de caries lo aconseja. Los selladores son una capa protectora que cubre los surcos profundos de las muelas, donde el cepillo a veces no llega bien. No reemplazan el cepillado ni una alimentación con menos azúcares frecuentes, pero añaden protección en casos seleccionados.
+
+No todos los niños necesitan lo mismo. Se valora la anatomía de las muelas, si ha tenido caries, la presencia de placa visible, la exposición frecuente a azúcar y otros factores. Esa personalización evita tratar de más y también quedarse corto.
+
+### ¿Cuánto tarda en tratarse una caries infantil?
+
+Depende del tamaño, la profundidad y de cómo se encuentre el nervio del diente. Una lesión detectada pronto puede controlarse sin empastar. Si ya hay cavidad, el tratamiento puede requerir una o varias citas. Cuando la caries ha avanzado mucho, puede ser necesario tratar la parte interna del diente o protegerlo con una corona preformada.
+
+No conviene asumir que el dolor es el único indicador. Algunos dientes con caries avanzadas dejan de doler temporalmente y siguen necesitando atención. Esa es otra razón para no retrasar una revisión cuando aparece una mancha, mal aliento persistente o sensibilidad.
+
+### ¿Es urgente si a mi hijo le duele una muela?
+
+Sí, debe valorarse cuanto antes, sobre todo si el dolor despierta al niño por la noche, no mejora o le impide comer. Es urgente acudir si hay inflamación de la cara, fiebre, pus, dificultad para abrir la boca o tragar, un traumatismo con diente desplazado o la pérdida de un diente permanente.
+
+Tras un golpe, guardad el diente permanente por la corona, sin tocar la raíz, y buscad atención dental inmediata. Si está sucio, puede aclararse brevemente con leche o suero fisiológico; no lo raspéis. En los dientes de leche no se intenta recolocar un diente expulsado en casa. La prioridad es valorar al niño y proteger el desarrollo del diente permanente.
+
+## ¿Qué debes saber antes de tu primera visita?
+
+- Elegid una hora en la que el niño esté descansado, sin hambre y sin prisas.
+- Hablad de la visita como una revisión para cuidar su sonrisa, sin amenazas ni palabras alarmantes.
+- Traed medicación, alergias, antecedentes médicos, radiografías previas y notas sobre hábitos.
+- Cepilladle los dientes antes de venir, pero no retraséis la cita si tiene dolor o una urgencia.
+
+Dejad espacio para que el niño responda por sí mismo cuando pueda. No hace falta prepararle un discurso largo. Una frase sencilla funciona bien: vamos a conocer al dentista para que mire cómo están tus dientes. Si tiene una necesidad especial, ansiedad intensa o antecedentes médicos relevantes, avisadlo al coger cita para organizar la atención con el tiempo adecuado.
+
+El cepillado en casa sigue siendo el hábito que más acompaña a las revisiones. Dos veces al día con dentífrico fluorado, en una cantidad adaptada a la edad y supervisado por un adulto mientras el niño no tenga destreza suficiente. Si hay placa acumulada o encías que sangran, una [limpieza dental](/tratamientos/examenes-dentales-y-limpiezas-dentales-arguelles-madrid/) puede formar parte del plan, siempre adaptada a la situación infantil.
+
+## ¿Cuándo es urgente ver a un dentista?
+
+No esperéis a la siguiente revisión si aparece dolor fuerte, hinchazón de encía o cara, fiebre asociada a un problema dental, pus, sangrado persistente tras un golpe o dificultad para comer, abrir la boca o tragar. La inflamación facial necesita valoración el mismo día.
+
+Un traumatismo también requiere rapidez. Un diente que se mueve, se desplaza, se fractura o cambia de color después de un golpe debe revisarse. Guardad cualquier fragmento dental en leche o suero fisiológico y contactad con la clínica. En caso de que el diente permanente salga completamente de la boca, el tiempo importa.
+
+Las alteraciones de mordida rara vez son una urgencia, pero no conviene ignorarlas. Si notáis que los dientes no encajan, que respira habitualmente por la boca, que el paladar parece muy estrecho o que mantiene un hábito de chupete o dedo, pedid valoración. La revisión permite decidir si basta observar o si conviene una orientación de ortodoncia infantil. Podéis conocer cómo se planifican los [alineadores invisibles](/tratamientos/invisalign-alineadores-transparentes-arguelles-madrid-espana/) cuando estén indicados en etapas posteriores; cada caso necesita exploración previa.
+
+## ¿Por qué elegir Debod Dental Clinic?
+
+En Debod Dental Clinic, en C. de Ferraz, 24, Argüelles, 28008 Madrid, atendemos la primera visita infantil desde una idea sencilla: explicar, revisar y proponer solo lo que el niño necesita. **La primera visita diagnóstica está incluida** y permite resolver dudas sin convertir la consulta en una experiencia precipitada.
+
+Cuando una prueba está indicada, la planificación digital ayuda a estudiar cada situación con precisión. El escáner intraoral permite obtener registros de la boca sin las pastas tradicionales en muchos casos, y el TAC 3D se reserva para situaciones que realmente lo requieren. Debod Dental Lab, nuestro laboratorio propio digital, aporta coordinación directa cuando un tratamiento restaurador necesita planificación.
+
+Podéis llegar desde Ventura Rodríguez, en la línea 3, o desde Plaza de España y Argüelles. Estamos abiertos de lunes a viernes, de 9:00 a 20:00. Para una revisión, una duda sobre una mancha o una urgencia infantil, podéis [pedir cita](/contacto/) o llamar al +34 914 47 62 25. La valoración presencial es la manera segura de saber qué necesita vuestro hijo y qué puede esperar cada familia.`
+},
   // ← Agent appends new ES posts here
 ]
 
@@ -9439,6 +9679,246 @@ At Debod Dental Clinic in Argüelles, Madrid, crown decisions are based on what 
 Our in-house Debod Dental Lab supports digital planning and close collaboration when a new crown is the right choice. This helps us focus on fit, function and a natural appearance. You can also explore [all available treatments](/en/treatments/) or [book an appointment](/en/contact/) for a first diagnostic visit.
 
 If your crown feels different, do not assume it is too late or that replacement is inevitable. A timely assessment may show that a repair or re-cementation is enough. Where a new crown is needed, the treatment plan should address the cause first, so the restoration has the best possible conditions to do its job.`
+},
+  'pedir-cita-ortodoncia-invisible-arguelles-madrid': {
+  title: 'Book Invisible Orthodontics in Argüelles',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Book Invisible Orthodontics — Debod Dental Clinic Argüelles',
+  metaDescription: 'Book an invisible orthodontics assessment in Argüelles, Madrid. Understand suitability, timing, costs and treatment planning.',
+  excerpt: 'Thinking about clear aligners? Book a diagnostic orthodontic assessment in Argüelles and receive clear, personalised advice before deciding.',
+  faqs: [
+    {
+      question: 'Does invisible orthodontics hurt?',
+      answer: 'Clear aligners can cause pressure or mild discomfort, especially when changing to a new set. Research suggests initial pain may be lower than with fixed braces for some patients, but it is not a guarantee of a pain-free treatment.'
+    },
+    {
+      question: 'How long does invisible orthodontic treatment take?',
+      answer: 'Treatment time depends on the bite, the movements needed, aligner wear and whether refinements are required. Your orthodontist can provide an estimate after examining your teeth and bite.'
+    },
+    {
+      question: 'What happens if I do not wear my aligners enough?',
+      answer: 'Teeth may not follow the planned movements as expected. This can lengthen treatment, require additional aligners or make the final result less predictable.'
+    },
+    {
+      question: 'Will I need retainers after clear aligners?',
+      answer: 'Yes. Retention is part of orthodontic treatment. Without retainers, teeth can gradually move again after active treatment has finished.'
+    },
+    {
+      question: 'Are clear aligners suitable for every orthodontic case?',
+      answer: 'No. They can work very well for many cases, but complex skeletal discrepancies, impacted teeth, difficult extractions or major root movements may need additional mechanics, fixed braces or another treatment approach.'
+    }
+  ],
+  bodyMarkdown: `## What does invisible orthodontics include at Debod Dental Clinic?
+
+At **Debod Dental Clinic** in Argüelles, Madrid, booking an invisible orthodontics appointment means booking a proper diagnostic assessment, not just a sales simulation. We assess your teeth, gums, bite and treatment goals before advising whether clear aligners are appropriate for you.
+
+Your first diagnostic visit is included. The aim is simple: understand what is happening in your mouth, discuss the options in plain English and give you the information needed to decide calmly. Clear aligners are discreet and removable, but they are still orthodontic treatment. They need a diagnosis, a plan and regular supervision.
+
+Many people book because they would like straighter teeth without visible braces. Fair enough. Yet the question behind that first appointment is usually more personal: **can this treatment improve my smile without compromising my bite?** That is what we need to answer first.
+
+## How much does invisible orthodontics cost in Madrid? — Honest prices
+
+The cost of invisible orthodontics in Madrid depends on the complexity of the case, the number of aligners, monitoring appointments, any additional techniques needed and the retention plan after treatment. It would not be honest to give every patient the same figure before examining their teeth.
+
+At Debod Dental Clinic, the final treatment plan and cost are confirmed after the included diagnostic appointment and the necessary digital records, such as an intraoral scan and, where clinically justified, 3D imaging. X-rays are not taken automatically; they should be used when the clinical assessment shows they are needed.
+
+We offer **finance options of up to 60 months, with 0% interest for the first 12 months and no deposit**. Before accepting any plan, ask for a written explanation of what is included: aligners, attachments, any space-making between teeth, elastic bands, refinements, reviews and retainers. A clear budget should feel like a map, not a guessing game.
+
+What happens if a treatment needs refinements? It is a sensible question to raise before starting. Teeth are biological structures, not pieces on a board, and they do not always respond exactly as predicted. Your clinician should explain how this is handled in your individual plan.
+
+## How do I know whether I am an ideal candidate?
+
+Clear aligners move teeth through a series of transparent, removable trays. Each set applies gentle, planned pressure. In many mild to moderate cases, particularly those not requiring extractions, they can be a predictable option when worn as instructed.
+
+A suitable candidate usually has healthy gums, no untreated decay, a stable enough bite for the proposed movements and the commitment to wear aligners for the prescribed hours each day. They must also remove them for meals, clean their teeth carefully and attend reviews. Removable is convenient. It also means the patient has an active role.
+
+They may not be the best first choice when there is active gum disease, untreated cavities, a severe jaw discrepancy, impacted teeth, complex extraction requirements or movements that need more control than aligners alone can provide. In some situations, a hybrid plan, fixed braces or referral for another type of care may be more appropriate.
+
+**How do I know if I need orthodontics rather than cosmetic treatment?** If teeth look crowded, worn, chipped or uneven because the bite is not working well, moving the teeth first may protect the result of later cosmetic work. Covering a bite problem without assessing it is a little like painting over a crack in a wall: it may look better briefly, but the cause remains.
+
+Research comparing aligners with fixed appliances in simpler cases has found broadly similar final alignment outcomes, although evidence for more complex cases remains limited. Clear aligners may be associated with lower plaque and gum inflammation scores, but they do not prevent decay or gum disease on their own. Daily cleaning and regular professional care still matter. You can read the clinical review on [PubMed](https://pubmed.ncbi.nlm.nih.gov/39947778/).
+
+## The step-by-step process at Debod
+
+The first step is to [book an appointment](/en/contact/) for an orthodontic diagnostic assessment at our clinic on C. de Ferraz, 24, Argüelles, 28008 Madrid. We are close to Ventura Rodríguez station on Line 3, with Plaza de España and Argüelles also nearby.
+
+Your assessment may include:
+
+- A discussion of your medical and dental history, medication and previous orthodontic treatment.
+- An examination of teeth, gums, bite and jaw function, with photographs and an intraoral scan where appropriate.
+- A discussion of suitable options, including [Invisalign clear aligners](/en/treatments/invisalign-clear-aligners-arguelles-madrid/), fixed braces or a different pathway if aligners are not right for the case.
+- A written treatment proposal, including likely timing, monitoring, risks and retention.
+
+Digital planning lets us study tooth positions and bite relationships carefully before active treatment begins. Where a restoration is needed during or after orthodontics, our in-house **Debod Dental Lab** can support coordinated digital work. This does not replace clinical judgement; it supports it.
+
+Once treatment starts, you receive your aligners and instructions on wearing, cleaning and changing them. Small tooth-coloured composite shapes called attachments may be placed on certain teeth. They give the aligner something to grip, rather like a small handle that helps direct the force. Some cases also need elastic bands, gentle reduction of enamel between selected teeth to create space, or other supporting techniques.
+
+Is it normal for a new aligner to feel tight? Yes. A feeling of pressure is common when moving to the next set. A randomised clinical trial found less early pain with aligners than fixed braces at several early time points, but everyone experiences treatment differently. [Read the study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11102135/).
+
+## Questions patients always ask before booking
+
+### Does invisible orthodontics hurt?
+
+Most patients describe pressure or tenderness rather than sharp pain, particularly during the first days with a new aligner. The sensation usually settles as you adapt. If discomfort is strong, persistent or accompanied by gum injury, contact the clinic rather than simply carrying on.
+
+### How long does invisible orthodontics take?
+
+There is no honest one-size-fits-all answer. Mild alignment may take less time than a case involving bite correction, rotations, gaps or refinements. Wear time matters too. During your assessment, we can explain the estimated timeline and what might make it longer.
+
+### Will the result last?
+
+It can remain stable with the right retention, but teeth naturally have a tendency to move throughout life. Retainers are therefore not an optional afterthought. They are part of protecting the result. We will explain whether removable retainers, fixed retainers or both are appropriate for your case.
+
+### Is there a guarantee that aligners will work exactly as planned?
+
+Orthodontics involves biological response, so no responsible clinician can promise an identical outcome for every mouth. Some movements need refinement or an alternative approach. Root shortening is also a recognised risk with any orthodontic treatment; one clinical trial found small, clinically similar changes with aligners and fixed appliances after six months. [See the trial](https://pubmed.ncbi.nlm.nih.gov/34556587/).
+
+### Is invisible orthodontics worth it?
+
+For the right person, it may be worth it because aligners are discreet, removable and can fit comfortably into daily life. Their value depends on whether they are suitable for your diagnosis, whether you can wear them consistently and whether the plan addresses your bite as well as appearance. The first appointment is where that answer becomes personal.
+
+## Why choose Debod Dental Clinic in Argüelles?
+
+Choosing where to start orthodontic treatment should not feel rushed. At Debod Dental Clinic, we focus on clear explanations, conservative decision-making and a plan based on your clinical needs rather than a generic promise.
+
+Dr. Víctor Guerrero works in orthodontics and dentofacial orthopaedics, including invisible orthodontics and skeletal anchorage techniques. The clinic combines specialist care with digital planning, intraoral scanning and support from **Debod Dental Lab**, our in-house digital laboratory.
+
+We are located in Argüelles, a short walk from the Temple of Debod, and welcome patients from Madrid as well as international patients who prefer care in English. Your first diagnostic visit is included, and you can contact us on +34 914 47 62 25 or at info@deboddentalclinic.com. We are open Monday to Friday, 9:00–20:00.
+
+Before choosing treatment, you have the right to understandable information about its purpose, risks and alternatives, and to make your decision freely. That conversation is where good orthodontics begins.`
+},
+  'dentista-para-ninos-en-arguelles-que-esperar-madrid': {
+  title: 'Children’s Dentist in Argüelles: What to Expect',
+  categoryLabel: 'Dental Health',
+  metaTitle: 'Children’s Dentist in Argüelles — Debod Dental Clinic',
+  metaDescription: 'What to expect from a children’s dentist visit in Argüelles, Madrid: prevention, gentle care, costs and warning signs.',
+  excerpt: 'A calm first dental visit can set healthy habits for life. Find out what your child’s appointment in Argüelles may involve.',
+  faqs: [
+    {
+      question: 'When should my child first see a dentist?',
+      answer: 'Ideally, bring your child when their first tooth appears and no later than their first birthday. The appointment is preventive: we review teeth, gums, development, feeding habits and home brushing.'
+    },
+    {
+      question: 'Does a children’s dentist appointment hurt?',
+      answer: 'A first visit is usually painless. It is designed to help your child become familiar with the dental chair and the team at their own pace. X-rays or treatment are only considered when clinically appropriate.'
+    },
+    {
+      question: 'How much does a children’s dentist cost in Argüelles?',
+      answer: 'The cost depends on whether your child needs preventive care, X-rays or treatment. Debod Dental Clinic includes a first diagnostic visit, and any recommended treatment and its cost are explained after assessment.'
+    },
+    {
+      question: 'How long does a child’s dental appointment take?',
+      answer: 'The first appointment is often brief and gradual, especially for younger or anxious children. The exact length depends on your child’s age, confidence and what the examination shows.'
+    },
+    {
+      question: 'Is tooth decay in a child urgent?',
+      answer: 'A small early mark may be managed preventively, but toothache, facial swelling, fever, a dental abscess or a tooth displaced after an injury should be assessed promptly.'
+    },
+    {
+      question: 'Are dental X-rays routine for children?',
+      answer: 'No. Dental X-rays are not taken simply because of a child’s age. They are recommended only when the examination, dental history or decay risk indicates that they may help with diagnosis or planning.'
+    }
+  ],
+  bodyMarkdown: `## What is a children’s dentist appointment in Argüelles? — The direct answer
+
+A children’s dentist appointment is a preventive dental check-up adapted to a child’s age, development and confidence. At Debod Dental Clinic in Argüelles, Madrid, the aim is to examine teeth, gums, bite and facial growth gently, while helping children see the dental setting as a normal, safe place.
+
+Ideally, the first visit takes place when the first tooth erupts, and no later than the first birthday. That may sound early, but decay can begin soon after teeth appear. A short, relaxed appointment can answer the questions parents often carry quietly for months: **Is that pale mark normal? Is night-time milk affecting their teeth? Is their bite developing as expected?**
+
+## Why does this matter for your child’s dental health?
+
+Baby teeth are temporary, but their role is not. They help children eat, speak, smile and keep space for the permanent teeth developing underneath. When a baby tooth is painful or lost too early, daily life can become difficult very quickly.
+
+Dental decay is linked to dental plaque, a soft layer of bacteria that uses sugars from food and drink. It is not simply a question of whether a child eats sweets. Frequency matters. Small sugary snacks or drinks throughout the day give plaque repeated opportunities to produce acids that weaken enamel.
+
+The earliest sign can be a dull white patch near the gumline. It may not hurt. This is why waiting for pain is rarely the best plan. Early changes can sometimes be managed with brushing support, fluoride and dietary advice before a cavity forms.
+
+There is another reason for early checks. A child who has one calm appointment before a problem arises is often more comfortable if treatment is ever needed. Think of it like visiting a new nursery before the first full day: familiarity changes the experience.
+
+## What happens during a child’s first dental visit?
+
+The appointment is usually gradual. The dental team may use a simple tell-show-do approach: explain an instrument in child-friendly words, show it safely, then use it only if the child is ready. Some children happily sit in the chair straight away. Others prefer to watch first. Both responses are normal.
+
+The examination can include a review of teeth and gums, the way the jaws meet, eruption pattern and facial development. Parents may also be asked about brushing, toothpaste, snacks, drinks, night-time feeding, dummy or thumb habits, teeth grinding, previous falls and any pain.
+
+**Dental X-rays are not routine by age.** They are considered when the clinical examination, previous history or risk of decay indicates that they may provide useful information. If an X-ray is proposed, the reason should be explained clearly.
+
+A personalised prevention plan may involve advice on fluoride toothpaste, brushing technique, reducing the frequency of sugars, fluoride varnish or fissure sealants. Sealants are a protective coating placed in the grooves of back teeth where toothbrush bristles may not reach easily.
+
+## Why do some children develop cavities despite brushing?
+
+Brushing is a major part of prevention, but it is not the only factor. Young children need adult help with brushing because their hand skills are still developing. Food patterns, repeated sugary drinks, previous decay, visible plaque, dry mouth and certain health needs can all raise risk.
+
+Two brushes a day with fluoride toothpaste are generally advised, using an age-appropriate amount and supervision based on the child’s ability to spit. The amount of fluoride and the best routine should be tailored to your child after assessment.
+
+What happens if a cavity is already present? The answer depends on its depth and whether the tooth’s inner tissue is healthy. Early lesions may be monitored with preventive treatment. A cavity may need a filling, and deeper decay may need treatment inside the baby tooth or a protective preformed crown. Silver diamine fluoride can stop some active cavities, but it turns the decayed area dark and does not automatically replace a restoration.
+
+## Questions parents often ask before visiting a children’s dentist
+
+### Is it normal for my child to be frightened of the dentist?
+
+Yes. New places, unfamiliar noises and lying back in a chair can feel strange. A calm first appointment allows the child to build trust without pressure. Avoid presenting the dentist as a threat or using alarming words at home; let the dental team choose language that suits your child.
+
+For children with more significant dental anxiety, the approach may need to be slower and more structured. Behaviour guidance, distraction and other options are considered case by case. No child should be pushed through care without an appropriate assessment.
+
+### Does a children’s dentist appointment hurt?
+
+A preventive examination should not hurt. If a child has pain, sensitive teeth or inflamed gums, the team can adapt the appointment and explain each step. Treatment is planned only after understanding the problem and the child’s needs.
+
+**Pain that wakes a child at night is not something to ignore.** It can indicate that decay has reached a deeper part of the tooth, although only an examination can establish the cause.
+
+### How much does a children’s dentist cost in Argüelles?
+
+The cost depends on what your child actually needs. A check-up and prevention plan are different from a filling, protective sealants or treatment for advanced decay. At Debod Dental Clinic, the first diagnostic visit is included, and any recommendation should be explained with a clear plan before treatment starts.
+
+Families in Madrid may also wish to ask their health centre about the public children’s dental programme. The Community of Madrid states that PADI provides certain annual preventive and restorative services for children aged 6 to 16, subject to its conditions and care pathway. More information is available from the [Community of Madrid oral health service](https://www.comunidad.madrid/salud/atencion-salud-bucodental).
+
+### How long does a child’s dental appointment take?
+
+It varies. A first visit may be short, particularly for toddlers or children who need time to settle. The purpose is not to rush through a checklist; it is to gather useful information and create a positive experience.
+
+If treatment is needed, the dentist will discuss whether it can be completed in one visit or whether shorter appointments would suit the child better. **A successful appointment is one paced for the child**, not one that lasts a particular number of minutes.
+
+### Are dental X-rays safe and necessary for children?
+
+X-rays are used only when their likely diagnostic benefit outweighs the small radiation exposure. They are not an automatic part of every first visit. They can help identify decay between teeth, assess development or investigate a concern that cannot be seen clearly during the examination.
+
+Ask why an X-ray is being recommended and what it will help the dentist decide. That is a reasonable question, and you deserve a straightforward answer.
+
+### How often should a child see a dentist?
+
+Many children are reviewed about every six months, but the interval should reflect their individual risk. A child with previous cavities, frequent sugar exposure or difficulties with brushing may benefit from closer reviews. A child with a low-risk mouth may need a different schedule.
+
+The American Academy of Pediatric Dentistry recommends an individualised recall interval based on findings and risk, rather than a one-size-fits-all timetable. Their guidance is available in the [AAPD periodicity schedule](https://www.aapd.org/globalassets/media/policies_guidelines/bp_recdentperiodschedule26.pdf).
+
+## What should you know before your first visit?
+
+- Bring your child’s health card or insurance details, a list of medicines and known allergies.
+- Note any previous dental X-rays, falls affecting the mouth, toothache, swelling or sensitivity.
+- Tell the team about night-time bottles or feeding, snacks and drinks, dummy or thumb habits, grinding and brushing routines.
+- Keep your language neutral and reassuring. Say you are going to have their teeth counted, rather than promising that nothing at all will happen.
+
+A favourite small toy may help a younger child feel settled. Try to arrive without rushing, if possible. If your child is upset on the day, still come along: the team can often turn that first visit into a gentle introduction, even if only a little examination is possible.
+
+## When is it urgent to see a dentist?
+
+Book prompt dental advice if your child has persistent toothache, a visible cavity, bleeding gums that do not improve with careful brushing, or a broken tooth after a fall. A displaced tooth should also be assessed quickly.
+
+Seek urgent assessment for **facial swelling, fever with dental pain, an abscess, difficulty swallowing or breathing, or a permanent tooth that has been knocked out**. If a permanent tooth is completely out, handle it by the crown rather than the root, keep it moist in milk or saliva where appropriate, and seek emergency dental care immediately.
+
+Do not wait for a routine check-up if pain is stopping your child from sleeping, eating or attending school. The earlier the cause is identified, the more conservative the available options may be.
+
+## Why choose Debod Dental Clinic?
+
+Debod Dental Clinic is in Argüelles, Madrid, at C. de Ferraz, 24, close to Ventura Rodríguez metro station. Families can expect a clear, unhurried explanation of what is seen and what is recommended. The clinic’s approach is based on honest dentistry: no diagnosis should be assumed without examining the child properly.
+
+Where appropriate, digital planning and an intraoral scanner can help make assessment and communication easier. Debod Dental Lab is the clinic’s in-house digital laboratory, which supports carefully planned dental work when restorative care is needed.
+
+The first diagnostic visit is included. If your child needs care beyond prevention, the team can explain the available options, likely stages and costs after assessment. You can [book an appointment](/en/contact/) or explore [dental exams and cleanings](/en/treatments/dental-exams-and-cleanings-arguelles-madrid/) for family dental care in Madrid.
+
+For older children where bite development is a concern, an early orthodontic assessment may be useful. This does not always mean braces are needed now; sometimes observation is the right choice. You can read about [clear aligners and orthodontic options](/en/treatments/invisalign-clear-aligners-arguelles-madrid/) while remembering that every growing smile needs its own assessment first.
+
+A first visit is not a test your child has to pass. It is simply the beginning of a practical partnership: checking what is healthy, spotting what needs attention and helping your child feel more at ease each time they come back.`
 },
   // ← Agent appends new EN overlays here
 }
